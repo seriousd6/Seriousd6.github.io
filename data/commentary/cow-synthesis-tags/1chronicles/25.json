@@ -2,6 +2,8 @@
  "1": {
   "voices": [
    "John Gill",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "Matthew Henry",
    "Adam Clarke",
    "Charles Ellicott",
@@ -9,39 +11,69 @@
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott sets the three guilds (Asaph of Gershon, Heman of Kohath, Jeduthun of Merari) as representing all Levi, and reads 'prophesy' as musical utterance under a spiritual influence, a divine gift."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: The captains are the princes and chief priests gathered with David; 'prophesy' is singing Spirit-given psalms with prophecies of the Messiah."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Matthew Henry: 'prophesying' is singing praise, not foretelling; the singers are 'workmen' whose praise is real labour, aimed wholly at the glory of God."
+    "summary": "Poole: The captains are all the princes with the priests and Levites; 'prophesy' is praising God by singing the psalms of David and other sacred songs. Henry: Prophesying here is singing God's praises, not foretelling; the work is a service of labour; no church pretends to such instrumental concerts now; David's care is an example to those in authority."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley take 'prophesy' as accompanying instruments with prayer and singing the psalms of David; the 'captains of the host' are the princes David gathered, not military officers."
+    "summary": "Clarke: The captains are chiefs of the several orders, not military men; 'prophesy' is accompanying the instruments with prayer and singing. Wesley: The captains are all the princes with the priests and Levites; 'prophesy' is singing the psalms of David and other sacred songs."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill notes the setting apart was done before the princes and chief priests, the court before whom the lots for priests, Levites, and now singers were cast."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: The captains are the princes of Israel; the three masters represent Gershon, Kohath and Merari; 'prophesy' is singing and playing in the power of the Divine Spirit. Ellicott: The verb is reflexive, utterance under a spiritual influence; the three guilds represent all of Levi; 'men of work' is a remarkable name."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does it mean that the singers should 'prophesy'?",
+    "sides": [
+     {
+      "position": "Singing Spirit-given psalms that contain prophecies of things to come",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "Praising God in song and instruments under the Spirit's influence, not foretelling",
+      "holders": [
+       "Henry",
+       "Keil and Delitzsch",
+       "Ellicott",
+       "Poole",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "Accompanying the instruments with prayer and singing",
+      "holders": [
+       "Clarke"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
+   "the captains of the host",
    "the three guilds of singers",
    "prophesying with music",
-   "singing as service and work",
-   "the glory of God in temple music"
+   "singers as workmen",
+   "instruments in temple worship",
+   "David's care for worship"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -59,51 +91,126 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.21
    }
   }
  },
  "2": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
    "Keil and Delitzsch",
    "John Gill",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil read 'prophesied' as making music under direction; 'at the hand of Asaph' means only 'under the direction of'; Asarelah = Jesharelah (Ewald: 'Israel')."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Under Asaph's instruction and authority; Asaph's psalms were inspired and inserted in the Psalms by David's command."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Poole: Under his oversight and direction; according to the order of the king as David appointed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke glosses 'prophesied' as singing hymns and praying, but reports the Targum and Jarchi's literal 'prophesied by the Holy Spirit' (cf. Elisha, 2 Kings 3:15); Wesley: under Asaph's and the king's direction."
+    "summary": "Wesley: Under Asaph's direction, in the manner and order David appointed. Clarke: 'Prophesied' is sung hymns and prayed; he reports that the Targum and Jarchi take it of prophesying in the proper sense."
    },
    {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: 'Sons' means scholars as well as sons; the four named are presidents of classes; king and the three masters arranged the music in common. Ellicott: 'Sons' are trained members of the guild; at the hand of the king is royal arrangement or direction; prophesied is made music. Jamieson, Fausset and Brown: 'Prophesied' is played with instruments, a use arising from the prophets' rousing their spirit by music; Asaph acted by royal appointment at Zion."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "sons of Asaph",
+   "by the order of the king",
+   "prophesying as playing",
+   "Asaph's inspired psalms"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.45
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "John Gill",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
+  ],
+  "schools": [
+   {
     "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the sons of Asaph were separated and by lot appointed to the singers' service."
+    "prevalence": "single",
+    "summary": "Gill: Jeduthun is Ethan; Shimei may be the sixth son, young but chosen head of a course (with Kimchi); Jeduthun prophesied with a harp."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: Six with Jeduthun included, or Shimei, as many learned men think. Henry: Ethan was the third master, probably dead, and Jeduthun came in his room; or the two names are one man."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: Six with their father, otherwise there are but five. Wesley: Six with Jeduthun included, or Shimei of verse 17."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: The guild of Jeduthun; at the hands of their father is under their conductor's direction; the lute and thanks and praise. Keil and Delitzsch: The harp belongs to Jeduthun, the master, who played inspiredly to bring praise to the Lord."
    }
   ],
   "debates": [
    {
-    "question": "What does 'prophesy' mean in the temple music?",
+    "question": "How are the 'six' sons of Jeduthun counted?",
     "sides": [
      {
-      "position": "the inspired art of sacred song, praise under a spiritual influence, not foretelling",
+      "position": "Jeduthun himself is counted with the five",
       "holders": [
        "Clarke",
-       "Ellicott",
-       "Wesley"
+       "Wesley",
+       "Poole"
       ]
      },
      {
-      "position": "literal prophecy, the Spirit of prophecy resting on the players as on Elisha",
+      "position": "Shimei of verse 17 is the sixth son",
       "holders": [
-       "Targum and Jarchi (as reported by Clarke)"
+       "Gill",
+       "Wesley",
+       "Poole"
       ]
      }
     ]
@@ -111,16 +218,17 @@
   ],
   "outliers": [],
   "themes": [
-   "the house of Asaph",
-   "prophecy versus music",
-   "'under the direction of'",
-   "name-variants in the roll"
+   "the sons of Jeduthun",
+   "six sons",
+   "Ethan and Jeduthun",
+   "prophesying with a harp",
+   "giving thanks and praise"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -142,134 +250,36 @@
    }
   }
  },
- "3": {
-  "voices": [
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley reckon the 'six' as five sons plus their father Jeduthun; Wesley allows the alternative that Shimei (v.17) is the missing sixth."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Keil hold that a name (Shimei) has dropped out, the one lot-name absent from vv.2-4; Ellicott also corrects Zeri to Izri and notes Jeshaiah = Isaiah."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill identifies Jeduthun with Ethan and names his sons."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why does the text say 'six' when only five sons of Jeduthun are named?",
-    "sides": [
-     {
-      "position": "the father Jeduthun is counted in with his five sons",
-      "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "a sixth name, Shimei, has dropped from the text and must be restored",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch",
-       "Wesley"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the house of Jeduthun",
-   "the 'six' that lists five",
-   "the dropped name Shimei",
-   "to give thanks and praise"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.83
-   }
-  }
- },
  "4": {
   "voices": [
-   "Charles Ellicott",
+   "John Gill",
    "Keil and Delitzsch",
-   "John Gill"
+   "Charles Ellicott"
   ],
   "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott finds the last six names (minus Joshbekashah) forming a couplet fit for a seer, 'I have exalted the help; I have spoken abundance of visions,' but perhaps only a mnemonic; Keil reports Ewald's bolder claim of a prophet's oracle cut up into names. Ellicott also matches Uzziel=Azareel, Shebuel=Shubael."
-   },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill names Heman simply as the third chief singer whose sons these are."
-   }
-  ],
-  "debates": [
+    "summary": "Gill: Heman the third chief singer; names his fourteen sons."
+   },
    {
-    "question": "Do the last names of Heman's sons form a real prayer or oracle?",
-    "sides": [
-     {
-      "position": "yes, a genuine prophetic utterance woven into the family names",
-      "holders": [
-       "Keil and Delitzsch (reporting Ewald)"
-      ]
-     },
-     {
-      "position": "possibly only a mnemonic arrangement of ordinary names that happens to fall into verse",
-      "holders": [
-       "Ellicott"
-      ]
-     }
-    ]
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Keil and Delitzsch: Fourteen sons; Romamti-ezer is one name; Ewald finds an oracle cut up into the names. Ellicott: The last six names form a poetical couplet suited to a seer, perhaps only a mnemonic device; Uzziel and Azareel, Shebuel and Shubael compared."
    }
   ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "the fourteen sons of Heman",
-   "the names that read as a prayer",
-   "name-variants",
-   "mnemonic or oracle"
+   "Heman's fourteen sons",
+   "names as a couplet",
+   "Romamti-ezer",
+   "Uzziel and Azareel"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -288,50 +298,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.85
+    "expansion": 0.51
    }
   }
  },
  "5": {
   "voices": [
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Wesley",
    "John Gill",
-   "Keil and Delitzsch"
+   "Matthew Poole",
+   "John Wesley",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: The king's seer; to lift up the horn is to blow the trumpet and set forth the Messiah, the horn of salvation; sons and daughters are gifts of God."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott: Heman is 'the king's seer' (hozeh) in liturgical matters, music and prophecy standing close (1 Sam 10:5; 2 Kings 3:15); 'lift up the horn' is a Hebrew metaphor (1 Sam 2:10) for God strengthening him with able 'sons'; the three daughters show women shared the song. Keil: 'all these' spans all three houses."
+    "summary": "Poole: King's seer or prophet; the horn is praising God for exalting David's kingdom, or rather the sound of a trumpet. Henry: One lifted up the horn, that is, used wind-music."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke (with Jarchi) takes 'lift up the horn' literally, the horn of prophecy sounded like a trumpet; Wesley hears a martial instrument suited to David's spirit; both note the daughters among the singers."
+    "summary": "Wesley: King's seer because the king delighted in him or he attended him; the horn is a martial instrument. Clarke: The three daughters also were employed among the singers."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill names Heman the prophet of the king, frequently with him."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: Heman was prophet and minstrel; 'lift up the horn' is a metaphor of strengthening; the daughters show women had a part in song. Keil and Delitzsch: Heman was endowed with the prophetic gift; to elevate the horn is to heighten power, so God gave him many sons and daughters. Jamieson, Fausset and Brown: Heman presided over the wind instruments; the daughters formed part of the choir."
    }
   ],
   "debates": [
    {
-    "question": "What is meant by 'to lift up the horn'?",
+    "question": "What does 'to lift up the horn' mean?",
     "sides": [
      {
-      "position": "a literal horn or trumpet sounded in prophecy",
+      "position": "To blow a horn or trumpet",
       "holders": [
-       "Clarke",
-       "Wesley"
+       "Gill",
+       "Poole",
+       "Wesley",
+       "Henry",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "the Hebrew metaphor 'lift up the horn' — God strengthened Heman with able assistants",
+      "position": "To strengthen Heman, as the Hebrew metaphor means, by the gift of sons",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Keil and Delitzsch"
       ]
      }
     ]
@@ -339,16 +361,16 @@
   ],
   "outliers": [],
   "themes": [
-   "Heman the king's seer",
-   "music and prophecy",
-   "the horn: instrument or metaphor",
+   "the king's seer",
+   "lifting up the horn",
+   "fourteen sons and three daughters",
    "women in the service of song"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -366,43 +388,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.63
+    "expansion": 0.71
    }
   }
  },
  "6": {
   "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Poole",
    "John Gill",
-   "Charles Ellicott"
-  ],
-  "excluded_voices": [
-   "Jamieson, Fausset and Brown"
+   "Matthew Henry",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott: 'all these' are the 24 leaders (vv.2-4), each under his own 'father'/director; renders the close 'under the king, and Asaph, Heman, Jeduthun' — the arrangement made by David with his three chief musicians, as the priests were classified with Zadok and Ahimelech (1 Chr 24:3)."
-   },
-   {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: the singers were taught and directed by their father in the temple service."
+    "summary": "Gill: Instructed by their father; cymbals, psalteries and harps the three principal instruments; the king ordered the masters, who ordered the rest."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: Under his direction; according to the king's appointment and the conduct of the three masters. Henry: Fathers presided, children under their hands, an example for training the young; the masters bred under Samuel; Samuel, David and Solomon each carried the work on."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: Samuel revived the work but did not perfect it; each should do what he can."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: Each leader under his own father or director; the arrangement was David's with the three chief musicians, as with the priests and Zadok and Ahimelech. Keil and Delitzsch: All these are all the sons of the three masters, each under his own father; the music was arranged by the king and the three together."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the service ordered from the throne",
-   "fathers directing the guilds",
-   "ordered succession in worship",
-   "David with the chief musicians"
+   "under the hands of their father",
+   "the instruments of the temple",
+   "the king's order",
+   "Samuel, David and Solomon"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -420,48 +453,55 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.54
+    "expansion": 0.7
    }
   }
  },
  "7": {
   "voices": [
-   "Adam Clarke",
-   "John Wesley",
-   "Charles Ellicott",
    "John Gill",
-   "Keil and Delitzsch"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Matthew Poole",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: 288 is twenty-four classes of twelve; those instructed and expert in song."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott reads 288 as 24x12, each of the 24 leaders with eleven expert brethren; Keil weighs the 'ward against ward' grammar, binding it to the lots rather than 'class like class.'"
+    "summary": "Poole: Skilful enough to teach others; with their scholars the four thousand. Henry: Brethren who joined in private concerts; a competent number; the rest perhaps in as many courses or in country congregations; psalms may be sung everywhere."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: 288 = twelve classes of 24; Wesley: the 'cunning' could teach others, and with their scholars made up the 4,000 of 1 Chr 23:5."
+    "prevalence": "single",
+    "summary": "Wesley: The cunning were able to teach others and with their scholars made up the four thousand."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: each chief singer had twelve with him, himself and eleven more."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: 288 skilled musicians, each of the leaders with eleven brethren. Keil and Delitzsch: Each of the named had eleven brethren; 288 skilled in song out of the 4000, the rest scholars. Jamieson, Fausset and Brown: Twenty-four courses of twelve serving a week in rotation; able to lead and instruct the four thousand."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the number 288",
+   "288 skilled singers",
    "twenty-four courses of twelve",
-   "masters and scholars",
-   "the skilled core of 4,000"
+   "the four thousand",
+   "the brethren of the sons"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -479,51 +519,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.02
+    "expansion": 2.06
    }
   }
  },
  "8": {
   "voices": [
    "Matthew Henry",
-   "Charles Ellicott",
    "John Gill",
-   "John Wesley"
+   "Matthew Poole",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Keil and Delitzsch"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Which course of singers attended which course of priests; no regard to age or office; younger often preferred."
+   },
+   {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Matthew Henry: the lot was cast to prevent strife for precedency, levelling small and great, teacher and scholar, and referring all to God who goes not by our rules (Matt 20:23)."
+    "summary": "Henry: The lot prevented strife for precedency; it was impartial, God determined it, preferring the younger before the elder; each chorus had twelve. Poole: A ward is a course of Levites answerable to a priest's; without respect to age or ability."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: A ward is a course of Levites answerable to one of the priests; without respect to age or ability."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: 'lots of charge' fixing the order of the guilds (cf. the priestly course, Luke 1:6); the younger houses had no advantage; 'talmid' (scholar) occurs only here in the OT, the Talmud's word for a disciple; 288 masters trained ~3,700 more (1 Chr 23:5)."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: 'ward against ward' fixes which course of singers attends which course of priests in the weekly service."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the ward is a course of Levites answering to a priest (1 Chr 23:28), the lot drawn without respect to age or ability."
+    "summary": "Jamieson, Fausset and Brown: The lot decided precedence; master and assistants, teacher and scholars, all took part. Ellicott: Lots of charge for the order of the twenty-four guilds; no advantage of seniority; 288 masters and 3,712 in the ranks. Keil and Delitzsch: As the small, so the great; all 4000 cast lots, though only the 288 formed the twenty-four classes, each with an equal number of scholars."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "casting lots for order",
-   "small and great equal before God",
-   "preventing strife for precedency",
-   "master and disciple"
+   "casting lots for service",
+   "small and great, teacher and scholar",
+   "288 and 3,712",
+   "preferring the younger"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -542,113 +585,54 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.54
+    "expansion": 0.38
    }
   }
  },
  "9": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
    "Keil and Delitzsch",
+   "John Gill",
    "John Wesley",
-   "Adam Clarke"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott supplies the refrain 'he, his sons, brethren, twelve' required by the 288; Keil argues all the lots were in one urn, so only Heman's sons remained after the fourteenth drawing; 'brethren' = clansmen, 'sons' = disciples."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: The first lot for Joseph, Asaph's second son; the clause 'twelve' is to be supplied in all the lots, as Jarchi observes."
    },
    {
-    "school": "reformed",
-    "prevalence": "minority",
-    "summary": "Gill: the first lot fell to Joseph, Asaph's second son, before the firstborn, the lot ignoring birth-order from the start."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: The same; the word 'he' is rightly supplied in the rest. Henry: Joseph the second son of Asaph; Gedaliah the eldest of Jeduthun."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "minority",
-    "summary": "Wesley: the clause 'he, his sons, and his brethren were twelve' must be understood throughout, else the 288 fails; Clarke calls Joseph and Gedaliah firstborns."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Was Joseph the firstborn or the second son of Asaph?",
-    "sides": [
-     {
-      "position": "Asaph's second son, the younger preferred before the firstborn",
-      "holders": [
-       "Gill",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Asaph's firstborn",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the drawing begins",
-   "the lot ignores birth-order",
-   "one urn, not separate lots",
-   "the supplied refrain of twelve"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.91
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Keil and Delitzsch",
-   "Charles Ellicott"
-  ],
-  "schools": [
+    "prevalence": "single",
+    "summary": "Wesley: 'To Joseph' is for Asaph's family; the clause is understood in all the following verses."
+   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Keil heads a block carrying the count through the middle lots; Ellicott fixes the repeating form 'the third, Zaccur... twelve,' and reads 'the Izrite' (v.11) as a Gentilic, so these are clans, not bare individuals."
+    "summary": "Keil and Delitzsch: Asaph's sons received the first, third, fifth and seventh lots, Heman's the sixth, ninth, eleventh and thirteenth and the rest; all lots in one urn. Ellicott: The 'brethren' and 'sons' are the eleven masters or proficients in each class."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the third course, Zaccur",
-   "families as much as persons",
-   "the repeating refrain",
-   "an ordered establishment of song"
+   "the first lots",
+   "twelve in each course",
+   "brethren and sons",
+   "lots in one urn"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -666,41 +650,108 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.4
+    "expansion": 0.44
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot: the clause of twelve is supplied in every course."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Zaccur the eldest of Asaph."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: The third lot to Zaccur; the same wording down to verse 18."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the third lot",
+   "Zaccur"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.82
    }
   }
  },
  "11": {
   "voices": [
    "Adam Clarke",
+   "Matthew Henry",
+   "Keil and Delitzsch",
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "John Gill"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Izri the second of Jeduthun."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: Izri is the second son of Jeduthun (the Zeri of v.3)."
+    "summary": "Clarke: Izri the second son of Jeduthun."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: Zeri and Izri are one, an interchange as old as the versions, the form being 'the Izrite,' a family name; Keil's pattern places this Jeduthunite at an even lot, the fourth."
+    "summary": "Keil and Delitzsch: Izri stands for Zeri. Ellicott: 'The Izrite' is a Gentilic name, denoting a family."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the fourth course, Izri",
-   "Zeri and Izri as one",
-   "a clan of Jeduthun",
-   "the harp for thanks and praise"
+   "the fourth lot",
+   "Izri the Izrite"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -716,43 +767,53 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Clarke on Izri as Jeduthun's second son (the Zeri of v.3), Ellicott on 'the Izrite' as a Gentilic form denoting a family, and Keil and Delitzsch on the distribution of the lots and the single-urn conclusion are all reported accurately. A majority of the entry is nonetheless my own reflection on a one-line lot-verse -- that the fourth course is a clan called after its founder, that a name which might have perished is kept in the register. Faithful but stretched. Note that this entry previously carried an INVENTED claim, that Keil and Delitzsch said Jeduthun's sons drew the even places and Asaph's the odd; they say the opposite, listing the actual places and then arguing the lots were NOT drawn alternately from separate urns. Corrected.",
-    "expansion": 34.08
+    "expansion": 7.29
    }
   }
  },
  "12": {
   "voices": [
    "Adam Clarke",
-   "Charles Ellicott"
+   "Matthew Henry",
+   "Keil and Delitzsch",
+   "John Gill"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Nethaniah the third of Asaph; Bukkiah the eldest of Heman."
+   },
+   {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: Nethaniah is Asaph's third son, and 'thus the lot did not run in any particular order.'"
+    "summary": "Clarke: Nethaniah the third son of Asaph; the lot ran in no particular order."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "single",
-    "summary": "Ellicott keeps the steady count 'the fifth, Nethaniah... twelve.'"
+    "summary": "Keil and Delitzsch: The fuller form Nethanyahu is used here."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the fifth course, Nethaniah",
-   "the lot in no fixed order",
-   "God's disposing over birth",
-   "the hidden choice of the LORD"
+   "the fifth and sixth lots",
+   "Nethaniah and Bukkiah"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -768,48 +829,53 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Clarke naming Nethaniah the third son of Asaph and his observation that 'the lot did not run in any particular kind of order' are accurate. The surrounding narration of what the sequence has been showing is mine.",
-    "expansion": 15.27
+    "expansion": 4.0
    }
   }
  },
  "14": {
   "voices": [
    "Adam Clarke",
-   "Charles Ellicott"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott anchors Jesharelah in Asaph's house (the Asarelah of v.2, Ewald's 'Israel'), the youngest of Asaph's four, drawing the seventh lot."
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Jesharelah the youngest of Asaph; Jeshaiah the third of Jeduthun; Mattaniah the second of Heman."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke supposes Jesharelah the same as Uzziel, a son of Heman, an identification the other witness resists."
+    "summary": "Clarke: Jesharelah supposed to be the same with Uzziel."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch: Jesharelah stands for Asarelah."
    }
   ],
   "debates": [],
-  "outliers": [
-   {
-    "voice": "Adam Clarke",
-    "note": "Identifies Jesharelah with Uzziel of Heman's house, against Ellicott's placing of the name in Asaph's line."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "the seventh course, Jesharelah",
-   "Asarelah and Jesharelah as one",
-   "Asaph's four odd lots",
-   "a name worn smooth in copying"
+   "the seventh to ninth lots",
+   "Jesharelah"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -827,34 +893,39 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 27.0
+    "expansion": 3.97
    }
   }
  },
  "17": {
   "voices": [
-   "Charles Ellicott"
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott: Shimei is the name 'omitted by accident from v.3,' the one lot-name (vv.9-31) absent from the family roll (vv.2-4), now restored at the tenth course; the Alexandrian Greek even reinserts him in v.3."
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Shimei is supposed to be Jeduthun's sixth son, the youngest."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the tenth course, Shimei",
-   "the lost name recovered",
-   "the 'six' of v.3 vindicated",
-   "the text over its scribes"
+   "the tenth lot",
+   "Shimei"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -870,37 +941,48 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Ellicott's note that Shimei is the name 'omitted by accident from v.3', and the Alexandrian LXX's insertion of it, are accurate and are the whole of the source here. The framing of the tenth lot as a quiet vindication of the roll is my own.",
-    "expansion": 35.7
+    "expansion": 7.68
    }
   }
  },
  "18": {
   "voices": [
-   "Charles Ellicott"
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "single",
-    "summary": "Ellicott matches Azareel with the Uzziel of v.4 (a one-letter difference, like Azariah/Uzziah, 1 Chr 3:12; 2 Chr 26:1), the same singer under two spellings."
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Azareel the third of Heman."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: Azareel is called Uzziel in verse 4, like Azariah and Uzziah. Keil and Delitzsch: Azarel stands for Uzziel."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the eleventh course, Azareel",
-   "Azareel and Uzziel as one",
-   "name-variants guarded",
-   "strength and help from God"
+   "the eleventh lot",
+   "Azareel and Uzziel"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -916,104 +998,48 @@
    ],
    "lint": "audit-synthesis-quality/1",
    "fidelity": {
-    "grade": "B",
+    "grade": "A",
     "checked_by": "self",
-    "note": "Ellicott on Azareel as the Uzziel of v.4, the single-letter Hebrew difference, and the Azariah/Uzziah parallel at 1 Chron. 3:12 and 2 Chron. 26:1 are accurate. The reflection on the identification keeping the count honest is mine.",
-    "expansion": 15.74
+    "expansion": 4.66
    }
   }
  },
  "19": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
   ],
-  "thin": true,
   "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Hashabiah the fourth of Jeduthun."
+   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott records only that the reading is what the Hebrew gives, the name Hashabiah standing without variant, and remarks elsewhere in the chapter that the formula about a head with his sons and his brethren numbering twelve must hold even for the heads where the text omits it, since the specified total of two hundred and eighty-eight requires it; Keil and Delitzsch place this twelfth lot inside the pattern they reconstruct for the whole drawing, by which Asaph four sons took the first, third, fifth and seventh places, Jeduthun the second, fourth, eighth, twelfth and fourteenth, the four sons of Heman named first the sixth, ninth, eleventh and thirteenth, and everything from the fifteenth onward the remaining sons of Heman, and from that arrangement they infer that the lots cannot have been kept in separate urns and drawn from each in turn, since the three houses would then alternate, but must all have lain together, those of Asaph and Jeduthun emerging early enough that after the fourteenth draw none but Heman remained; Bertheau reads the same order the opposite way."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How were the lots for the four-and-twenty courses drawn?",
-    "sides": [
-     {
-      "position": "all the lots lay in one urn together, since the names of the three houses do not alternate and after the fourteenth draw only sons of Heman were left",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "two series of seven were put into the lot first, which Bertheau infers from the very same order",
-      "holders": [
-       "Keil and Delitzsch"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   "Keil and Delitzsch alone reason from the order of the lots to the physical method of drawing them, and alone report Bertheau drawing the opposite conclusion from that order."
-  ],
-  "themes": [
-   "the twelfth course, Hashabiah",
-   "a name without a crux",
-   "one urn or several",
-   "a total of two hundred and eighty-eight"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 34.86
-   }
-  }
- },
- "20": {
-  "voices": [
-   "Charles Ellicott"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "single",
-    "summary": "Ellicott construes the Hebrew idiom 'as to the thirteenth, Shubael...' that governs the rest of the list, and identifies Shubael with the Shebuel of v.4 and the Levitical lists (1 Chr 23:16; 24:20)."
+    "summary": "Ellicott: 'To Hashabiah', so the Hebrew. Keil and Delitzsch: The fuller form Hashabyahu is used at verse 3."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the thirteenth course, Shubael",
-   "'as regards the thirteenth'",
-   "Shubael and Shebuel as one",
-   "the register as a working document"
+   "the twelfth lot",
+   "Hashabiah"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1031,35 +1057,103 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 8.38
+    "expansion": 8.0
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "Charles Ellicott",
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Shubael the fourth of Heman; Mattithiah the fifth of Jeduthun."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: The Hebrew construction 'to thirteenth'; Shubael is Shebuel. Keil and Delitzsch: Shubael stands for Shebuel; only Mattithiah recurs from the ark account."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "the thirteenth and fourteenth lots",
+   "Shubael and Mattithiah"
+  ],
+  "thin": true,
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-25",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 3.02
    }
   }
  },
  "22": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Jeremoth the fifth and Hananiah the sixth of Heman."
+   },
+   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott notes the spelling wavers between Jeremoth and Jerimoth (v.4; cf. 1 Chr 23:23; 24:30) across the LXX, Vulgate, Syriac, and Arabic; Keil's single-urn reading explains why every lot from the fifteenth falls to Heman's house."
+    "summary": "Ellicott: Jeremoth and Jerimoth are one name with fluctuating spelling. Keil and Delitzsch: Jeremoth stands for Jerimoth; fuller form Hananyahu."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the fifteenth course, Jeremoth",
-   "Jeremoth or Jerimoth",
-   "names shifting across the versions",
-   "Heman's house fills the later lots"
+   "the fifteenth and sixteenth lots",
+   "Jeremoth and Hananiah"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1077,41 +1171,45 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 5.74
+    "expansion": 2.24
    }
   }
  },
  "24": {
   "voices": [
-   "Charles Ellicott",
    "Matthew Henry",
-   "Keil and Delitzsch"
+   "Keil and Delitzsch",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott marks Joshbekashah as the 'peculiar' name that will not fit the supposed prayer of Heman's sons, evidence on his caution that the couplet may be mnemonic, not oracle; Keil: the late lots fell to Heman's large house from the single urn."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Matthew Henry sets Joshbekashah among Heman's sons and his lot among the four-and-twenty assigned by the impartial lot."
+    "prevalence": "single",
+    "summary": "Henry: The birth order of the six sons of Heman who drew the seventeenth to twenty-second lots; God preferred the younger."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Keil and Delitzsch: Eliyathah stands for Eliathah."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the seventeenth course, Joshbekashah",
-   "the name that breaks the prayer",
-   "mnemonic against oracle",
-   "the lot's late Hemanites"
+   "the seventeenth to twenty-second lots",
+   "Joshbekashah and his fellows"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
-   "grade": "A",
+   "generated": "2026-12-25",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1129,40 +1227,38 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.64
+    "expansion": 3.89
    }
   }
  },
  "30": {
   "voices": [
-   "Charles Ellicott",
-   "Keil and Delitzsch",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott: Mahazioth ('visions') supplies the closing phrase of the couplet, 'I have spoken abundance of visions'; Keil reports Ewald's oracle 'I have to fulness spoken oracles'; the late lot falls to Heman's house from the single urn."
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Matthew Henry reckons Mahazioth among Heman's fourteen sons, his lot assigned by no rule of age."
+    "prevalence": "single",
+    "summary": "Henry: Mehazioth the fourteenth of Heman."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "the twenty-third course, Mahazioth",
-   "the name that means 'visions'",
-   "a syllable of the buried prayer",
-   "the seer's son"
+   "the twenty-third lot",
+   "Mahazioth"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1181,71 +1277,50 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 4.76
+    "expansion": 14.33
    }
   }
  },
  "31": {
   "voices": [
    "Charles Ellicott",
-   "Keil and Delitzsch",
    "Adam Clarke",
-   "Matthew Henry"
+   "Matthew Henry",
+   "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott analyses the whole distribution (Asaph's four odd lots, Jeduthun's six, and all the rest to Heman's fourteen), proving a single urn; Keil concurs against Bertheau's separate urns."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke fixes Romamti-ezer as one name (v.4), then dismisses the whole institution: 'with this immense parade of noise and show (David's own invention), Christianity has nothing to do.'"
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Refers to his note on the first lot."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "minority",
-    "summary": "Matthew Henry (from the chapter's opening) holds that bringing such instrumental concerts into worship now is what none pretend to; the music belonged to that dispensation."
-   }
-  ],
-  "debates": [
+    "prevalence": "single",
+    "summary": "Henry: Romamti-ezer the tenth of Heman."
+   },
    {
-    "question": "Was the temple's instrumental music a divine institution or David's own invention?",
-    "sides": [
-     {
-      "position": "a divinely ordered service, described without censure",
-      "holders": [
-       "Ellicott",
-       "Keil and Delitzsch"
-      ]
-     },
-     {
-      "position": "belonging only to that dispensation, not carried into the gospel church (Clarke laying it to David's own invention)",
-      "holders": [
-       "Matthew Henry",
-       "Clarke"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: Romamti-ezer is both names of one person."
+   },
    {
-    "voice": "Adam Clarke",
-    "note": "Breaks off to disparage the whole apparatus of temple music as 'David's own invention' with which 'Christianity has nothing to do' — the sharpest dissent in the chapter."
+    "school": "grammatical-historical",
+    "prevalence": "single",
+    "summary": "Ellicott: Analysis of the lots: Asaph's and Jeduthun's guilds drawn first from one urn."
    }
   ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "the last course, Romamti-ezer",
-   "the whole lot analysed",
-   "a single urn",
-   "instrumental music and the church"
+   "the twenty-fourth lot",
+   "one urn"
   ],
+  "thin": true,
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-10-19",
+   "generated": "2026-12-25",
    "grade": "A",
    "checks": [
     "length",
@@ -1264,7 +1339,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.4
+    "expansion": 1.25
    }
   }
  }

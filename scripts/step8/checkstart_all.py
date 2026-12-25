@@ -23,7 +23,13 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-STUB = re.compile(r'\[\s*See (?:comments|notes?) on [^\]]*\]|See Gill "[^"]*"', re.I)
+STUB = re.compile(r'(?:\bVer\.\s*\d+(?:\s*[-\u2013]\s*\d+)?\.?\s*)?(?:\[\s*See (?:comments|notes?) on [^\]]*\]|See Gill "[^"]*")', re.I)
+
+# Keys whose only voice words were cut for a named editorial reason (N - theology's review), so the reader
+# shows no start line though the voices are not pure stubs. Keep the reason; the cut is recorded in the batch.
+CUT_ONLY = {
+    '1chronicles 25:17': 'CONJECTURE AGAINST THE RECEIVED TEXT: Ellicott, "omitted by accident from 25:3"',
+}
 
 
 def own_words(p, verse_words):
@@ -54,7 +60,9 @@ for ch in chs:
             vw = set(re.findall(r"[a-z]+", ' '.join(kjv.get(str(v), '') for v in range(a, b + 1)).lower()))
             said = [w for v in range(a, b + 1)
                     for p in re.findall(r'<p>(.*?)</p>', cow.get(str(v), ''), re.S) for w in own_words(p, vw)]
-            if said:
+            if said and f'{book} {ch}:{k}' in CUT_ONLY:
+                print(f'{book} {ch}:{k} STUB-ONLY (cut: {CUT_ONLY[f"{book} {ch}:{k}"]})'); ok += 1
+            elif said:
                 print(f'{book} {ch}:{k} NOTSTUB (voices say: {" ".join(said[:8])})'); bad += 1
             else:
                 print(f'{book} {ch}:{k} STUB-ONLY'); ok += 1
