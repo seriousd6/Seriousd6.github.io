@@ -21,6 +21,7 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { tidyOnExit } from './tidy-on-exit.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -1665,6 +1666,7 @@ const tidy = async () => {
 };
 // Chrome now and then fails to start on a CI runner (2026-12-22, one run in 200): try three times, each with a fresh folder.
 let profile, chrome, port = 0;
+tidyOnExit(() => ({ chrome, profile }));   // for the ways out that do not reach tidy()
 for (let attempt = 1; attempt <= 3 && !port; attempt++) {
   if (chrome) { chrome.kill(); await tidy(); console.log(`Chrome did not start; trying again (${attempt} of 3).`); }
   profile = fs.mkdtempSync(path.join(os.tmpdir(), 'kbs-pages-'));
