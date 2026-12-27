@@ -49,6 +49,8 @@
 
 > 2026-12-27 (John rewrite, full-source check: John 16 live (33 keys); every key read against every source and graded one by one; N - theology's review applied.)
 
+> 2026-12-27 (John rewrite, full-source check: John 21 live (25 keys); every key read against every source and graded one by one; N - theology's review applied.)
+
 > 2026-12-27 (Synthesis checks: a Father found only in data/commentary/fathers (such as Ambrose, or Cyril of Alexandria on John) now counts as sourced, so he is no longer flagged UNSOURCED or refused as ungrounded at stamping.)
 
 > 2026-12-25 (Church-jab sweep of the syntheses: Joshua to Esther live (158 chapters); N - theology's review applied.)

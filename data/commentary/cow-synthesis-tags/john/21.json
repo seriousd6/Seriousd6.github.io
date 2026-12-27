@@ -1,47 +1,91 @@
 {
  "1": {
   "voices": [
-   "Augustine",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
-   "John Calvin",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "Matthew Henry",
    "A.T. Robertson",
    "Marvin Vincent",
-   "John Chrysostom"
+   "Bede",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "John Gill",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The chapter is no foreign addition; the verb for showing himself points to a manifestation addressed to spiritual perception, given at the sea where Jesus had promised to meet them."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: the Gospel seemed ended, yet John goes on to relate this appearance by the sea."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: the Evangelist still labours to prove the resurrection through seven disciples once slow to believe."
+    "prevalence": "several",
+    "summary": "Augustine notes that the Gospel seemed to have ended and says the mystery of the draught was placed in the last chapter to commend it; Bede notes the Evangelist's habit of stating the fact and then the manner."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the risen Lord was seen only when he chose, and the place is named to show their fear was largely gone."
+    "summary": "Chrysostom says the risen Lord did not remain with them continually and was seen only when he condescended, his body being incorruptible; the place is named to show their fear was largely gone."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria sees a third visit given to confirm the disciples and make them steadfast in faith."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the Evangelist still labours to prove the resurrection and gathers every circumstance of the history; Gill counts this the third showing to the disciples, though not to them all."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry contrasts a weekday visit at their work with the earlier Lord's-day assemblies and holds the risen body visible only when he pleased; Poole notes the three earlier appearances were in Jerusalem."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Jamieson, Fausset and Brown hold the chapter the Evangelist's own supplement; Ellicott dates the Gospel before the close of the first century; Robertson and Vincent weigh the verb manifested; Barnes and Clarke explain why John relates this meeting so fully; Robertson denies it was the prearranged meeting."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "Is this the meeting Jesus had appointed in Galilee?",
+    "sides": [
+     {
+      "position": "The promised meeting in Galilee, which Matthew only mentions",
+      "holders": [
+       "Clarke",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "Not the appointed meeting but a visit while they waited for it",
+      "holders": [
+       "Henry",
+       "Robertson"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Charles Ellicott",
+    "note": "Uses the mistaken saying of verse 23 to set the close of the first century as the latest date for the Gospel."
+   }
+  ],
   "themes": [
-   "the chapter after the apparent close",
-   "the verb 'shewed himself'",
-   "proof of the resurrection",
-   "the risen Lord's care"
+   "a further conclusion after John 20:31",
+   "the risen Lord shows himself",
+   "a body seen only when he wills",
+   "the Sea of Tiberias",
+   "a weekday visit at their work"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -60,7 +104,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.04
+    "expansion": 0.06
    }
   }
  },
@@ -68,45 +112,537 @@
   "voices": [
    "A.T. Robertson",
    "John Lightfoot",
-   "Matthew Poole",
+   "Matthew Henry",
    "John Gill",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "John Calvin",
+   "John Wesley",
    "Albert Barnes",
-   "John Chrysostom"
+   "Matthew Poole",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Seven gathered in Galilee, five named; the sons of Zebedee are James and John, left unnamed because John is the author, and the other two perhaps Philip and Andrew; Barnes finds them waiting yet usefully employed."
-   },
-   {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Gill: they were together in one house in Galilee; Nathanael is Lightfoot's Bartholomew, and the place is the Cana of the wine."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: tentatively, only these seven are named because they arrived first or lodged close together."
+    "summary": "Augustine reads the seven disciples as pointing to the end of time, and in his Harmony holds this draught widely different from the one in Luke 5."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: they fished for want of anything to do, and by night because they were greatly afraid."
+    "summary": "Chrysostom says the others followed Peter because they were now bound to one another, and that Luke's draught was a different occasion."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says Thomas is named because his testimony is the more credible for his former unbelief; Gill names the unnamed two as Andrew and Philip, Nathanael as perhaps Bartholomew, and the four absent."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry commends disciples being much together, sees joint witnesses of one fact, and Thomas now keeping close to the apostles; Poole says these seven lodged together and so witnessed the miracle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley places them at home in one house."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson says John withholds his own and his brother's names as the author, and rejects identifying this scene with Luke 5; Lightfoot conjectures Philip and Andrew and lists the absent; Barnes sees them usefully employed while waiting for the Spirit; Jamieson, Fausset and Brown refer Nathanael to Matthew 10:3."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Finds in the seven disciples a figure of the end of time."
+   }
+  ],
   "themes": [
-   "the seven disciples",
-   "the sons of Zebedee",
-   "Nathanael of Cana",
-   "the waiting church"
+   "seven disciples together",
+   "the two unnamed",
+   "Nathanael and Bartholomew",
+   "Thomas beside Peter",
+   "joint witnesses",
+   "not the draught of Luke 5"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.57
+   }
+  }
+ },
+ "3": {
+  "voices": [
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "John Calvin",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "C.I. Scofield",
+   "John Lightfoot",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Cyril of Alexandria",
+   "Theophylact"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine holds that apostles might work a lawful craft for bread when they had no other means, as Paul did, and that the Lord kept his promise by sending the fish; Gregory says a craft sinless before conversion was sinless after, and that the night was made unlucky to heighten the miracle."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says that, with nothing yet entrusted to them, they went after their trade by night out of fear; Theophylact reads the empty night as the age before Christ when the Prophets took nothing."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria reads the fruitless night as the darkness that lay on minds before Christ came."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds the fishing no breach of Peter's office before he was clothed with new power, and says God lets believers toil in vain to teach them to value his blessing; Gill cites a Jewish rule about nets on the lake and applies the empty night to ministers who labour without success."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry rejects the view that they did amiss and commends their humility and industry; Poole says no churches could yet maintain them and that providence ordered the empty night."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott calls the words an ear-witness's account, not an abandonment of their calling; Robertson calls the proposal natural; Clarke says the support they had known was cut off; Barnes, Clarke and Jamieson, Fausset and Brown see the failure ordered to set off the miracle; Lightfoot wonders that they kept away from the appointed mountain; Vincent and Ellicott note the verb caught; Scofield sets I go against Numbers 9:17-23."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Peter right to go back to fishing?",
+    "sides": [
+     {
+      "position": "Lawful labour for bread or to avoid idleness while they waited",
+      "holders": [
+       "Augustine",
+       "Gregory the Great",
+       "Calvin",
+       "Poole",
+       "Clarke",
+       "Gill",
+       "Henry",
+       "Chrysostom",
+       "Ellicott",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "Set in contrast with Israel moving only at the Lord's command",
+      "holders": [
+       "Scofield"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Cites a tradition ascribed to Joshua limiting nets on the sea of Tiberias to the tribe whose lot it was."
+   }
+  ],
+  "themes": [
+   "I go a fishing",
+   "apostles working for bread",
+   "no breach of their calling",
+   "the empty night",
+   "providence sets off the miracle"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
+   }
+  }
+ },
+ "4": {
+  "voices": [
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Wesley",
+   "John Gill",
+   "Matthew Henry",
+   "Jerome",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Gregory the Great",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory reads the sea as the world and the shore as eternal rest, where the risen Redeemer stands; Augustine reads the shore as the end of the world; Jerome says he was the same yet not seen alike by all."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Jesus came to the weary disciples and did not at once reveal himself, so that they might talk with him."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria reads the dawn as Christ the true light rising when the devil's mist was dispersed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill gives dim light or held eyes as the cause, and sees Christ on firm ground, glorified yet mindful of his people in the waves."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says he showed himself gradually and seasonably, when they were most at a loss, and stood on the shore because they were now to make towards him; Poole thinks distance the likely cause, others their eyes holden."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says their eyes were probably holden."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson and Vincent read day as only breaking; Ellicott and Jamieson, Fausset and Brown compare the sudden appearances of John 20; Barnes and Clarke give twilight and distance, Clarke also another form; Jamieson, Fausset and Brown say they were not expecting him."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why did the disciples not know Jesus?",
+    "sides": [
+     {
+      "position": "Dim light or distance",
+      "holders": [
+       "Barnes",
+       "Clarke",
+       "Poole",
+       "Gill",
+       "Vincent"
+      ]
+     },
+     {
+      "position": "Their eyes were holden, or he took another form",
+      "holders": [
+       "Wesley",
+       "Gill",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "They were not expecting him",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Gregory the Great",
+    "note": "Reads the sea as the world and the shore as eternal rest, reached by the risen Lord."
+   }
+  ],
+  "themes": [
+   "day breaking",
+   "Jesus on the shore",
+   "not recognised",
+   "Christ near before he is known",
+   "the shore as a figure"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.96
+   }
+  }
+ },
+ "5": {
+  "voices": [
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Clement of Alexandria",
+   "John Lightfoot",
+   "John Gill",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Matthew Poole",
+   "Cyril of Alexandria"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Jesus spoke at first after a human manner, as if about to buy some of their fish."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Clement of Alexandria sees disciples addressed as children; Cyril of Alexandria reads the question as Christ seeking food for God, who thirsts for the salvation of all."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says the endearing name was meant to make him known, and applies the question to believers without spiritual food whom Christ will not let starve."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry hears a father's tender care for their bodily wants, an example to the rich, and a lesson that those who would be supplied must own their emptiness; Poole says he asked to make them attentive to the miracle."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent, Clarke and Barnes explain paidia as a familiar, affectionate address and prosphagion as what is eaten with bread, here fish, the question expecting No; Lightfoot holds the address meant to reveal him; Ellicott and Jamieson, Fausset and Brown say it would not identify him, being used to workmen or by any superior."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Children meant to make him known?",
+    "sides": [
+     {
+      "position": "Yes, a familiar name they had heard from him",
+      "holders": [
+       "Lightfoot",
+       "Gill"
+      ]
+     },
+     {
+      "position": "No, a common address like lads, used by any superior",
+      "holders": [
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Reads the question as Christ asking for food for God, who thirsts for the salvation of all."
+   }
+  ],
+  "themes": [
+   "Children",
+   "have ye any meat",
+   "a relish eaten with bread",
+   "the expected No",
+   "owning their emptiness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.42
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Cyril of Alexandria",
+   "Marvin Vincent",
+   "John Wesley",
+   "Matthew Poole",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sees an instance of power and of providence in things most minute, obedience to their Master unawares, and the apostles' success where the prophets caught little; Poole reports the draught as a presage of their success."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Christ gives advice like one of the people, they obey without knowing him, and their patience is rewarded with two proofs of his power; Gill reads the ship as the church, the right side as the elect and the casting as preaching."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: a demonstration of power, a supply for their families and an emblem of their success; Clarke notes the Ethiopic addition from Luke 5:5 and reads the multitude as souls to be converted."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: Jesus knew where the fish were, and the imperfect pictures them tugging; Jamieson, Fausset and Brown: the direction revealed his knowledge of the deep; Barnes: the reason for the right side is not known; Ellicott and Vincent: they could not draw it into the boat."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom, in the Catena, says the command gave them a sign to know him by."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria reads the night as the darkness before Christ, Moses' letter as fishing on the left and Christ's teaching as the right, and the haul as Christ gathering the saved into the Church."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the right side signifies the good alone, as the Church will be at the end of the world, unlike the mingled first draught."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why the right side?",
+    "sides": [
+     {
+      "position": "He knew where the fish were, and showed his knowledge and power",
+      "holders": [
+       "A.T. Robertson",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The reason is not known; perhaps the side nearest the shore",
+      "holders": [
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A figure of the elect, the good, or Christ's teaching above the Law",
+      "holders": [
+       "John Gill",
+       "Augustine of Hippo",
+       "Cyril of Alexandria"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Reads the left side as Moses fishing by the letter of the Law and the right as Christ's teaching."
+   }
+  ],
+  "themes": [
+   "cast on the right side",
+   "obedience to a stranger",
+   "two proofs of power",
+   "the draught as a figure",
+   "the Church at the end"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -129,345 +665,60 @@
    }
   }
  },
- "3": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Matthew Poole",
-   "John Calvin",
-   "John Gill",
-   "Albert Barnes",
-   "Marvin Vincent"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Peter's return to his trade was natural and no abandonment of his calling; the fruitless night was ordered that the miracle might shine the brighter, and Vincent notes the unusual verb for catching."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the scandal of the cross had cut off the support they had known, so they fell back on their nets."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: with churches not yet able to maintain them, honest trades were lawful, and the empty night showed Christ's power."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: Peter laid aside the exercise of his office till clothed with power; Gill: the sea's fishing rights belonged to their tribe, and ministers too may toil without success."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "'I go a fishing'",
-   "honest work and the higher calling",
-   "that night they caught nothing",
-   "providence and failure"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.27
-   }
-  }
- },
- "4": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Adam Clarke",
-   "Albert Barnes",
-   "John Wesley",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "At daybreak Jesus appears suddenly on the shore; the twilight and distance (Barnes), or their not expecting him (Jamieson, Fausset and Brown), kept them from knowing him."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Jesus was near enough to be heard, so not distance but dim light or held eyes; Christ visits his people right early."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: the twilight, and their eyes held as at Emmaus (Wesley)."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: probably their distance from him, though some think their eyes were held by providence."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Why did the disciples not know Jesus?",
-    "sides": [
-     {
-      "position": "The distance and the dim light",
-      "holders": [
-       "Adam Clarke",
-       "Albert Barnes",
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "Their eyes were held, as at Emmaus; Gill adds the dim light and denies the distance",
-      "holders": [
-       "John Gill",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "They were not expecting him",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Jesus on the shore at dawn",
-   "unrecognised at first",
-   "why they did not know him",
-   "Christ near in the fruitless hour"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.76
-   }
-  }
- },
- "5": {
-  "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
-   "John Lightfoot",
-   "Jamieson, Fausset and Brown",
-   "Matthew Poole",
-   "John Chrysostom"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Children' (paidia) is a tender diminutive used by Jesus here alone, echoed by John in his Epistle; Lightfoot thinks it might have revealed him, Jamieson, Fausset and Brown that it would not necessarily have done so."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: it means 'little children' or 'beloved children', a term of affectionate familiarity."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: he asked not from ignorance but to make them attend to the coming miracle."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: Jesus spoke first as if to buy fish, and gave the order only when they signalled that they had none."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Did the tenderness of 'Children' reveal who he was?",
-    "sides": [
-     {
-      "position": "It might have revealed him, had their eyes not been held",
-      "holders": [
-       "John Lightfoot"
-      ]
-     },
-     {
-      "position": "It would not necessarily identify him, since any superior might use it",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "'Children'",
-   "the affectionate address",
-   "'have ye any meat? No'",
-   "why Jesus asked"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.31
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Gill",
-   "A.T. Robertson",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Wesley",
-   "Cyril of Jerusalem"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill reads the draught as an allegory of the church and its elect gathered by preaching; Calvin: the disciples obey though they do not know him."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson: the right side, where Jesus knew the fish were, and the net too full to draw; Jamieson, Fausset and Brown: the direction showed his knowledge of the deep."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: the draught proves his power, supplies their families, and is an emblem of their later success."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem: a figure of the church's ingathering by the Spirit."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the miraculous draught",
-   "'cast on the right side'",
-   "obedience to his word",
-   "the net as the gospel"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.29
-   }
-  }
- },
  "7": {
   "voices": [
-   "Charles Ellicott",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
    "Albert Barnes",
-   "Adam Clarke",
    "John Gill",
+   "Bede",
+   "Charles Ellicott",
+   "Cyril of Alexandria",
+   "Jerome",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Marvin Vincent",
    "Matthew Poole",
-   "Jamieson, Fausset and Brown"
+   "John Wesley",
+   "Theophylact"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "John the contemplative perceives, Peter the active plunges in; Jamieson, Fausset and Brown hold that Peter did not mean to swim but to reach Jesus sooner than the heavy boat."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the 'fisher's coat' is an upper garment, and 'naked' means only that Peter had stripped off his outer coat."
+    "prevalence": "majority",
+    "summary": "Robertson and Jamieson, Fausset and Brown mark John's quick recognition and Peter's alacrity; Ellicott sets John's contemplation beside Peter's action; the coat is an upper garment or linen blouse and 'naked' means stripped to the undergarment; Jamieson, Fausset and Brown deny that Peter meant to swim."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the coat was a close garment worn next the flesh, good for swimming, and 'naked' means stripped for fishing."
+    "prevalence": "several",
+    "summary": "Calvin: John knew Christ by the catch, not by sight, and went before Peter in faith as Peter excelled him in zeal, not in rashness; Gill: John knew him by revelation or the catch, and the coat was a garment fit to swim in."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: Christ shows himself to those he loves; Peter, much forgiven, could not be held by the ship, girded his best clothes and waded or swam; Poole: the dispute over the coat is not worth having."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: he girded his coat in reverence and swam, for the love of Christ draws men through fire and water; Clarke: he may only have stepped in to help bring the boat to land."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Poole: the dispute over the coat is not worth having; it covered him modestly and did not hinder swimming."
+    "summary": "Chrysostom: John more lofty and clear-sighted, Peter more fervent and keen; Peter girded himself in respect and love and swam ashore."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: John, beloved for discernment and purity, grasped the sign first; Peter, always fervent, leapt in to avoid delay."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Jerome: virginity first recognizes a virgin body; Bede: John knew him by miracle, voice or memory, and Peter swam or walked through the water; Theophylact: the girding was a sign of modesty."
    }
   ],
   "debates": [
@@ -475,31 +726,44 @@
     "question": "Did Peter swim to the shore?",
     "sides": [
      {
-      "position": "The coat was suited to swimming, and he swam",
+      "position": "He swam, or waded",
       "holders": [
+       "John Chrysostom",
+       "John Wesley",
        "John Gill",
-       "Matthew Poole"
+       "Bede",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "He did not mean to swim; the water was shallow and he wished to reach Jesus before the boat",
+      "position": "He did not mean to swim; the water was shallow, or he stepped in to help with the boat",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Jamieson, Fausset and Brown",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Uncertain; the point is his zeal",
+      "holders": [
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "question": "What was the fisher's coat, and in what sense was Peter naked?",
+    "question": "Why did Peter gird on his coat?",
     "sides": [
      {
-      "position": "An upper garment, taken off for work",
+      "position": "Reverence or modesty before the Lord",
       "holders": [
-       "Adam Clarke"
+       "Charles Ellicott",
+       "John Wesley",
+       "Theophylact",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "A close garment worn next the flesh, with the body decently covered",
+      "position": "A garment fit for swimming",
       "holders": [
        "John Gill"
       ]
@@ -507,17 +771,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Jerome",
+    "note": "Says John knew him first because virginity is the first to recognize a virgin body."
+   }
+  ],
   "themes": [
-   "'It is the Lord'",
+   "It is the Lord",
    "John perceives, Peter acts",
    "the fisher's coat",
-   "love outrunning shame"
+   "swimming or wading",
+   "much forgiven, loving much"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -536,7 +806,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.36
    }
   }
  },
@@ -545,38 +815,72 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "Marvin Vincent",
+   "John Gill",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Chrysostom",
    "Adam Clarke",
-   "John Gill"
+   "Cyril of Alexandria",
+   "Matthew Henry",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Bede"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The six come in the boat, not a smaller one, about a hundred yards from land, dragging the net; the exactness is an eyewitness's."
+    "summary": "Ellicott, Robertson and Vincent treat ship and boat as the same vessel and the distance as about a hundred yards, which let them tow the net; Barnes gives about 350 feet."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the others came slowly yet came; some serve as the church's eyes, others as its hands, and those who drag the net are not to be censured as worldly; martyrs and natural deaths alike reach the shore. Poole: they dragged the net because it was too heavy to lift."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the others stayed to bring ship and net safe to shore, an emblem of ministers who keep at the work and bring souls to Christ; Calvin: all come to Christ at length."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the net was drawn in the ancient way, and Christ's power had collected the fish where he bade them cast."
+    "summary": "Clarke: a shore net dragged to land, and Christ's power had gathered the fish where he bade them cast."
    },
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill: the rest stayed in the boat because they did not choose to expose themselves as Peter did and the loaded boat needed hands."
+    "summary": "Chrysostom: they were only two hundred cubits off, yet Peter could not wait for the boat."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the rest followed Peter's lead with the ship, dragging the net."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the two hundred cubits as the elect of circumcision and uncircumcision; Bede as the twofold love of God and neighbour."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the two hundred cubits as the twofold grace of love of God and neighbour."
+   }
+  ],
   "themes": [
-   "dragging the net to shore",
+   "the boat",
    "two hundred cubits",
-   "why the others stayed in the boat",
-   "eyewitness exactness"
+   "dragging the net",
+   "why the others stayed",
+   "the church's eyes and hands"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -595,7 +899,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.62
+    "expansion": 0.82
    }
   }
  },
@@ -603,17 +907,24 @@
   "voices": [
    "Charles Ellicott",
    "A.T. Robertson",
+   "Marvin Vincent",
    "John Gill",
+   "Augustine of Hippo",
    "Adam Clarke",
    "Matthew Poole",
    "Jamieson, Fausset and Brown",
-   "Albert Barnes"
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Bede"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "The vivid present and the fire of coals recalling 18:18; Jamieson, Fausset and Brown see an unseen agency like Elijah's meal, while Barnes finds no reason to suppose a miracle."
+    "summary": "Ellicott and Robertson mark the vivid present; Vincent reads the going ashore of the boatmen; the fire of coals recalls John 18:18; Ellicott notes the singular fish, perhaps collective; Jamieson, Fausset and Brown see an unseen agency like Elijah's meal, while Barnes finds no reason to suppose a miracle."
    },
    {
     "school": "wesleyan-arminian",
@@ -622,13 +933,28 @@
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: the fish could not be theirs, the net being not yet emptied; the meal was Christ's own preparing and a proof of his deity."
+    "prevalence": "several",
+    "summary": "Gill: the fish could not be theirs, the meal was Christ's preparing and a proof of his deity, a pledge of provision for ministers and of heavenly refreshment; Calvin lists the coals, fish and bread among the circumstances."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: most probably Christ created fish, coals and bread; Henry: we need not ask whence it came, any more than Elijah's ravens' meat; a plain meal showing his care and returning their kindness."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Poole: it is most probable that Christ created fish, coals and bread; he also reports a view that the verse is out of order."
+    "summary": "Chrysostom: a sign, for he no longer worked on matter already existing as before the Crucifixion."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: Christ kindled the fire and caught the fish by his own power, of design, the firstfruits before the apostles' multitude."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: the bread was not on the coals; the roasted fish is Christ having suffered and he is the bread from heaven; Bede: Christ hid in the waters of human nature."
    }
   ],
   "debates": [
@@ -636,34 +962,48 @@
     "question": "Was the breakfast on the shore a new miracle?",
     "sides": [
      {
-      "position": "Yes: Christ prepared the whole by his divine power",
+      "position": "Yes: Christ prepared it by his own power",
       "holders": [
        "Adam Clarke",
        "John Gill",
        "Matthew Poole",
-       "Jamieson, Fausset and Brown"
+       "Jamieson, Fausset and Brown",
+       "John Chrysostom",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "No: no miracle is mentioned, so there is no reason to suppose one",
+      "position": "No miracle is mentioned, so none need be supposed",
       "holders": [
        "Albert Barnes"
+      ]
+     },
+     {
+      "position": "We need not be curious whence it came",
+      "holders": [
+       "Matthew Henry"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Reads the one fish Christ caught as the firstfruits before the apostles' multitude."
+   }
+  ],
   "themes": [
    "the fire of coals",
-   "the meal prepared",
+   "fish and bread",
    "was it a miracle",
-   "echo of the denial-fire"
+   "Christ's provision",
+   "the fish as Christ who suffered"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -682,48 +1022,75 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.77
+    "expansion": 0.86
    }
   }
  },
  "10": {
   "voices": [
-   "John Gill",
    "Charles Ellicott",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Theophylact",
+   "John Chrysostom",
    "A.T. Robertson",
    "Marvin Vincent",
    "John Calvin",
+   "Matthew Henry",
+   "Cyril of Alexandria",
    "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill gives the reasons for bringing some of the catch (enough for all, a fuller view of the miracle) and an emblem of souls added; Calvin: the catch is called theirs yet is God's gift, as with our daily bread."
-   },
-   {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott takes the command as obeyed; Jamieson, Fausset and Brown note the double supply; Robertson and Vincent handle the grammar, Robertson stressing Christ's direction and Vincent quoting Bengel on the Lord's courtesy."
+    "summary": "Ellicott: they obeyed, furnishing part of the meal; Jamieson, Fausset and Brown: the double supply, his and theirs; Robertson: they caught the fish by Christ's direction; Vincent: fish as food, with Bengel on the Lord's courtesy in calling the catch theirs."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: some of the catch added to Christ's, so that all had enough and saw the miracle better, an emblem of souls added by the ministry; Calvin: the catch called theirs as we call our daily bread ours, yet it comes from God's blessing."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: not that he needed it, but that they might eat the labour of their hands, use his gifts, taste his spiritual entertainment, and as ministers bring all they catch to him; Poole counts a complication of miracles."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Poole counts the wonders folded into the scene."
+    "summary": "Chrysostom: the order showed it was no appearance; he ate in condescension, in proof of the Resurrection."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the disciples took the multitude by his divine bidding and laid it before him."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: they surely obeyed; the meal joined their fish to his; the command shows that all who hope partake in this great sacrament; Theophylact: the order showed it was no vision."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the command as showing that the whole Church, joined to Christ the roasted fish, partakes in this great sacrament."
+   }
+  ],
   "themes": [
-   "Christ's provision",
-   "human labour and divine gift",
-   "his catch and theirs"
+   "bring of the fish",
+   "his supply and theirs",
+   "no vision",
+   "the catch called theirs",
+   "fishers bringing their catch to Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -742,7 +1109,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.91
+    "expansion": 1.17
    }
   }
  },
@@ -751,34 +1118,89 @@
    "Charles Ellicott",
    "A.T. Robertson",
    "John Gill",
+   "Matthew Henry",
    "Albert Barnes",
    "Marvin Vincent",
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Theophylact",
+   "Matthew Poole",
    "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Peter draws the net ashore with 153 great fish, an eyewitness's exact count; Jamieson, Fausset and Brown read the broken and unbroken nets as the difficulty and the security of keeping converts, and ask whether the ready fish stand for those Jesus gathers himself."
+    "summary": "Ellicott: Peter went up 'therefore', at Christ's command; the great fish were counted with St. John's exactness; no clue to a mystical number, but the earlier draught is the visible Church and this one God's elect. Robertson: Peter did what they had failed to do; the fish were actually counted. Vincent: 'great fishes' against the lake's small fish. Jamieson, Fausset and Brown: the earlier breaking net was the difficulty of keeping converts; this one recalls John 10:28. Barnes: an unusual draught after a fruitless night."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: Peter drew the net with others helping; he knows no mystery in the number, rejects Grotius's figure, and prefers 'a collection from all sorts of people'."
+    "summary": "Gill: Peter drew the net with others; he knows no mystery in the number, rejects Grotius's proselytes and prefers 'all sorts of people'; the unbroken net is the power of God attending the Gospel."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: Peter's ready obedience; Christ made the haul easy; the surplus could be sold; the gospel net held three thousand in a day. Poole: the unbroken net is one of a complication of miracles."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: ten for the law and seven for the Spirit give 153 by addition, all who share the Spirit's grace; the unbroken net is the Church of the good alone, without schism. Gregory the Great: seven and ten by three give fifty-one, rest in unity; Peter, to whom the Church was committed, draws the fish ashore."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the hundred is the complement of the nations, the fifty the elect remnant of Israel, the three the Trinity."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: the catch and the unbroken net were no ordinary signs; Theophylact: the unbroken net is another miracle."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Does the number 153 carry a hidden meaning?",
+    "sides": [
+     {
+      "position": "Yes: a figure built from ten and seven, or from the nations, a remnant and the Trinity",
+      "holders": [
+       "Augustine of Hippo",
+       "Gregory the Great",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "Perhaps a collection from all sorts of people, though the mystery is unknown",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Mentioned as the exact count of an unusual catch, with no mystical meaning shown",
+      "holders": [
+       "Charles Ellicott",
+       "A.T. Robertson",
+       "Albert Barnes"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "an hundred and fifty and three",
    "the unbroken net",
-   "Peter and the others",
-   "those Christ gathers himself"
+   "Peter draws the net ashore",
+   "the earlier draught compared"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -797,40 +1219,65 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.41
    }
   }
  },
  "12": {
   "voices": [
    "A.T. Robertson",
+   "Albert Barnes",
+   "Matthew Poole",
+   "C.I. Scofield",
    "Marvin Vincent",
-   "John Calvin",
+   "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "Charles Ellicott",
    "John Chrysostom",
-   "Augustine",
+   "Jerome",
    "Augustine of Hippo",
-   "Jamieson, Fausset and Brown"
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'Come and dine' is 'break your fast'; the verb 'ask' implies careful inquiry (Vincent); Jamieson, Fausset and Brown: they feared being upbraided for unbelief."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: Christ ate not from need but to show the resurrection real; none dared even to doubt, since a doubter would have had to ask."
+    "prevalence": "majority",
+    "summary": "'Dine' is 'break your fast', the morning meal (Robertson, Barnes, Vincent, Scofield); Ellicott: reverent silence, wanting assurance in his own words; Vincent: 'ask' is careful inquiry; Robertson: the restraint of silence continued; Jamieson, Fausset and Brown: they feared being upbraided for unbelief."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin: their silence was shame arising from reverence, not doubt."
+    "prevalence": "several",
+    "summary": "Calvin: the signs were so plain that they feared doing him wrong by asking; Gill: 'come and dine' is with himself, and the question would have looked like insolence or unbelief."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: he treats them as friends; they would not betray their own folly, and groundless doubts must be stifled; Poole: they knew him by the miracle and feared a sharp reproof."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the word means any early meal; an awe of Christ's Deity had possessed them since Thomas's confession; Wesley: our Lord needed not food, and none asked a needless question."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: the evidence was so great that none dared even to doubt; the risen lose the need, not the power, of eating. Jerome: they durst not ask because they knew he was God, and ate with him because he was man. Gregory the Great: the seven at the feast figure those full of the sevenfold grace."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: his form was altered and awesome, and fear checked their wish to ask."
+    "summary": "Chrysostom: his altered, awesome form made them wish to ask, but fear checked them; he ate to show the resurrection real."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the invitation promises that after their labour they will sit at his table with food no tongue can name."
    }
   ],
   "debates": [
@@ -838,22 +1285,29 @@
     "question": "What kept the disciples from asking 'Who art thou?'",
     "sides": [
      {
-      "position": "Reverent awe at his altered, awesome form",
+      "position": "Reverent awe before his altered form or his Deity",
       "holders": [
+       "John Chrysostom",
+       "Adam Clarke",
+       "Jerome",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The evidence was too plain for anyone to doubt or ask",
+      "holders": [
+       "Augustine of Hippo",
        "John Calvin",
-       "John Chrysostom"
+       "John Wesley"
       ]
      },
      {
-      "position": "The evidence was so great that no one dared even to doubt",
+      "position": "Fear of reproof for unbelief, or of looking foolish or insolent",
       "holders": [
-       "Augustine of Hippo"
-      ]
-     },
-     {
-      "position": "Fear of being upbraided for unbelief",
-      "holders": [
-       "Jamieson, Fausset and Brown"
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "John Gill",
+       "Matthew Henry"
       ]
      }
     ]
@@ -862,14 +1316,15 @@
   "outliers": [],
   "themes": [
    "'Come and dine'",
-   "the lakeside breakfast",
-   "why they dared not ask",
-   "reality of the resurrection"
+   "breakfast on the shore",
+   "why they durst not ask",
+   "known as man, adored as God",
+   "the risen body and food"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -888,59 +1343,98 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.19
+    "expansion": 0.25
    }
   }
  },
  "13": {
   "voices": [
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "A.T. Robertson",
    "John Gill",
-   "Charles Ellicott",
+   "Matthew Henry",
+   "Clement of Alexandria",
+   "Albert Barnes",
    "Adam Clarke",
-   "Marvin Vincent",
    "Matthew Poole",
-   "Augustine of Hippo"
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson: the vivid presents show Jesus as host; Ellicott hears an echo of the Last Supper; Vincent: the text says only that he gave."
+    "prevalence": "majority",
+    "summary": "Ellicott: 'the bread' and 'the fish' already on the coals, recalling the Last Supper; Jamieson, Fausset and Brown compare Luke 24:30; Vincent: the article points to Jesus' own provision, and nothing is said of his eating; Robertson: Jesus acts as host at his last meal with the seven; Barnes: he gave them food, and the meeting was to convince them he had truly risen."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill: he took the bread as master of the feast, asked a blessing and gave thanks."
+    "summary": "Gill: Christ takes his place as master of the feast, blesses and gives thanks; he feeds his people with what is of his own preparing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: he carved for them and put the food in their hands, as we owe him the application as well as the purchase of redemption; plain fare; he ate to show a true body. Poole: he ate (Acts 10:41) to show his body no phantasm, not to satisfy hunger."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: he ate with them as well (Luke 24:43)."
+    "summary": "Clarke: he ate with them, as Luke says."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Poole: he certainly ate, to prove his body real and no phantasm, but not from hunger."
+    "summary": "Chrysostom: John does not say he ate; how he did is not ours to say; it was condescension, in proof of the Resurrection."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine: the roasted fish is Christ having suffered and he is the bread from heaven; the 153 fishes signify the Church hereafter among the good alone."
+    "summary": "Augustine: 'they saw' is supplied for the bread; the roasted fish is Christ having suffered and he is the bread from heaven; the seven figure the whole community."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: Christ gives the food, a type of the blessings he will give; Clement of Alexandria: the loaves and cooked fishes are an example of simple food."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Did Jesus eat at this meal?",
+    "sides": [
+     {
+      "position": "The text says only that he gave them food",
+      "holders": [
+       "Albert Barnes",
+       "Marvin Vincent",
+       "John Chrysostom"
+      ]
+     },
+     {
+      "position": "He ate, to prove his body real, not from hunger",
+      "holders": [
+       "Adam Clarke",
+       "Matthew Poole",
+       "Matthew Henry"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "Jesus as host",
    "'taketh bread, and giveth them'",
    "did he eat",
-   "the meal as symbol"
+   "the roasted fish and the bread from heaven",
+   "plain fare"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -959,47 +1453,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.43
    }
   }
  },
  "14": {
   "voices": [
    "A.T. Robertson",
-   "Adam Clarke",
-   "John Gill",
    "Charles Ellicott",
    "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Augustine of Hippo",
    "Matthew Poole",
    "John Calvin",
-   "John Chrysostom"
+   "John Gill",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "'The third time' counts manifestations to the disciples as a body; Vincent: Mary is not counted because the Evangelist says 'to his disciples'."
+    "summary": "Robertson: 'to the disciples', with four other appearances already; Ellicott: the writer gives his own witness and counts only the Ten and the Eleven; Vincent: Mary is not counted because he says 'to his disciples'; Jamieson, Fausset and Brown: his assembled disciples; Barnes refers to his harmony."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke numbers the manifestations; Wesley reads the ordinal of the times he appeared to so many together."
+    "summary": "Clarke: the third meeting of all or most of them, but the seventh manifestation on collating the evangelists, with up to eleven in all and perhaps others unrecorded; Wesley: the times he appeared to so many together."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: the number refers to days, not manifestations; his Harmony places the Galilean mountain appearance after this one."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the number refers to the distance of time, and all of one day counts as one; Gill: more appearances than three were made, but to particular persons."
+    "summary": "Calvin: the number refers to the distance of time, a day's appearances counting as one; Gill: the third day, more appearances to particular persons, three principal ones confirming the resurrection."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: 'third time' means the third day, the four appearances on resurrection day counting as one."
+    "prevalence": "several",
+    "summary": "Poole: the four resurrection-day appearances count as one time; Henry: by days or by assemblies, the vision trebled because the thing was certain; perhaps the last."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the fish were brought to show no mere appearance, and the manner of his eating is not ours to say."
+    "summary": "Chrysostom: the count shows he no longer stayed with them continually; let us strive to see that admirable Face."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: a third visit to confirm their minds and free them from all wavering."
    }
   ],
   "debates": [
@@ -1007,20 +1516,23 @@
     "question": "What does 'the third time' count?",
     "sides": [
      {
-      "position": "Appearances to the assembled disciples, leaving out Mary and the other individuals",
+      "position": "Appearances to the disciples gathered together",
       "holders": [
        "A.T. Robertson",
+       "Charles Ellicott",
        "Marvin Vincent",
-       "Adam Clarke",
-       "John Gill",
-       "John Wesley"
+       "Jamieson, Fausset and Brown",
+       "John Wesley",
+       "Adam Clarke"
       ]
      },
      {
-      "position": "Days, so that all the appearances of one day count as one",
+      "position": "Days, all the appearances of one day counting as one",
       "holders": [
+       "Augustine of Hippo",
        "Matthew Poole",
-       "John Calvin"
+       "John Calvin",
+       "John Gill"
       ]
      }
     ]
@@ -1030,13 +1542,13 @@
   "themes": [
    "'the third time'",
    "counting the appearances",
-   "attested resurrection",
-   "the manner of the meal"
+   "the resurrection confirmed",
+   "seeing his Face"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1061,90 +1573,84 @@
  },
  "15": {
   "voices": [
+   "Charles Ellicott",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "John Wesley",
    "A.T. Robertson",
    "Albert Barnes",
-   "John Gill",
    "John Lightfoot",
-   "Adam Clarke",
-   "Marvin Vincent",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
    "C.I. Scofield",
    "Augustine of Hippo",
-   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Calvin",
    "John Chrysostom",
+   "Gregory the Great",
    "Theophylact",
-   "Matthew Poole",
-   "John Calvin"
+   "Leo the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "'More than these' recalls Peter's boast (Mk 14:29); Robertson finds phileo humbler, Vincent finds agapas the colder word to Peter; Jamieson, Fausset and Brown: Peter was not exactly reinstated, and 'lambs' are the young and tender."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: love and liking are one thing, as amas and diligis show; the thrice repeated charge warns pastors against feeding the flock as their own."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: love is proved by care for the flock and Peter was the leader; Theophylact: the superintendence is committed to Peter."
+    "prevalence": "majority",
+    "summary": "Ellicott: 'Simon, son of John' addresses one true to his natural rather than his apostolic name; 'these' are the disciples; Peter's love dares not claim a fixed determination of the will. Robertson: Christ probes Peter's heart; phileo is the humbler word. Vincent: agapas is nobler but to Peter the colder; Godet's two fires of coal. Jamieson, Fausset and Brown: lambs are young and tender disciples; Peter was never actually excluded. Barnes: 'these' probably the apostles; a humbled soul; feeding is nourishing."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Peter is restored to the apostolic rank his denial had forfeited; Gill: 'more than these' means more than the other disciples loved him, and the right reading is 'son of Jonas'."
+    "summary": "Calvin: Peter restored to his rank of honor; feeding is governing by the ministry of the word under Christ; nothing was given to Peter that is not given to all ministers. Gill: more than the other disciples love Christ; lambs are weak believers."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole: 'lambs' means the community, and the commission to Peter gives no primacy; Scofield: phileo is a lesser degree of love than agapas."
+    "summary": "Henry: Christ avoids the name Peter; Peter's reply is the more emphatic word; a charge to serve gives no power to lord it over the shepherds. Poole: the same power was given to all the disciples. Lightfoot: 'especially more than St. John', a reproof of Peter's confidence. Scofield: phileo a lesser degree of love."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: a triple confession repairs the triple denial; lambs are young converts. Wesley: more than thy fellow disciples do; lambs the weakest and tenderest."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: love's office is to feed the flock as fear's was to deny; a sentinel against pastors who feed it as their own; love and liking are one. Gregory the Great: the care of feeding is the proof of loving. Leo the Great: the care of feeding the sheep was entrusted more especially to Peter."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: tender care for our neighbour wins favour; Peter, leader of the band, receives the chief authority among the brethren. Theophylact: the superintendence is committed to Peter, not to the others."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Clarke: the triple confession repairs the triple denial."
+    "summary": "Cyril of Alexandria: forgiven more, Peter might love more; the threefold confession is a renewal of his apostleship."
    }
   ],
   "debates": [
    {
-    "question": "What does 'more than these' mean?",
+    "question": "How do agapao and phileo differ here?",
     "sides": [
      {
-      "position": "More than the other disciples love me",
+      "position": "Peter's phileo is the humbler or lesser word",
       "holders": [
        "A.T. Robertson",
-       "John Gill",
-       "John Lightfoot"
+       "C.I. Scofield",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "Perhaps more than the boats and nets, or more than the men standing by",
+      "position": "Peter's phileo is the warmer or more emphatic word",
       "holders": [
-       "Albert Barnes"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is there a difference between agapao and phileo here?",
-    "sides": [
-     {
-      "position": "Phileo is the humbler or lesser word",
-      "holders": [
-       "A.T. Robertson",
-       "C.I. Scofield"
+       "Marvin Vincent",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "Agapas is the colder word to Peter, who answers with the warmer one",
-      "holders": [
-       "Marvin Vincent"
-      ]
-     },
-     {
-      "position": "The two words are one and the same",
+      "position": "The two words mean the same",
       "holders": [
        "Augustine of Hippo"
       ]
@@ -1152,19 +1658,22 @@
     ]
    },
    {
-    "question": "Did the commission give Peter authority over the other apostles?",
+    "question": "Did the charge give Peter authority over the other apostles?",
     "sides": [
      {
-      "position": "The superintendence of the flock was committed to Peter",
+      "position": "Yes: the chief authority or superintendence was committed to him",
       "holders": [
+       "John Chrysostom",
        "Theophylact",
-       "John Chrysostom"
+       "Leo the Great"
       ]
      },
      {
-      "position": "The power was given to all the eleven alike",
+      "position": "No: the same charge and power were given to all the apostles and ministers",
       "holders": [
-       "Matthew Poole"
+       "Matthew Poole",
+       "John Calvin",
+       "Matthew Henry"
       ]
      }
     ]
@@ -1173,15 +1682,16 @@
   "outliers": [],
   "themes": [
    "'lovest thou me?'",
-   "triple confession for triple denial",
+   "'more than these'",
    "agapao and phileo",
    "'Feed my lambs'",
+   "triple confession for triple denial",
    "Peter restored"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1206,50 +1716,99 @@
  },
  "16": {
   "voices": [
-   "John Gill",
    "Charles Ellicott",
    "A.T. Robertson",
+   "John Gill",
+   "Matthew Henry",
    "Jamieson, Fausset and Brown",
-   "Matthew Poole",
+   "Marvin Vincent",
+   "C.I. Scofield",
+   "Augustine of Hippo",
+   "Adam Clarke",
    "Albert Barnes",
+   "Cyril of Alexandria",
+   "John Calvin",
    "John Chrysostom",
-   "John Calvin"
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The second question drops 'more than these' and presses on Peter's love; the charge is the fuller shepherding, guiding and guarding (Robertson, Barnes); Jamieson, Fausset and Brown: the comparison is dropped out of tenderness."
+    "prevalence": "majority",
+    "summary": "Ellicott: the question repeated without 'more than these'; the Lord's word is the higher love, Peter's personal attachment; 'be a shepherd of My sheep', with 'little sheep' in the Vatican and Paris manuscripts. Robertson: Jesus challenges Peter's own statement; poimaine, 'shepherd my lambs'. Vincent: Christ again uses the colder word. Jamieson, Fausset and Brown: the comparison dropped by the tender Physician; tending is the abiding exercise of the vocation. Barnes: the verb means governing, guiding, protecting; 'my sheep' is the church in general."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the flock are Christ's own sheep who hear his voice, though teachers must try to tame even the wolfish; Gill: 'my sheep' are the lost sheep of Israel and the Gentile sheep."
+    "summary": "Calvin: Christ commits only his own sheep, yet teachers must try to tame the wolfish, and the Spirit tames bears and lions. Gill: Christ observed Peter's modesty; the sheep are the lost sheep of Israel and the Gentile sheep, fed and not lorded over."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the comparison left out because Peter modestly left it out; poimaine means all the offices of a shepherd. Poole: most of the ancients refer the threefold question to the three denials; others to three ways of feeding or three flocks. Scofield: agapas deep love, phileo a lesser degree; tend, 1 Peter 5:1-3."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Poole: reports four explanations of the threefold question, from the denials to the three flocks."
+    "summary": "Clarke: poimaino means to tend, guide, govern and defend, not merely to offer the bread of life; the later Syriac adds 'If thou lovest me and esteemest me, feed my sheep'."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: Peter used one word throughout, and Scripture makes no distinction between amor, dilectio and caritas."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: Peter was singled out as the leader, and the chief authority among the brethren was put into his hands."
+    "summary": "Chrysostom: 'If thou lovest Me, preside over thy brethren', and give for the sheep the life promised to Christ."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: after each confession Christ tells Peter in different words to take thought of his sheep."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Which verb of love is the warmer in the second question?",
+    "sides": [
+     {
+      "position": "The Lord's word is the higher or deeper love; Peter's the lesser or personal",
+      "holders": [
+       "C.I. Scofield",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "The Lord's word is the colder; Peter's the word of personal affection",
+      "holders": [
+       "Marvin Vincent"
+      ]
+     },
+     {
+      "position": "The words make no real distinction",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the second question",
-   "'Feed my sheep' (shepherd)",
+   "'more than these' dropped",
+   "agapao and phileo",
+   "'Feed my sheep': tend as a shepherd",
+   "little sheep",
    "whose sheep",
    "why three times"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1267,35 +1826,66 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.46
+    "expansion": 0.45
    }
   }
  },
  "17": {
   "voices": [
-   "Albert Barnes",
    "Charles Ellicott",
-   "John Gill",
-   "John Calvin",
-   "John Chrysostom",
    "A.T. Robertson",
-   "Marvin Vincent"
+   "C.I. Scofield",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "John Gill",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Adam Clarke",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Ambrose of Milan",
+   "Theophylact",
+   "Cyril of Alexandria",
+   "Alcuin",
+   "John Lightfoot",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The third question, on Peter's own word phileo, grieves him; Robertson holds the distinction preserved, while Vincent rejects Westcott's humility explanation; Ellicott works through the reading 'little sheep'."
+    "prevalence": "majority",
+    "summary": "Ellicott: the Lord takes Peter's own word, and the question cuts to the quick; 'little sheep' the better reading, the difference lying in the verbs. Robertson: here the distinction of the two verbs is preserved; the third question recalls the denials. Vincent: Jesus adopts Peter's word; Westcott's humility reading refines too much. Jamieson, Fausset and Brown: the Physician's deepest incision, then full restoration. Barnes: the same charge given to all the apostles, arising from the denial."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Peter did not see the purpose and thought himself accused; Gill: he was grieved by the denials recalled and by his love seeming suspected, and a true believer's love is never lost."
+    "summary": "Calvin: Peter did not see Christ's purpose; rulers of the Church must scrutinise their zeal. Gill: grief at the memory of the denials and at seeming suspicion; an appeal to the omniscient God."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: grief at remembered sin and fear of a further fall; what Christ said to Peter he said to all. Scofield: the Lord takes Peter's word. Lightfoot: the threefold Feed answers to the Gentiles, the Jew, and the Israelites of the ten tribes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke, citing Chrysostom: Peter feared that Christ saw something in his heart which he saw not himself."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Peter grieved as if Christ did not see his faith, yet Christ knew him better than he knew himself. Ambrose: little lambs, lambs, sheep. Alcuin: feeding is preaching and living what is preached. Gregory the Great: the care of the whole Church committed to Peter."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: Peter feared he might think he loved and not love; 'all things' means things present and to come. Theophylact: lambs the newly initiated, sheep the perfected; the threefold confession at baptism."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Chrysostom: Peter was troubled by self-distrust, and Christ asked a third time from great trust, to show how he valued the flock."
+    "summary": "Cyril of Alexandria: a type for the Churches, which ask a threefold confession at baptism."
    }
   ],
   "debates": [
@@ -1303,16 +1893,46 @@
     "question": "Why was Peter grieved at the third question?",
     "sides": [
      {
-      "position": "His love, which he knew was unfeigned, seemed to be doubted",
+      "position": "It recalled his threefold denial",
       "holders": [
-       "Charles Ellicott",
-       "John Gill"
+       "A.T. Robertson",
+       "John Gill",
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "He feared that he might think he loved and not love, as before",
+      "position": "His love seemed to be doubted or he felt himself accused",
       "holders": [
-       "John Chrysostom"
+       "John Gill",
+       "John Calvin",
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "He feared some further fall or self-deception",
+      "holders": [
+       "Matthew Henry",
+       "John Chrysostom",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the charge given to Peter alone?",
+    "sides": [
+     {
+      "position": "The care of the whole Church was committed to Peter",
+      "holders": [
+       "Gregory the Great"
+      ]
+     },
+     {
+      "position": "The same charge was given to all the disciples",
+      "holders": [
+       "Albert Barnes",
+       "Matthew Henry"
       ]
      }
     ]
@@ -1322,14 +1942,16 @@
   "themes": [
    "the third question",
    "Peter grieved",
-   "'thou knowest all things'",
-   "love that is never lost"
+   "'Thou knowest all things'",
+   "phileo taken up",
+   "little sheep",
+   "threefold confession at baptism"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1347,72 +1969,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.24
    }
   }
  },
  "18": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Marvin Vincent",
-   "John Gill",
-   "Jamieson, Fausset and Brown",
-   "Matthew Poole",
+   "John Calvin",
    "John Chrysostom",
-   "John Calvin"
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Wesley",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "Tertullian",
+   "Adam Clarke",
+   "Matthew Poole",
+   "Cyril of Alexandria",
+   "Origen"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The contrast of free youth and bound age foretells a martyr's death; Vincent finds the crucifixion allusion fanciful, Jamieson, Fausset and Brown think the hands stretched to be bound, not necessarily on a cross."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: 'stretch forth thy hands' and being girded and carried describe crucifixion."
+    "prevalence": "majority",
+    "summary": "Ellicott: three matching pairs; Peter in middle age; Tertullian took the words of crucifixion, but the order of girding and carrying tells against it, and the stretched hands are a gesture of surrender. Robertson: imperfects of customary action. Vincent: the cross allusion is fanciful, the words express the helplessness of age; tradition of crucifixion head downward at Rome. Barnes: the girding denotes freedom; Peter asked to be crucified head downward. Jamieson, Fausset and Brown: bound for execution, not necessarily on a cross, though the tradition is not to be doubted."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: Christ arms Peter for the coming warfare; Gill: the stretching and girding are a prisoner's binding, on the cross or under the crossbeam."
+    "summary": "Calvin: Christ arms Peter for the coming warfare; girding means the ordering of life; better to be ignorant of the manner of death than trust doubtful fables; the contest of flesh and Spirit, and the martyrs' fear like ours. Gill: girding is binding as a prisoner, to the cross or the crossbeam; Peter lived to Nero's time."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: tradition reports crucifixion, but the manner cannot be certainly affirmed; the Evangelist assures only a martyr's death."
+    "prevalence": "several",
+    "summary": "Henry: those who follow Christ no longer gird themselves; the Christian does not put off the man. Poole: which way Peter died cannot be certainly affirmed."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: Peter lived about thirty-six years more; the condemned were tied to the cross till the nails were driven. Clarke: Wetstein's Roman yoke; Peter loved his life less than his God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: the stretched hands mean crucifixion; Peter came to death unwillingly but conquered it willingly; without its grievousness the martyrs' glory would be less. Tertullian: Peter girded by another when bound to the cross."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the prophecy was meant to rouse Peter, since in Christ's service old age is no hindrance but excellence the brighter."
+    "summary": "Chrysostom: the prophecy shows trust; Christ gives back Peter's desire; 'whither thou wouldest not' is natural feeling; in Christ's service old age makes excellence brighter."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: the place where the persecutors had fixed the cross; no saint suffers death of his own free choice. Origen: few are ready to pass at once from this life."
    }
   ],
   "debates": [
    {
-    "question": "What do 'stretch forth thy hands' and being girded mean?",
+    "question": "Do the stretched hands foretell crucifixion?",
     "sides": [
      {
-      "position": "A plain description of crucifixion",
+      "position": "Yes, or probably: crucifixion or binding to the cross",
       "holders": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Only the helplessness of age",
-      "holders": [
-       "Marvin Vincent"
-      ]
-     },
-     {
-      "position": "Being bound as a prisoner for execution, on a cross or carrying its beam",
-      "holders": [
+       "Augustine of Hippo",
+       "Tertullian",
        "John Gill",
+       "John Wesley",
        "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "No: a gesture of surrender, the helplessness of age, or the ordering of life",
+      "holders": [
+       "Charles Ellicott",
+       "Marvin Vincent",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "The manner cannot be certainly known",
+      "holders": [
+       "Matthew Poole",
+       "John Calvin"
       ]
      }
     ]
@@ -1420,16 +2063,18 @@
   ],
   "outliers": [],
   "themes": [
-   "'another shall gird thee'",
-   "Peter's martyrdom foretold",
-   "crucifixion or not",
-   "the denier made a martyr"
+   "Peter's death foretold",
+   "young and old",
+   "girding",
+   "stretched hands",
+   "'whither thou wouldest not'",
+   "natural fear of death"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1454,64 +2099,85 @@
  "19": {
   "voices": [
    "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
    "John Gill",
-   "Jamieson, Fausset and Brown",
    "Albert Barnes",
    "Adam Clarke",
-   "A.T. Robertson",
-   "Augustine",
-   "Augustine of Hippo",
+   "Jerome",
    "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "Cyril of Alexandria",
+   "Theophylact"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "John's own comment (cf. 12:33; 18:32): the death foretold was a martyr's, glorifying God, with the tradition of crucifixion at Rome head downward; Jamieson, Fausset and Brown stress the honour of dying for his Master."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: why 'Follow me' to Peter alone is no small question; Peter stands for the Church in its labour, John for the contemplative life awaiting Christ, and Peter represents the whole Church in the keys."
+    "prevalence": "majority",
+    "summary": "Ellicott: the Evangelist's comment marks martyrdom, not specially crucifixion; 'glorify God' became the Church's word for martyrdom; 'Follow me' recalls the first call, the cross and John 13:36. Robertson: a martyr's death, the head-downward tradition not plain here. Vincent: by what manner of death. Barnes: a violent death that honours God. Jamieson, Fausset and Brown: the honour of dying for his Master; following means taking up the cross."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the death sealed the gospel with blood, with the resurrection as its comfort; Gill: the words foretell the very kind of death, crucifixion."
+    "summary": "Calvin: a highly emphatic commendation of those who seal the Gospel with their blood; 'follow your leader' to death, softened by the resurrection. Gill: the very kind of death, crucifixion at Rome; 'Follow me' literal and spiritual."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: God appoints each one's death; the blood of the martyrs the seed of the church; 'Follow me' confirms the restoration and explains the prophecy. Poole: the sense of 'Follow me' uncertain, perhaps explained by 2 Peter 1:14."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: tradition of Peter's crucifixion head downward; Wesley: the saints glorify God chiefly by suffering."
+    "summary": "Wesley: the saints glorify God chiefly by suffering; 'Follow me' shows his death. Clarke: ancient writers report crucifixion head downwards about thirty-four years later; the sense of 'Follow me' uncertain."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: where now is the denier?; the first call to instruction, this to a crown; Peter signifies the life that follows Christ in enduring temporal evils. Jerome: Peter held himself unworthy to be crucified as his Lord was."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: to suffer for Christ is glory; Peter appointed teacher not of the chair but of the world. Theophylact: the call confers superintendence over the faithful and bids imitation in word and work."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Chrysostom: Christ appointed Peter teacher not of the chair at Jerusalem but of the world."
+    "summary": "Cyril of Alexandria: 'Follow me' means to tread the track of Christ's perils."
    }
   ],
   "debates": [
    {
-    "question": "Does the phrase foretell crucifixion?",
+    "question": "What does 'Follow me' mean here?",
     "sides": [
      {
-      "position": "It foretells the very kind of death, crucifixion",
+      "position": "Follow me to death, and to the cross",
       "holders": [
-       "John Gill"
+       "John Wesley",
+       "John Calvin",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "It marks martyrdom generally, without special reference to the cross",
+      "position": "A literal walk as well as a spiritual following",
       "holders": [
+       "John Gill",
        "Charles Ellicott"
       ]
      },
      {
-      "position": "It foretells the honour of dying for his Master more than the manner of it",
+      "position": "The sense is uncertain",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Adam Clarke",
+       "Matthew Poole"
       ]
      }
     ]
@@ -1519,15 +2185,130 @@
   ],
   "outliers": [],
   "themes": [
-   "'glorify God' by death",
+   "'by what death he should glorify God'",
+   "martyrdom",
+   "crucifixion head downward",
    "'Follow me'",
-   "why to Peter",
-   "discipleship to the cross"
+   "the first call and the last"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.07
+   }
+  }
+ },
+ "20": {
+  "voices": [
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Gill",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Marvin Vincent",
+   "Tertullian",
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "John Calvin"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson: a sudden turning; John following both Jesus and Peter. Ellicott: John followed at a distance, ready to follow wherever the Master went. Jamieson, Fausset and Brown: Peter followed at once; the supper recalled to account for Peter's forward question. Vincent: the leaning was John's act of leaning back to whisper. Barnes: compare John 13:24-25."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: the description explains Peter's question about one Christ had loved so warmly; Peter an instance of curiosity that looks at others instead of its own calling. Gill: John rose in token of willingness to serve and suffer; the description leaves no doubt it was John."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: John does not name himself; he followed rather than miss Christ's words; Peter's look a diversion or a kind concern; Peter repays John's kindness. Poole: John described as often before."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley: John stays not for the call and says nothing of his own love or zeal."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Jesus loved John with a greater and more familiar love; John signifies the life of contemplation, Peter of labour; some think John loved for his chastity, without distinct evidence in Scripture. Tertullian: the Lord's most beloved disciple, who leaned on his breast."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the recalled supper shows Peter's boldness after the denial and his love for John."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the Evangelist points to himself obscurely but sufficiently."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Why is the supper recalled here?",
+    "sides": [
+     {
+      "position": "To account for Peter's question, as a return of John's kindness",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "To show Peter's new boldness after the denial",
+      "holders": [
+       "John Chrysostom"
+      ]
+     },
+     {
+      "position": "To show why Peter wondered that John, so loved, was overlooked",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "Peter turning",
+   "the beloved disciple following",
+   "the supper recalled",
+   "why John was loved",
+   "curiosity about others"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1550,46 +2331,80 @@
    }
   }
  },
- "20": {
+ "21": {
   "voices": [
    "A.T. Robertson",
-   "Matthew Henry",
-   "Charles Ellicott",
    "Marvin Vincent",
+   "Matthew Poole",
    "Jamieson, Fausset and Brown",
-   "John Chrysostom"
+   "John Gill",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Jerome",
+   "John Chrysostom",
+   "Theophylact",
+   "Matthew Henry",
+   "John Calvin",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson and Vincent: literally 'this one ... what?', an intelligible ellipsis. Poole: 'do' is not in the Greek; what shall become of him, what shall he suffer? Jamieson, Fausset and Brown: how shall it fare with him? Ellicott: loving interest in his friend's future, as he knew his own. Barnes: probably 'what death shall he die?'; perhaps suspicion of a happier lot, grief and envy, or kindness; a curiosity Christ would not gratify."
+   },
+   {
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Peter, rising to follow, turns and sees John following, identified by the supper; Vincent: the leaning was John's act of whispering to Jesus; Jamieson, Fausset and Brown: the supper is recalled perhaps to account for Peter's forward question."
+    "summary": "Gill: Peter read John's rising as readiness for service and suffering, and asked partly from curiosity, partly from concern. Calvin: Peter thought it strange that John should be overlooked; Christ cuts short his curiosity."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Henry: Peter followed in obedience to his Master's orders and, turning, saw John behind."
+    "summary": "Henry: concern for John, uneasiness at his own lot, or curiosity; something amiss, more concerned for another than himself and for events than duty."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: 'Lord, and what [of] this man?', the question to which he gives his last discourse. Jerome: Peter unwilling to desert John."
    },
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: Peter wished John to share his calling and returned John's kindness at the supper by asking for him. Theophylact: told of his own death, Peter asks whether John was to die."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Chrysostom: the recalled reclining shows Peter's new boldness after the denial, and his question came from love for John."
+    "summary": "Cyril of Alexandria: the question seemed unseemly and inquisitive; Peter would have taken comfort in knowing John must suffer too."
    }
   ],
   "debates": [
    {
-    "question": "Why does the Evangelist recall the leaning at the supper?",
+    "question": "What moved Peter's question?",
     "sides": [
      {
-      "position": "To account lovingly for Peter's somewhat forward question about him",
+      "position": "Love for his friend and a wish that John share his calling",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Charles Ellicott",
+       "Jerome",
+       "John Chrysostom"
       ]
      },
      {
-      "position": "To show Peter's new boldness after the denial",
+      "position": "A mixture of concern and curiosity, which Christ checks",
       "holders": [
-       "John Chrysostom"
+       "John Gill",
+       "Albert Barnes",
+       "Matthew Henry",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "An unseemly wish to know that another would suffer too",
+      "holders": [
+       "Cyril of Alexandria"
       ]
      }
     ]
@@ -1597,69 +2412,17 @@
   ],
   "outliers": [],
   "themes": [
-   "Peter turns to see John",
-   "the beloved disciple following",
-   "why recall the supper",
-   "Peter's question from love"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  }
- },
- "21": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Albert Barnes"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Peter, having heard his own end foretold, abruptly asks about John, perhaps 'what death?'; the question is prompted by loving interest but looks aside from his own path."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Peter took John's rising and following as a sign of his readiness for service and suffering."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
    "'what shall this man do?'",
    "Peter's concern for John",
-   "loving interest and curiosity",
-   "looking aside from one's path"
+   "curiosity about another's lot",
+   "returning John's kindness",
+   "comfort in shared suffering"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1677,39 +2440,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.65
+    "expansion": 0.94
    }
   }
  },
  "22": {
   "voices": [
    "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "John Calvin",
+   "Adam Clarke",
+   "Bede",
    "John Wesley",
    "John Gill",
+   "Matthew Henry",
    "Jamieson, Fausset and Brown",
    "Matthew Poole",
-   "John Calvin"
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Jerome"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The conditional 'if I will' is a sharp rebuke of curiosity; Jamieson, Fausset and Brown doubt that it predicts John's survival and think it gives no positive indication of his fate."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: John did tarry till Christ came to destroy Jerusalem."
+    "prevalence": "majority",
+    "summary": "Robertson: a third-class condition, 'while I am coming', a sharp rebuke to curiosity; Vincent the same rendering. Ellicott: 'tarry' means to abide in life; the Jerusalem reading has most support but the context is against it; 'If I will' a supposition, an answer Christ declined to give; 'thou' strongly emphatic. Barnes: the plain meaning, if I will that he should not die at all, it is nothing to thee; John died and was buried at Ephesus. Jamieson, Fausset and Brown: a prediction very doubtful; Christ's absolute disposal of life."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the clause is hypothetical, not an assertion that John would not die; Gill: 'till I come' is Christ's coming in power against Jerusalem, not the last judgment."
+    "summary": "Calvin: one question, not an affirmation; Christ keeps his disciple within the limits of his calling. Gill: Christ's coming in power at the fall of Jerusalem, which John long outlived, the only disciple not to die a violent death."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: a natural death in old age, and life beyond the fall of Jerusalem to close the canon; duty is ours, events are God's. Poole: Christ only checks Peter's curiosity."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: he did tarry till Christ came to destroy Jerusalem. Clarke: four opinions; leans to John staying in that place till Christ and Peter returned."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Peter figures action that follows Christ in suffering, John contemplation that waits till he comes; with Bede (as Clarke reports), till I take him by a natural death. Jerome: virginity does not die but abides with Christ."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Poole: tentatively, Christ only checks Peter's curiosity and says he is not concerned what became of John."
+    "summary": "Chrysostom: Peter spoke from affection; Christ teaches not to be curious beyond what seems good to him."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the Lord does not say John will not die, but rebukes prying into the divine decrees."
    }
   ],
   "debates": [
@@ -1717,35 +2505,59 @@
     "question": "What is meant by 'till I come'?",
     "sides": [
      {
-      "position": "Christ's coming in power in the destruction of Jerusalem, which John outlived",
+      "position": "Christ's coming in the destruction of Jerusalem, which John outlived",
       "holders": [
        "John Wesley",
-       "John Gill"
+       "John Gill",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "No prediction of John's fate: only Christ's right to dispose of life",
+      "position": "Till Christ takes John by a natural death",
       "holders": [
+       "Augustine of Hippo",
+       "Bede",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "No prediction: a supposition that checks Peter's curiosity",
+      "holders": [
+       "Albert Barnes",
        "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
        "Matthew Poole",
-       "John Calvin"
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "That John should stay in that place till Christ and Peter returned",
+      "holders": [
+       "Adam Clarke"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Jerome",
+    "note": "Finds in the saying a proof that virginity does not die but abides with Christ."
+   }
+  ],
   "themes": [
    "'what is that to thee?'",
-   "'follow thou me'",
    "'till I come'",
-   "Christ's sovereign disposal"
+   "the fall of Jerusalem",
+   "Christ's disposal of each life",
+   "action and contemplation",
+   "'follow thou me'"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1763,42 +2575,58 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.25
    }
   }
  },
  "23": {
   "voices": [
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Jamieson, Fausset and Brown",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Marvin Vincent",
    "John Wesley",
    "John Calvin",
    "John Gill",
+   "A.T. Robertson",
    "John Chrysostom",
-   "Marvin Vincent"
+   "Ambrose of Milan",
+   "Augustine of Hippo",
+   "Theophylact",
+   "Tertullian"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "The rumour arose from misreading a conditional as a statement; John corrects it from anxiety or, in Jamieson, Fausset and Brown's view, jealousy for his Master's honour; Vincent thinks the chapter composed after the Gospel was finished."
+    "prevalence": "majority",
+    "summary": "Ellicott: the brethren took a supposition as a statement, under the belief that the Advent was near; 'brethren' as a name for the disciples has its key in John 20:17. Jamieson, Fausset and Brown: the expectation that Christ's coming was near; the Evangelist jealous for his Master's honour. Barnes: confirmed by John's long and peaceful life at Ephesus; John left on record what Jesus meant. Robertson: John anxious to set the matter right. Vincent: literally 'dieth not'."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the error sprang from the disciples' own inventions and warns us to receive only what Christ taught; Gill: the brethren were more than the eleven."
+    "summary": "Calvin: the brethren the apostles, first-fruits of that holy union; the fable of the empty grave shows we must receive only what the Lord taught. Gill: the brethren were followers of Christ of the same family; John's correction shows his integrity; Beza's tale of a pretender burnt at Toulouse."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: a supposition turned to a position; the uncertainty of human tradition, early, common, public and false; add not to Christ's words. Poole: the disciples knew Christ's particular kindness for John."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Wesley: 'brethren' as a general name for disciples comes from Christ's words to Mary Magdalene."
+    "summary": "Wesley: Christ taught them the name 'brethren'; John seems not to have known clearly whether he would die."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: some hold John sleeps alive in his tomb at Ephesus; he will not contend, but believes the body lies lifeless. Ambrose: John's own writing denies the promise. Tertullian: even John underwent death."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: Christ separated their fates because they were to take charge of the world."
+    "prevalence": "several",
+    "summary": "Chrysostom: the Evangelist's freedom from pride; Christ does not order all after a single rule. Theophylact: some say John still lives and will preach with Elijah and be slain by Antichrist."
    }
   ],
   "debates": [
@@ -1806,48 +2634,64 @@
     "question": "Who were the 'brethren' among whom the saying spread?",
     "sides": [
      {
-      "position": "The apostles, and perhaps others then in their company",
+      "position": "The apostles, and perhaps others with them",
       "holders": [
        "John Calvin"
       ]
      },
      {
-      "position": "Not only the eleven but followers of Christ of the same family",
+      "position": "Followers of Christ beyond the eleven, of the same family",
       "holders": [
        "John Gill"
+      ]
+     },
+     {
+      "position": "The disciples generally, so named by Christ himself",
+      "holders": [
+       "Charles Ellicott",
+       "John Wesley"
       ]
      }
     ]
    },
    {
-    "question": "Why did John correct the rumour?",
+    "question": "Did John die?",
     "sides": [
      {
-      "position": "He was anxious to set right a misreading of Christ's words",
+      "position": "He died; his body lies in its grave",
       "holders": [
-       "A.T. Robertson"
+       "Augustine of Hippo",
+       "Tertullian",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "He was jealous for his Master's honour, which his death might seem to compromise",
+      "position": "Reported: he still lives, to return with Elijah",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Theophylact"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Thinks John, when he wrote, did not clearly know whether he would die."
+   }
+  ],
   "themes": [
-   "the rumour about John",
-   "correcting a misreading",
+   "the rumour that John would not die",
+   "a supposition taken as a statement",
    "who the brethren were",
-   "human inventions added to Christ's word"
+   "John's correction",
+   "the legend of John's grave",
+   "adding to Christ's words"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1866,46 +2710,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.44
+    "expansion": 0.4
    }
   }
  },
  "24": {
   "voices": [
-   "Charles Ellicott",
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
    "John Calvin",
-   "Adam Clarke",
-   "Matthew Poole",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Wesley",
+   "John Chrysostom",
+   "Cyril of Alexandria",
    "John Gill",
    "John Lightfoot",
-   "John Chrysostom"
+   "Matthew Poole",
+   "Adam Clarke",
+   "Marvin Vincent",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "A formal attestation that the Beloved Disciple wrote the book; Ellicott holds the 'we know' a contemporaneous addition by others, Lightfoot a Chaldee and Syriac idiom for 'I know'."
+    "prevalence": "majority",
+    "summary": "Robertson: a definite statement that the Beloved Disciple wrote the book; 'we know' the endorsement of a group, probably elders in Ephesus. Ellicott: the words refer to all that precedes and imply the writer still living; 'we know' a contemporaneous addition, in every important manuscript and an undoubted part of the original text. Jamieson, Fausset and Brown: the author identified with the disciple. Barnes: proves the beloved disciple was John; 'we know' means it is universally admitted. Vincent: reports interpreters who ascribe the verses to another hand."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: John now declares himself the eyewitness; Gill: the plural is John's own, speaking the sense of all men."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: very likely added by believers at that time, to whom John gave his work in charge."
+    "summary": "Calvin: John now declares himself, the eyewitness. Gill: the plural gives the sense of all men; some take it as the Ephesian church or the Asian bishops. Lightfoot: a Chaldee and Syriac idiom making 'we know' and 'I know' the same; eyewitness testimony prevails in judgment."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: John in effect subscribes his name; 'we know' the common sense of mankind, the churches' satisfaction, or John's own assurance in a plural of modesty. Poole: the ancient church knew his testimony true."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: John still alive; the Church added the words, as Tertius at Romans 16:22. Clarke: very likely added by the believers to whom John gave his work; the Gospel loses no authority by the Church's suffrage."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Poole: the 'we' is the ancient church that knew his testimony true."
+    "summary": "Augustine: ends his last tractate quoting the verse with the next."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: John appeals to himself because he wrote last, and his choice of reproaches shows no partiality."
+    "summary": "Chrysostom: John witnesses to himself because he wrote last, moved by Christ, and names Christ's love to make his record trustworthy."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: John testifies with humility; the preacher of truth cannot lie."
    }
   ],
   "debates": [
@@ -1913,18 +2774,27 @@
     "question": "Who speaks in 'we know that his testimony is true'?",
     "sides": [
      {
-      "position": "Others who added their witness: the believers, the church, or those who knew him",
+      "position": "John himself, in a plural of speech or idiom",
       "holders": [
-       "Adam Clarke",
-       "Charles Ellicott",
-       "Matthew Poole"
+       "John Gill",
+       "Matthew Henry",
+       "John Lightfoot"
       ]
      },
      {
-      "position": "John himself, in a plural of speech",
+      "position": "The church or believers who knew him, attesting his writing",
       "holders": [
-       "John Gill",
-       "John Lightfoot"
+       "Matthew Poole",
+       "Adam Clarke",
+       "John Wesley",
+       "A.T. Robertson",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "It is known and universally admitted",
+      "holders": [
+       "Albert Barnes"
       ]
      }
     ]
@@ -1933,15 +2803,15 @@
   "outliers": [],
   "themes": [
    "the Beloved Disciple wrote it",
-   "eyewitness authorship",
+   "eyewitness testimony",
    "who says 'we know'",
-   "the Gospel's attestation"
+   "why John witnesses to himself"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1959,64 +2829,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.24
    }
   }
  },
  "25": {
   "voices": [
    "John Gill",
-   "John Wesley",
+   "Matthew Henry",
    "A.T. Robertson",
+   "John Wesley",
    "Charles Ellicott",
+   "Adam Clarke",
    "Albert Barnes",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
+   "Origen",
    "John Chrysostom",
+   "Cyril of Alexandria",
    "John Calvin",
-   "Matthew Henry"
+   "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes: a reverent hyperbole; Jamieson, Fausset and Brown deny it is mere hyperbole; the softening 'I suppose' marks John as writer, and the verse is strongly attested though absent from Sinaiticus."
+    "prevalence": "majority",
+    "summary": "Robertson: 'I suppose' the author's first person; natural hyperbole picturing the vastness of Christ's work and words. Ellicott: an amanuensis probably speaks, but the evidence for the verse is conclusive. Barnes: a hyperbole that conveys no falsehood and no impeachment of inspiration; the Gospel itself, by a fisherman of Galilee, proves the Spirit's guidance. Jamieson, Fausset and Brown: not mere hyperbole; John could have multiplied Gospels."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: John passed over more than he wrote, recording Christ's public office; Gill: the clause may be taken without hyperbole, and some copies lack the 'Amen'."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: 'I suppose' shows that St. John himself wrote the verse."
+    "summary": "Gill: the unrecorded signs and wonders; the sense may stand without hyperbole, since men could neither write nor read so many books, and the Holy Ghost gave a brief compendium. Calvin: the Evangelists' summary is sufficient for faith and salvation."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the reality exceeds the report; the world could not contain the books in a moral sense; enough is recorded to direct faith and practice. Poole: so much is written as it pleased God we should know."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: 'I suppose' softens the hyperbole and shows that John wrote the verse. Clarke: the verse is in every ancient version; Origen's sense, the world would not receive the account with faith; eastern and rabbinic hyperboles."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Henry: bless God that enough is written to direct faith and practice (20:31)."
+    "summary": "Augustine: not lack of space but the readers' capacity; a hyperbole without intent to deceive, as elsewhere in Scripture."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: do not marvel at the number of miracles but receive them by faith, considering the power of the Doer."
+    "summary": "Chrysostom: choosing reproaches shows John wrote without partiality; consider the power of the Doer and receive it with faith."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: those recorded, chosen out of thousands, profit the reader to the uttermost. Origen: the glory of the Saviour cannot all be committed to writing."
    }
   ],
   "debates": [
    {
-    "question": "Is the closing clause mere hyperbole?",
+    "question": "Is the closing clause hyperbole?",
     "sides": [
      {
-      "position": "It is evidently the figure of hyperbole, not misleading",
+      "position": "A hyperbole, true in the sense intended",
       "holders": [
-       "Albert Barnes"
+       "Albert Barnes",
+       "Augustine of Hippo",
+       "Adam Clarke",
+       "A.T. Robertson",
+       "John Wesley"
       ]
      },
      {
-      "position": "It is not mere hyperbole, and may be taken without it",
+      "position": "Not mere hyperbole: the sense may stand as written",
       "holders": [
        "Jamieson, Fausset and Brown",
        "John Gill"
+      ]
+     },
+     {
+      "position": "The world could not receive the books, in a moral sense or with faith",
+      "holders": [
+       "Matthew Henry",
+       "Origen"
       ]
      }
     ]
@@ -2024,15 +2920,16 @@
   ],
   "outliers": [],
   "themes": [
-   "'the world could not contain the books'",
-   "hyperbole or not",
+   "'many other things which Jesus did'",
+   "'I suppose'",
+   "hyperbole",
    "enough written for faith",
-   "the date and the 'Amen'"
+   "the Gospel's close"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
