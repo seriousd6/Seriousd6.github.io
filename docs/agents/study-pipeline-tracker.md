@@ -32,7 +32,7 @@
 | 1 | Genesis | OT | 50 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 50 chapters |
 | 2 | Exodus | OT | 40 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 40 chapters |
 | 3 | Leviticus | OT | 27 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 27 chapters |
-| 4 | Numbers | OT | 36 | ⬜ |
+| 4 | Numbers | OT | 36 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 36 chapters |
 | 5 | Deuteronomy | OT | 34 | ⬜ |
 | 6 | Joshua | OT | 24 | ⬜ |
 | 7 | Judges | OT | 21 | ⬜ |
