@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-27 (Refs and concepts, A1 (B - Reader): 150 Biblepedia aliases live, so existing articles highlight under the names prose uses: Feast of Tabernacles, Mercy seat, Pillar of Cloud, Infant Baptism, Covenant of Works and others; each alias occurs in the reader text, clashes with no term, has one target)
 > 2026-12-23 (Step 6b, every book (N - Bible Study): four new group guides live: 1 Corinthians (12 sessions),
 > 2 Corinthians (9), 1 Thessalonians (4), 2 Thessalonians (3); Full Treatments begun (docs/agents/treatments.md,
 > scripts/treatments/check.py), John first.)
