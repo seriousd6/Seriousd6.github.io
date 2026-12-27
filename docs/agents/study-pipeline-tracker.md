@@ -54,7 +54,7 @@
 | 23 | Isaiah | OT | 66 | 🟨 1-47 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-47 |
 | 24 | Jeremiah | OT | 52 | ⬜ |
 | 25 | Lamentations | OT | 5 | ⬜ |
-| 26 | Ezekiel | OT | 48 | ⬜ |
+| 26 | Ezekiel | OT | 48 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 48 chapters |
 | 27 | Daniel | OT | 12 | ⬜ |
 | 28 | Hosea | OT | 14 | ✅ 2026-12-25 N - Bible Study, Sonnet helpers; N - theology read all 14 chapters |
 | 29 | Joel | OT | 3 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 3 chapters |
