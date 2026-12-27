@@ -51,7 +51,7 @@
 | 20 | Proverbs | OT | 31 | ⬜ |
 | 21 | Ecclesiastes | OT | 12 | ✅ 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read all 12 chapters |
 | 22 | Song of Solomon | OT | 8 | ⬜ |
-| 23 | Isaiah | OT | 66 | 🟨 1-47 of 66, 2026-12-24 N - Bible Study, Sonnet helpers; N - theology read chapters 1-47 |
+| 23 | Isaiah | OT | 66 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 66 chapters |
 | 24 | Jeremiah | OT | 52 | ⬜ |
 | 25 | Lamentations | OT | 5 | ⬜ |
 | 26 | Ezekiel | OT | 48 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 48 chapters |
