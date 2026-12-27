@@ -1,95 +1,112 @@
 {
  "1": {
   "voices": [
-   "Augustine",
    "Augustine of Hippo",
+   "John Chrysostom",
    "Chrysostom",
-   "John Calvin",
-   "Albert Barnes",
-   "John Gill",
+   "Cyril of Alexandria",
+   "Tertullian",
+   "Origen",
+   "Alcuin",
    "Matthew Henry",
-   "Charles Ellicott",
+   "John Calvin",
+   "John Gill",
    "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Charles Ellicott",
    "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
    "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine makes the departure a lesson that a servant of God may flee persecutors, holds that Christ baptized in that he cleansed, and that he still baptizes through every minister, so that baptism needs both the water and the Word."
+    "prevalence": "several",
+    "summary": "Augustine makes the departure a lesson that a servant of God may retire before persecutors, holds that Jesus both baptized (he cleansed) and did not (he did not touch), so that he still baptizes through every minister, and places this return after John's imprisonment; Tertullian reads the Baptist's promise in the ordinary manner of speech; Alcuin holds that the Spirit was given secretly in the disciples' baptism."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom blames the informers for the contradiction and notes that an escape after arrest would have cast doubt on the reality of Christ's flesh."
+    "summary": "Chrysostom says Christ left to soften the Pharisees' envy and so that the reality of his flesh would not be doubted, blames the informers for the report, and in the Catena judges the disciples' baptism of no more virtue than John's."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ knew all things as God yet awaited the right season, shunning the Pharisees' jealousy and keeping his Passion for its time; Origen says Christ reserved to himself the baptism with the Holy Spirit."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the withdrawal a matter of timing and draws from Christ's abstaining the comfort that baptism loses nothing from a mortal minister; Gill denies that Christ baptized in water at all and would baptize only those who appear to be disciples."
+    "summary": "Calvin says Christ would not meet their anger before the time and that baptism loses nothing from a mortal or wicked minister; Gill holds that Christ did not baptize in water at all and that only those who appear to be disciples are proper subjects; Poole leaves open how Christ knew and joins the report with John's imprisonment."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole holds that the Pharisees' report and John's imprisonment together prompted the move, and leaves open whether Christ knew of it as God or as man; Henry reckons the length of the Judaean stay and calls the making of disciples Christ's own prerogative."
+    "prevalence": "single",
+    "summary": "Henry finds Christ's rule of fleeing persecution, gives reasons why the disciples baptized, and has John already in prison."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes has him retire from danger without fear; Ellicott and Vincent read the clause as correcting the report, Ellicott dating the stay before John's imprisonment; Jamieson, Fausset and Brown say Christ knew of the report by divine knowledge and that John was already in prison when he reached Galilee."
+    "summary": "Barnes has him withdraw because his time was not come; Ellicott reads the parenthesis as correcting the report and makes this return the start of the Galilean ministry; Jamieson, Fausset and Brown deny that he knew it by report; Robertson defends the title the Lord and, with Vincent, takes the imperfect to mean that baptizing was not his practice."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke infers that the Pharisees were resolved to take his life."
    }
   ],
   "debates": [
    {
-    "question": "Why did Christ leave Judaea?",
+    "question": "In what sense did Jesus baptize?",
     "sides": [
      {
-      "position": "To teach believers that flight from persecutors is lawful, or to avoid collision before the time.",
-      "holders": [
-       "Augustine",
-       "Calvin",
-       "Barnes"
-      ]
-     },
-     {
-      "position": "The Pharisees' report and John's imprisonment probably worked together.",
-      "holders": [
-       "Poole"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "How did Christ know of the Pharisees' report?",
-    "sides": [
-     {
-      "position": "Not by report, but by the knowledge of John 2:25.",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "Either as God by omniscience or as man by report, undecided.",
-      "holders": [
-       "Poole"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "In what sense did Christ baptize?",
-    "sides": [
-     {
-      "position": "In that he cleansed, though he did not apply the water himself; he still baptizes through the minister.",
+      "position": "He baptized in that he cleansed, though he did not apply the water; he still baptizes through the minister.",
       "holders": [
        "Augustine"
       ]
      },
      {
-      "position": "Not in water at all; his disciples baptized in his name.",
+      "position": "He did not baptize in water at all; his disciples baptized in his name.",
       "holders": [
        "Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the Spirit given in the disciples' baptism before Pentecost?",
+    "sides": [
+     {
+      "position": "Yes, though secretly; the disciples gave Christ's baptism.",
+      "holders": [
+       "Alcuin",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "No; it had no more virtue than John's, the Spirit not yet being given.",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How did Christ know of the report?",
+    "sides": [
+     {
+      "position": "By his own knowledge as God, not by report.",
+      "holders": [
+       "Cyril of Alexandria",
+       "Jamieson, Fausset and Brown",
+       "Gill"
+      ]
+     },
+     {
+      "position": "Either as God or as man by report; left open.",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -99,16 +116,17 @@
   "themes": [
    "more disciples than John",
    "Jesus himself baptized not",
-   "he left Judaea",
-   "the minister and the Master"
+   "the minister below and the Master above",
+   "flight from persecution",
+   "the return to Galilee and John's imprisonment"
   ],
   "range": "1-3",
   "pericope_label": "When therefore the Lord knew, he left Judaea",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "B",
+   "generated": "2026-12-27",
+   "grade": "A",
    "checks": [
     "length",
     "refs-linked",
@@ -133,68 +151,78 @@
  "4": {
   "voices": [
    "Adam Clarke",
-   "A.T. Robertson",
-   "John Gill",
-   "Charles Ellicott",
    "John Lightfoot",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "Matthew Henry",
-   "Albert Barnes",
-   "John Calvin",
+   "Charles Ellicott",
    "Marvin Vincent",
-   "Matthew Poole",
+   "Cyril of Alexandria",
    "John Chrysostom",
+   "John Calvin",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Wesley",
+   "Irenaeus",
    "Augustine of Hippo",
-   "Jamieson, Fausset and Brown"
+   "Ambrose of Milan"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Clarke makes the necessity purely geographical, the only proper road, and identifies Sychar with Shechem."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson agrees on the road and prefers a separate village for Sychar; Vincent doubts any mission to the Samaritans and explains the varying depths of the well; Ellicott finds a purpose of teaching in Samaria; Barnes and Ellicott put the hour at noon; Lightfoot takes the weariness as real; Jamieson, Fausset and Brown suggest he gave up the noon rest to meet the woman."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin and Gill identify Sychar with Shechem; Gill adds a second necessity, the calling of the woman, and a reproachful name drawn from drunkenness."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry supplies the Samaritans and their enmity; Poole reads the weariness as proof that Christ was truly man."
+    "summary": "Cyril of Alexandria answers why one sent to Israel teaches Samaritans: as Son and God he appoints the season of grace, and made a country's illumination the by-work of a journey; he rested seasonably at noon, and 'about' teaches care for truth in small things."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom finds lowliness in the word thus, Christ sitting simply on the ground."
+    "summary": "Chrysostom has him come to the Samaritans only in passing, and sees a laborious life and lowliness in his sitting on the bare ground."
    },
    {
     "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the journey as the flesh assumed, the sixth hour as the sixth age, the well as the depth of our habitation; Ambrose says our unbelief wearied him; Irenaeus counts the weariness a token of real flesh."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin judges Sychar the current name of Shechem and the weariness real, taken for our sympathy; Gill adds the necessity of calling the Samaritans given him and derives Sychar from drunken or grave; Poole identifies Sychar with Shechem and sees him truly man."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Augustine reads the journey as the flesh assumed and the sixth hour as the sixth age of the world."
+    "summary": "Henry takes up the lost sheep to be sought, holds Sychar probably Shechem, and sees a true, poor and tender man."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot cites Josephus on the usual road and sees real thirst; Jamieson, Fausset and Brown grant the geography but a higher design; Ellicott places Sychar at Askar and sees a purpose to teach in Samaria; Robertson agrees on Askar and reckons Roman time; Vincent allows only a hint of mission; Barnes reports the well dry and the hour noon."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke holds the road the only reason and Sychar to be Shechem, named for drunkenness; Wesley identifies Sychar with Shechem."
    }
   ],
   "debates": [
    {
-    "question": "Was the journey through Samaria a matter of roads or of mission?",
+    "question": "Why must he pass through Samaria?",
     "sides": [
      {
-      "position": "Only the natural route, with at most a hint of the Father's will and no mission to the Samaritans.",
+      "position": "Only because it was the road.",
       "holders": [
-       "Clarke",
-       "Robertson",
-       "Vincent"
+       "Clarke"
       ]
      },
      {
-      "position": "A further necessity: the calling of the woman or the teaching of true religion in Samaria.",
+      "position": "The road, but also the calling of the Samaritans or a purpose to teach there.",
       "holders": [
        "Gill",
-       "Ellicott"
+       "Henry",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Cyril of Alexandria"
       ]
      }
     ]
@@ -203,15 +231,18 @@
     "question": "Is Sychar Shechem?",
     "sides": [
      {
-      "position": "Yes, under another name.",
+      "position": "Yes, Shechem under another name.",
       "holders": [
        "Clarke",
+       "Gill",
+       "Poole",
+       "Barnes",
        "Calvin",
-       "Gill"
+       "Henry"
       ]
      },
      {
-      "position": "No, a separate place.",
+      "position": "No, the village of Askar near it.",
       "holders": [
        "Ellicott",
        "Robertson"
@@ -220,17 +251,20 @@
     ]
    },
    {
-    "question": "At what hour did he sit by the well?",
+    "question": "What hour was the sixth?",
     "sides": [
      {
       "position": "Noon.",
       "holders": [
        "Barnes",
-       "Ellicott"
+       "Calvin",
+       "Gill",
+       "Ellicott",
+       "Clarke"
       ]
      },
      {
-      "position": "Six in the evening, by Roman time.",
+      "position": "About six in the evening, by Roman time.",
       "holders": [
        "Robertson"
       ]
@@ -241,16 +275,17 @@
   "outliers": [],
   "themes": [
    "he must needs go through Samaria",
+   "Sychar and Shechem",
    "Jacob's well",
    "wearied with his journey",
-   "about the sixth hour"
+   "the sixth hour"
   ],
   "range": "4-6",
   "pericope_label": "He must needs go through Samaria, and Jacob’s well",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -275,98 +310,117 @@
  },
  "7": {
   "voices": [
-   "Chrysostom",
-   "John Chrysostom",
-   "Theophylact",
-   "John Gill",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "John Lightfoot",
    "Jamieson, Fausset and Brown",
+   "Basil the Great",
+   "Ambrose of Milan",
+   "John Gill",
+   "Albert Barnes",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "John Chrysostom",
    "Matthew Poole",
-   "Marvin Vincent"
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "John Wesley",
+   "Adam Clarke",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Chrysostom holds the meeting was not planned yet not refused, hears a considerate woman, and says Christ asked what the law forbade because such observances were now indifferent to him; Theophylact keeps the asymmetry of the Evangelist's note."
+    "summary": "Augustine says he who asked drink thirsted for the woman's faith and makes her a figure of the Church from the Gentiles; Ambrose takes the request as spoken as man."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the Evangelist shows she came on other business, finds her considerate, sees a lesson against pride, and says Christ set aside observances he led others to drop."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ, knowing she would come, made as though thirsty to draw her question; Basil takes the request as his bodily need spoken as man."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads her words as a retort to Jewish contempt and the request as thirst joined to concern for her salvation; Gill hears scoffing and ascribes her coming to providence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott makes the request an ordinary courtesy and finds the shibboleth in it; Robertson fixes the disciples' absence; Barnes allows thirst and opportunity together; Lightfoot limits the force of the word for dealings; Vincent shows the hostility ran both ways; Jamieson, Fausset and Brown hear wonder and not refusal."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes the dealings as communion, with no religious or commercial connection; Wesley notes the request shows his need."
+    "summary": "Calvin holds the thirst real yet subordinate to her salvation and hears a retort to contempt; Gill sees providence and amazing grace, explains the disciples' absence by Christ's purposes, and traces the estrangement to the Gerizim temple; Poole sets her beside Rachel and Rebekah."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole sets the meeting beside Rachel and Rebekah as mercy found by the unseeking."
+    "summary": "Henry sees Christ a beggar for our sakes, providence in seeming accident, and the implacability of religious quarrels."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott calls the request the traveller's usual courtesy and notes the Ephraimite speech; Jamieson, Fausset and Brown hear wonder; Barnes allows thirst and opportunity; Robertson and Ellicott read verse 8 as the reason for asking; Lightfoot shows Samaritan food was allowed; Vincent judges her poor."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes the clause on dealings as the Evangelist's and renders it communion; Wesley hears open simplicity and no dealings by way of friendship."
    }
   ],
   "debates": [
    {
-    "question": "How did the woman speak?",
+    "question": "Did he ask from thirst or to open a conversation?",
     "sides": [
      {
-      "position": "Scoffingly, or as a retort to Jewish contempt.",
+      "position": "Real thirst, which he set below her salvation.",
+      "holders": [
+       "Calvin",
+       "Gill",
+       "Barnes"
+      ]
+     },
+     {
+      "position": "He made as though thirsty, to draw her question.",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "In what tone did she answer?",
+    "sides": [
+     {
+      "position": "Jeering.",
       "holders": [
        "Gill",
        "Calvin"
       ]
      },
      {
-      "position": "Considerately, or with wonder at an unusual request.",
+      "position": "Considerate, simple or wondering.",
       "holders": [
        "Chrysostom",
+       "Wesley",
        "Jamieson, Fausset and Brown"
       ]
      }
     ]
    },
    {
-    "question": "How strictly are the dealings to be taken?",
+    "question": "Whose words are 'the Jews have no dealings with the Samaritans'?",
     "sides": [
      {
-      "position": "As communion, with no religious or commercial connection.",
+      "position": "The woman's.",
       "holders": [
-       "Clarke"
-      ]
-     },
-     {
-      "position": "Not so strictly, since the rules allow exceptions.",
-      "holders": [
-       "Lightfoot"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did the woman come by chance?",
-    "sides": [
-     {
-      "position": "By the providence of God.",
-      "holders": [
+       "Calvin",
        "Gill"
       ]
      },
      {
-      "position": "Not by Christ's plan, but he would not send her away.",
+      "position": "The Evangelist's explanation.",
       "holders": [
-       "Chrysostom"
+       "Clarke",
+       "Ellicott",
+       "Robertson"
       ]
      }
     ]
@@ -375,16 +429,16 @@
   "outliers": [],
   "themes": [
    "give me to drink",
-   "the Jews have no dealings with the Samaritans",
-   "the disciples gone to buy meat",
-   "how is it that thou askest of me"
+   "thirsting for her faith",
+   "providence at the well",
+   "no dealings with the Samaritans"
   ],
   "range": "7-9",
   "pericope_label": "Give me to drink; the Jews have no dealings with the Samaritans",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -409,44 +463,62 @@
  },
  "10": {
   "voices": [
-   "John Calvin",
    "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "John Calvin",
+   "John Chrysostom",
+   "Chrysostom",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
+   "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Ambrose of Milan",
    "Adam Clarke",
    "John Wesley",
+   "Matthew Henry",
+   "Eusebius of Caesarea",
+   "Theophylact",
    "John Lightfoot",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "John Gill",
-   "Marvin Vincent",
-   "Matthew Poole",
-   "John Chrysostom",
-   "Jamieson, Fausset and Brown"
+   "Origen"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says he asks to drink and promises drink, that the gift of God is the Holy Spirit (proved from John 7:38-39), and that the woman, taking it carnally, knocks in ignorance; Ambrose calls the Spirit the living water."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says Christ first shows her worthy to hear, and that she called him Lord in honour and doubted without mocking, with a notion of better water; Theophylact explains living as life-giving and stirring."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ presents himself as Giver of the gift of God, and that the Spirit restores parched human nature, while most Samaritans were of Jacob's line through Jeroboam's tribes; Origen reads the well as the Scriptures; Eusebius makes the living water the saving teaching of Christ."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin has the woman mocking and holds she did not deserve a word, making the gift of grace unmerited; Gill takes the gift of God to be Christ himself and her Sir a mere civility from a scoffer."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott hears her change to respect and reverses the roles at the well; Robertson agrees on Sir; Barnes takes the water for doctrine and grace; Lightfoot hears scorn; Vincent notes the negative question and the word for ask; Jamieson, Fausset and Brown find her perceiving his greatness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley take the living water for the Holy Spirit and the Samaritans for a corrupted race."
+    "summary": "Calvin sees grace to the undeserving, reads the gift as Christ present, the living water as the whole grace of renewal, and her reply as a jibe and a charge of arrogance; Gill makes the gift Christ, hears scoffing, and denies the Samaritans' descent from Jacob; Poole takes the gift as Christ and hears her ask whether he is wiser than Jacob."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole reports that many understand the gift as Christ, and lists the water as doctrine, grace or Spirit without choosing."
+    "summary": "Henry makes the living water the Spirit and sees in her objection those who will not trust Christ beyond what they see."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom finds the woman honouring and not mocking him, and Christ first showing her worthy to be heard."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reverses benefactor and traveller and hears respect in her reply; Jamieson, Fausset and Brown say she would have changed places with him; Vincent notes the word for ask and a shade of contempt; Robertson takes the gift as that of John 3:16 and Sir as the only sense; Barnes allows Christ or the opportunity as the gift; Lightfoot hears scorn."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke makes Christ the free gift and the living water the Spirit given through him; Wesley makes the living water the Spirit and its fruits."
    }
   ],
   "debates": [
@@ -454,72 +526,61 @@
     "question": "What is the gift of God?",
     "sides": [
      {
+      "position": "Christ himself, explained by the next clause.",
+      "holders": [
+       "Gill",
+       "Poole",
+       "Robertson",
+       "Calvin"
+      ]
+     },
+     {
       "position": "The Holy Spirit.",
       "holders": [
-       "Clarke",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "Christ himself.",
-      "holders": [
-       "Gill"
+       "Augustine",
+       "Ambrose"
       ]
      }
     ]
    },
    {
-    "question": "Was her reply reverence or mockery?",
+    "question": "Was her reply respectful or scoffing?",
     "sides": [
      {
-      "position": "Respect, or honour, or growing wonder.",
+      "position": "Respectful, doubting without mockery.",
       "holders": [
-       "Ellicott",
-       "Robertson",
        "Chrysostom",
-       "Jamieson, Fausset and Brown"
+       "Ellicott"
       ]
      },
      {
-      "position": "Scorn and mockery.",
+      "position": "Scoffing.",
       "holders": [
-       "Lightfoot",
+       "Gill",
        "Calvin",
-       "Gill"
+       "Lightfoot"
       ]
      }
     ]
    },
    {
-    "question": "Did she deserve to be addressed?",
+    "question": "Were the Samaritans of Jacob's line?",
     "sides": [
      {
-      "position": "No, she did not at all deserve it.",
+      "position": "Chiefly descended from Assyrian colonists.",
       "holders": [
+       "Gill",
+       "Clarke",
+       "Wesley",
        "Calvin"
       ]
      },
      {
-      "position": "Yes, she was first shown worthy to be heard.",
+      "position": "A mixture, or mostly of Jacob through the northern tribes.",
       "holders": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was the appeal to Jacob arrogance or longing?",
-    "sides": [
-     {
-      "position": "She charges him with arrogance.",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "It shows she had a notion of a better water.",
-      "holders": [
-       "Chrysostom"
+       "Poole",
+       "Barnes",
+       "Cyril of Alexandria"
       ]
      }
     ]
@@ -527,17 +588,17 @@
   ],
   "outliers": [],
   "themes": [
-   "if thou knewest the gift of God",
+   "the gift of God",
    "living water",
-   "the well is deep",
-   "art thou greater than our father Jacob?"
+   "thou hast nothing to draw with",
+   "art thou greater than our father Jacob"
   ],
   "range": "10-12",
   "pericope_label": "If thou knewest the gift of God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -564,87 +625,98 @@
   "voices": [
    "John Chrysostom",
    "Chrysostom",
+   "Cyril of Alexandria",
    "Albert Barnes",
    "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Adam Clarke",
-   "Charles Ellicott",
    "John Gill",
    "Marvin Vincent",
-   "Matthew Poole",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
-   "Cyril of Jerusalem"
+   "Matthew Henry",
+   "Ambrose of Milan",
+   "Cyril of Jerusalem",
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Wesley",
+   "Cyprian of Carthage",
+   "Origen",
+   "John Calvin",
+   "Theophylact",
+   "Charles Ellicott"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom reads the answer as implying greatness without boasting, calls fire and water names for the Spirit's operation, and holds the woman believed and was wiser than Nicodemus; Cyril of Jerusalem calls it a new kind of living water."
+    "summary": "Chrysostom has Christ show his greatness from the gift without boasting, calls the water living because it ever works, and says the woman straightway believed, wiser than Nicodemus; Theophylact says the saints receive the seed of good by grace and make it grow by their own cultivation."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Robertson hears her half ironical; Barnes takes the promise at full strength; Ellicott has her hearing it physically; Vincent finds a habitual and a single act in the Greek; Jamieson, Fausset and Brown make the soul a fountain and her words a wondering desire."
+    "summary": "Cyril of Alexandria says the greater giver is the greater, that the Spirit's teaching springs within and refreshes others, and that the woman thought only of release from toil; Origen reads Jacob's well as the letter of Scripture, to be drunk first; Cyril of Jerusalem calls the Spirit a new kind of water."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads this water as worldly pleasure drawn with the vessel of lust and Christ's water as the fullness of the Spirit, and has the woman think only of her toil; Ambrose makes the well the grace of the Spirit; Cyprian sees baptism, received once."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reconciles the promise with the believer's lifelong thirst by a perennial fountain and has the woman taunting; Gill reads never thirst with qualification and hears her sneer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke makes her excited curiosity our Lord's design and ties eternal life to the Spirit, Christ and the heart; Wesley contrasts a fountain with a well."
+    "summary": "Calvin says believers keenly thirst all their life yet never dry up, and hears the woman taunt him; Gill makes the water the Spirit's grace, an abiding principle by which whoever has grace shall have glory, and hears scoffing; Poole makes it the Spirit and hears derision."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole holds that the receiver of the Spirit will keep asking for more, yet never wholly lack, and denies that she understood the spiritual water."
+    "summary": "Henry speaks of a desiring, not a despairing, thirst and of carnal hearts looking no higher than carnal ends."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes and Robertson note the implied answer; Robertson and Vincent mark the tenses; Vincent, with Drusius, distinguishes thirst for more from thirst for other drink; Jamieson, Fausset and Brown make the soul a fountain and hear wondering desire; Ellicott hears her count the journeys saved; Robertson hears her puzzled yet attracted."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley makes the water the spirit of faith working by love and the promise conditional on continuing to drink; Clarke makes it Christ's doctrine and the Spirit dwelling in the heart, and hears curiosity."
    }
   ],
   "debates": [
    {
-    "question": "Did the woman understand and mock, or fail to understand, or already believe?",
+    "question": "Is the promise that he shall never thirst unconditional?",
     "sides": [
      {
-      "position": "She knew he spoke of spiritual water and taunted him.",
+      "position": "Grace is an abiding principle: whoever has grace shall have glory.",
       "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "She did not understand, and derided or sneered.",
-      "holders": [
-       "Poole",
        "Gill"
       ]
      },
      {
-      "position": "She was curious, wondering, or already believing.",
+      "position": "Only if he continues to drink; a returning thirst is the man's fault.",
       "holders": [
-       "Clarke",
-       "Jamieson, Fausset and Brown",
-       "Chrysostom"
+       "Wesley"
       ]
      }
     ]
    },
    {
-    "question": "How is never thirsting squared with the Christian's continuing thirst?",
+    "question": "Was her request serious or scoffing?",
     "sides": [
      {
-      "position": "A perennial fountain; the habitual and single act of the Greek; a thirst for more, never for lack.",
+      "position": "Belief, wonder or curiosity.",
       "holders": [
-       "Calvin",
-       "Vincent",
-       "Poole"
+       "Chrysostom",
+       "Jamieson, Fausset and Brown",
+       "Clarke",
+       "Robertson"
       ]
      },
      {
-      "position": "Not an absolute never in this life.",
+      "position": "Derision or a taunt.",
       "holders": [
-       "Gill"
+       "Calvin",
+       "Gill",
+       "Poole"
       ]
      }
     ]
@@ -652,14 +724,14 @@
   ],
   "outliers": [
    {
-    "voice": "Chrysostom",
-    "note": "Alone makes fire and water names for the Spirit's operation rather than its essence, since the Spirit is invisible and simple and cannot be made up of different substances."
+    "voice": "Cyprian of Carthage",
+    "note": "Sees baptism, received once and not repeated, signified by the water."
    }
   ],
   "themes": [
    "whosoever drinketh of this water shall thirst again",
-   "a well of water springing up",
-   "everlasting life",
+   "a well of water springing up into everlasting life",
+   "never thirst",
    "give me this water"
   ],
   "range": "13-15",
@@ -667,7 +739,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -693,41 +765,56 @@
  "16": {
   "voices": [
    "John Calvin",
-   "Charles Ellicott",
-   "Albert Barnes",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
+   "John Wesley",
    "A.T. Robertson",
+   "Charles Ellicott",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Origen",
+   "Albert Barnes",
+   "Cyril of Alexandria",
    "John Lightfoot",
    "Adam Clarke",
-   "John Gill",
-   "John Wesley",
-   "Matthew Poole",
-   "John Chrysostom"
+   "Jerome"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the turn a compassionate wounding of a careless conscience and supposes a froward wife divorced by many husbands; Gill has Christ taking another method with an ignorant scoffer and allows that the husbands may have died."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott works the command as the first stroke in digging a deep well; Barnes admires the method and takes her reply for evasion; Robertson finds her answer true in words and false in intent; Lightfoot convicts her of adulteries."
+    "summary": "Calvin makes the turn a compassionate wounding of a careless conscience and supposes a froward wife divorced by her husbands; Gill sees a design to convince her of sin, takes her reply as a truth told a stranger, and prefers divorces to deaths; Poole sees her petulance checked and prefers divorces for adultery or froward behaviour."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole holds the command was meant to check her petulance and bring her to a sense of sin, and that she was probably divorced five times."
+    "summary": "Henry says souls are first pricked to the heart and then healed, finds a good colour in the order, hears her wish to be thought a maid or a widow, and notes that Christ made the best of her words and reproved her without provoking."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson finds her language veiling deceit and the conviction needed before she could understand the water; Ellicott digs the well through hard rock of impenitence and links the loss of purity with the loss of truthfulness; Barnes takes her reply for evasion; Lightfoot holds her divorced for adulteries."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke denies that the history of the husbands is clear; Wesley says Christ strikes directly at her bosom sin."
+    "summary": "Wesley says Christ strikes at her bosom sin with the utmost weightiness and courtesy; Clarke doubts she was a prostitute, since an adulteress was put to death, and sets out Bishop Pearce's case that this was no reproof."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom has the command arise from the gift and takes her reply as meek and admiring, not evasive."
+    "summary": "Chrysostom has the command arise from the gift, which her husband too must share, says she hid her shame, and praises her for admiring him when reproved."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ made known hidden things to show knowledge above man's, and that law and pure love make marriage blameless; Origen makes the Law the soul's husband and Christ the lawful husband."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads the husband as the understanding and the five husbands as the five senses, followed by error as a paramour; Jerome reads them as the five books of Moses."
    }
   ],
   "debates": [
@@ -735,38 +822,28 @@
     "question": "Why did Christ bid her call her husband?",
     "sides": [
      {
-      "position": "To strike her conscience and check her petulance.",
+      "position": "To strike her conscience with a conviction of sin.",
       "holders": [
        "Calvin",
+       "Henry",
        "Gill",
-       "Wesley",
        "Poole",
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "Because the gift was for her husband too, taking the occasion from her own words.",
-      "holders": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was her answer evasion or meekness?",
-    "sides": [
-     {
-      "position": "Evasion, true in words and false in intent.",
-      "holders": [
-       "Barnes",
+       "Wesley",
        "Robertson",
        "Ellicott"
       ]
      },
      {
-      "position": "Meek admiration that persevered.",
+      "position": "Because her husband too must share the gift.",
       "holders": [
        "Chrysostom"
+      ]
+     },
+     {
+      "position": "To summon her understanding, or the lawful husband of the soul.",
+      "holders": [
+       "Augustine",
+       "Origen"
       ]
      }
     ]
@@ -775,28 +852,41 @@
     "question": "What were the five husbands?",
     "sides": [
      {
-      "position": "Divorces for adultery or froward behaviour.",
+      "position": "Marriages ended by her own fault, mostly by divorce.",
       "holders": [
        "Lightfoot",
        "Calvin",
-       "Poole"
+       "Poole",
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "position": "Possibly deaths, or not clearly either.",
+      "position": "Not clearly a life of adultery.",
       "holders": [
-       "Gill",
        "Clarke"
+      ]
+     },
+     {
+      "position": "Figures: the five senses, or the five books of Moses.",
+      "holders": [
+       "Augustine",
+       "Jerome"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Adam Clarke",
+    "note": "Sets out Bishop Pearce's case that Christ was not reproving her at all."
+   }
+  ],
   "themes": [
    "go, call thy husband",
+   "I have no husband",
    "thou hast had five husbands",
-   "he whom thou now hast is not thy husband",
    "in that saidst thou truly"
   ],
   "range": "16-18",
@@ -804,7 +894,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -830,50 +920,58 @@
  "19": {
   "voices": [
    "John Gill",
-   "Charles Ellicott",
    "John Wesley",
-   "Chrysostom",
-   "John Chrysostom",
-   "Albert Barnes",
-   "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Matthew Poole",
    "John Calvin",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
    "John Lightfoot",
    "Adam Clarke",
-   "Matthew Poole",
-   "Augustine of Hippo",
-   "Jamieson, Fausset and Brown",
-   "Marvin Vincent"
+   "Eusebius of Caesarea",
+   "Alcuin"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads her turn to the mountain as progress: she begins to call the husband and shut out the paramour."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom has her unoffended and eager for doctrine, says she means Abraham, and holds Christ raised her to a greater height rather than resolving her question."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds she passes from the particular to the general, asking to be instructed in the worship of God; Gill hears her scoffs dropped and takes the fathers to be the patriarchs, doubting the offering of Isaac there."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reports Kennicott's defence of the Samaritan reading; Wesley says her heart was soon touched."
+    "summary": "Calvin makes repentance the beginning of docility, denies that she cunningly changed the subject, says the patriarchs' altars gave no warrant once God fixed the place, and sees the ceremonial worship set aside; Gill marks her changed tone, takes the fathers as the patriarchs, and says both places would soon lie desolate; Poole contrasts her with the hypocrite and says God is ending both places."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole contrasts the woman with the hypocrite, thinks she had the Gerizim temple in mind, and reads the end of both places."
+    "summary": "Henry says she owns the reproof by silence and asks with a good design, claims antiquity and tradition for Gerizim, and that the things we strive about are passing away."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott, Barnes and Robertson hear a change of subject from a heart that shrinks from the light; Vincent takes the fathers as the Samaritan ancestors; Lightfoot calls the Samaritan text a falsification; Jamieson, Fausset and Brown see an ingenious shift to a public question and read neither as exclusively."
+    "summary": "Barnes, Ellicott and Robertson hear a change of subject from a troubled conscience; Jamieson, Fausset and Brown see an ingenious shift that Christ humours; Robertson and Vincent render a dawning perception; Vincent takes the fathers as the Samaritan ancestors; Lightfoot holds the Samaritan text altered; Ellicott makes all men brethren before the Father."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says her heart was soon touched and that Believe me is said once, to a Samaritan; Clarke reports Kennicott's defence of the Samaritan reading."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom praises her prudence and eagerness for doctrine, takes the fathers as Abraham, says Christ leads her higher than her question, and calls faith the mother of blessings."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says she brightens slowly, notes the Samaritan plea from the blessing on Gerizim, and says the name Father leads her to the Son; Eusebius sees the saying fulfilled in the siege of Jerusalem."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the husband begins to come and bids the seeker of mountains come down to come near God; Alcuin sees the shadows of types withdrawing."
    }
   ],
   "debates": [
@@ -881,21 +979,21 @@
     "question": "Why does the woman raise the mountain?",
     "sides": [
      {
-      "position": "Eagerness to be taught, which is progress.",
-      "holders": [
-       "Chrysostom",
-       "Calvin",
-       "Poole",
-       "Augustine"
-      ]
-     },
-     {
-      "position": "To divert the talk from her sin.",
+      "position": "To turn the talk away from her sin.",
       "holders": [
        "Barnes",
        "Ellicott",
        "Robertson",
        "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "To be taught how to worship rightly.",
+      "holders": [
+       "Calvin",
+       "Henry",
+       "Chrysostom",
+       "Wesley"
       ]
      }
     ]
@@ -904,14 +1002,15 @@
     "question": "Who were the fathers?",
     "sides": [
      {
-      "position": "Abraham, or the patriarchs.",
+      "position": "Abraham or the patriarchs.",
       "holders": [
        "Chrysostom",
-       "Gill"
+       "Gill",
+       "Wesley"
       ]
      },
      {
-      "position": "The Samaritan ancestors who built or used the Gerizim temple.",
+      "position": "The Samaritans who worshipped at the Gerizim temple.",
       "holders": [
        "Poole",
        "Vincent"
@@ -920,12 +1019,13 @@
     ]
    },
    {
-    "question": "Is Gerizim the true reading?",
+    "question": "Is Gerizim the true reading at Deuteronomy 27:4?",
     "sides": [
      {
-      "position": "The Samaritan reading falsified Moses.",
+      "position": "The Samaritan text put Gerizim for Ebal.",
       "holders": [
-       "Lightfoot"
+       "Lightfoot",
+       "Gill"
       ]
      },
      {
@@ -935,38 +1035,26 @@
       ]
      }
     ]
-   },
-   {
-    "question": "What does neither this mountain nor Jerusalem mean?",
-    "sides": [
-     {
-      "position": "God is ending both places.",
-      "holders": [
-       "Poole"
-      ]
-     },
-     {
-      "position": "Neither exclusively.",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Eusebius of Caesarea",
+    "note": "Sees the saying fulfilled when Jerusalem was besieged soon after."
+   }
+  ],
   "themes": [
    "I perceive that thou art a prophet",
    "our fathers worshipped in this mountain",
-   "in Jerusalem is the place",
-   "neither in this mountain nor in Jerusalem"
+   "woman, believe me",
+   "neither in this mountain nor yet at Jerusalem"
   ],
   "range": "19-21",
   "pericope_label": "Our fathers worshipped in this mountain",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -992,114 +1080,122 @@
  "22": {
   "voices": [
    "John Calvin",
-   "A.T. Robertson",
    "Albert Barnes",
-   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
    "Marvin Vincent",
-   "Jamieson, Fausset and Brown",
-   "Augustine of Hippo",
-   "Matthew Poole",
+   "Charles Ellicott",
    "John Chrysostom",
-   "C.I. Scofield"
+   "Cyril of Alexandria",
+   "Ambrose of Milan",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Gill",
+   "John Wesley",
+   "Cyril of Jerusalem",
+   "Basil the Great",
+   "Gregory Nazianzen",
+   "Hilary of Poitiers",
+   "Cyprian of Carthage",
+   "Origen",
+   "A.T. Robertson"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds ignorant worship idolatry and that God never approved any but spiritual worship; Gill holds the idolatry persisted, reports the rabbis' charges and puts salvation of the Jews in terms of election."
+    "summary": "Calvin holds that worship without knowledge serves a phantom, hears the covenant of salvation meant to flow from Zion to the world, sets spirit against outward emblems and truth against figures, presses this against a worship loaded with ceremonies, and thinks it improper to use the verse for the Spirit's deity; Gill sets spirit against carnal conceptions and inclines to read the Spirit is God; Poole sets it against worship without a rule and the ending figures."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry says the author and means of salvation came from the Jews though not all were saved, that the last question will be who worshipped in spirit, and that it is easier to say what God is not than what he is."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Vincent mark the Samaritans' lack of true knowledge of God; Vincent and Jamieson, Fausset and Brown say salvation proceeds from the Jews; Barnes sets spirit against rites; Ellicott guards truth against sincerity alone."
+    "summary": "Barnes, Clarke, Vincent and Ellicott note that the Samaritan worship lacked the prophets; Jamieson, Fausset and Brown say salvation was revealed and deposited; Ellicott and Vincent see true worshippers already gathering; Ellicott makes sincerity no test; Robertson says the sentence cannot be turned round, Vincent that it describes God's nature."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds the Samaritan idolatry ended with the Gerizim temple and takes salvation to mean the Saviour."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine holds that the we who know what they worship are such Jews as the apostles and prophets, not reprobate Jews."
-   },
-   {
-    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole reads true worshippers as excluding even sincere Jews bound to a figurative service now ceasing; Scofield takes spirit as the Holy Spirit."
+    "summary": "Clarke reads salvation as the Saviour; Wesley calls for faith, love and holiness animating every temper and action."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says true excludes Jews as well as Samaritans, that God allowed ritual worship from condescension, and that an incorporeal God is served by the soul."
+    "summary": "Chrysostom says Christ speaks as a Jewish prophet, takes salvation as the knowledge of God and Christ's coming, sets even the better worship below the coming one as type below reality, and has the incorporeal God served by the soul."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria reads salvation as Christ of David's seed, worshipping as man while worshipped as God; Cyril of Jerusalem, Basil and Gregory Nazianzen draw worship in the Holy Spirit from the verse; Origen infers spiritual worship of an incorporeal God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says salvation of the Jews means Christ, that the we speaks for such as the apostles and prophets, and bids the hearer pray within; Ambrose says Christ worships as man; Hilary finds freedom of adoration in the Spirit; Cyprian sees the promise kept in the Lord's Prayer."
    }
   ],
   "debates": [
    {
-    "question": "Did Samaritan idolatry persist?",
+    "question": "What is the salvation that is of the Jews?",
     "sides": [
      {
-      "position": "Yes, down to the writer's time.",
+      "position": "Christ himself, the Saviour.",
       "holders": [
-       "Gill"
+       "Clarke",
+       "Cyril of Alexandria",
+       "Augustine"
       ]
      },
      {
-      "position": "No, it ended with the Gerizim temple.",
-      "holders": [
-       "Clarke"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did God ever approve a ritual service as such?",
-    "sides": [
-     {
-      "position": "Never any but the spiritual; ritual was allowed from condescension.",
+      "position": "The covenant and saving doctrine committed there for the world, as well as Christ.",
       "holders": [
        "Calvin",
+       "Chrysostom",
+       "Henry",
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does spirit mean the Holy Spirit?",
+    "sides": [
+     {
+      "position": "Yes: we worship in the Spirit.",
+      "holders": [
+       "Cyril of Jerusalem",
+       "Basil",
+       "Gregory Nazianzen",
+       "Hilary"
+      ]
+     },
+     {
+      "position": "Spirit is set against outward forms and figures.",
+      "holders": [
+       "Calvin",
+       "Barnes",
+       "Gill",
+       "Poole",
        "Chrysostom"
       ]
-     },
-     {
-      "position": "He required a ritual, figurative service under the law, now ceasing.",
-      "holders": [
-       "Poole"
-      ]
      }
     ]
    },
    {
-    "question": "What does spirit mean in worship in spirit?",
+    "question": "Can God is a Spirit be read as the Spirit is God?",
     "sides": [
      {
-      "position": "Against rites and external pomp.",
-      "holders": [
-       "Barnes"
-      ]
-     },
-     {
-      "position": "The Holy Spirit.",
-      "holders": [
-       "Scofield"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Can God is Spirit be turned round?",
-    "sides": [
-     {
-      "position": "Yes, to make the Spirit God.",
+      "position": "Gill inclines to read it so.",
       "holders": [
        "Gill"
       ]
      },
      {
-      "position": "No; it describes God's nature.",
+      "position": "No; it describes God's nature, and should not be strained for the Spirit's deity.",
       "holders": [
        "Robertson",
        "Vincent",
@@ -1109,7 +1205,12 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Calvin",
+    "note": "Presses spirit and truth against a worship loaded with ceremonies; Catholic teaching answers from the Council of Trent, session 22, chapter 5."
+   }
+  ],
   "themes": [
    "ye worship ye know not what",
    "salvation is of the Jews",
@@ -1121,7 +1222,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1146,100 +1247,85 @@
  },
  "25": {
   "voices": [
-   "John Lightfoot",
-   "Chrysostom",
    "John Chrysostom",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "Albert Barnes",
-   "A.T. Robertson",
-   "Origen",
-   "Augustine of Hippo",
-   "John Calvin",
-   "John Wesley",
    "Matthew Poole",
    "John Gill",
    "Marvin Vincent",
+   "John Lightfoot",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Origen",
+   "A.T. Robertson",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Wesley",
    "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot presses the difficulty of the name Messias and gives the rabbinic anecdotes; Ellicott gives the Samaritan name and the rule about teaching women; Robertson recalls Simon Magus and the rabbinic precept; Barnes argues from danger; Vincent says the Samaritan idea was less political; Jamieson, Fausset and Brown find her nearly prepared."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom answers from the books they kept, makes the plain disclosure a matter of timing and her fair-mindedness, and says the disciples marvelled at his humility."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke notes the reading we know and reports Pearce on the safety of speaking in Samaria; Wesley gives the concrete danger of armed rising and accusation to the governor."
+    "summary": "Chrysostom finds the Messiah in the books of Moses, says Christ revealed himself only when she had been brought to name the Christ, led her without Scripture because she was unpractised in it, and says the disciples marvelled at his humility yet kept a reverent silence."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen records Dositheus among the Samaritans claiming to be the Christ."
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says she had only the common report, that Christ appears to those ready to learn, that his gentleness is a pattern for teachers not to refuse to help women, and that he left in the Samaritans the spark of faith; Origen records Dositheus claiming to be the Christ."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine gives what she hoped for and says the disciples marvelled at a good thing, that he sought the lost."
+    "summary": "Augustine sees a harvest sown by Moses and the Prophets, hears her hope to learn worship in spirit and truth, and says the disciples marvelled at a good thing."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin finds in her words that the Law gave first principles and turns the disciples' astonishment on themselves; Gill thinks they may have heard him declare himself the Messiah."
+    "summary": "Calvin says the Law gave first principles and she expects Christ to interpret the Father, that he never fails those who desire him as Teacher, and that the disciples should have looked at themselves and kept modest silence; Gill finds the Messiah in the Pentateuch, calls the disclosure a wonder of grace, and cites the rabbinic rule; Poole thinks the title kept back was Son of God."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole finds the Messiah in the five books and thinks Christ's caution concerned the title Son of God."
+    "summary": "Henry holds the Samaritans no strangers to the prophets, hears her suspend belief, recalls the disciples' own lowliness, and counsels being satisfied that all is well which Christ says and does."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot asks whether the Prophets were set aside only from public reading and tells of Beruria; Ellicott and Vincent give the Samaritan name for the Messiah; Robertson recalls Simon Magus; Robertson, Vincent and Ellicott cite the rabbinic precept; Barnes says nothing was to be feared in Samaria; Jamieson, Fausset and Brown find her all but prepared."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke gives Bishop Pearce's reason for the plain disclosure; Wesley hears joy and desire of instruction and points to the danger of an armed rising elsewhere."
    }
   ],
   "debates": [
    {
-    "question": "How did a Samaritan know of the Messiah?",
-    "sides": [
-     {
-      "position": "The Pentateuch itself speaks of him, or they kept the Prophets in use.",
-      "holders": [
-       "Chrysostom",
-       "Poole",
-       "Lightfoot"
-      ]
-     },
-     {
-      "position": "They hold the expectation without knowing his name.",
-      "holders": [
-       "Gill"
-      ]
-     }
-    ]
-   },
-   {
     "question": "Why did he declare himself so plainly to her?",
     "sides": [
      {
-      "position": "Timing, her fair-mindedness and ignorance of Scripture.",
+      "position": "She had been led step by step and was ready to learn.",
       "holders": [
-       "Chrysostom"
+       "Chrysostom",
+       "Cyril of Alexandria",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Safety from Jewish envy and arms.",
+      "position": "In Samaria there was no danger of a rising or of hindrance.",
       "holders": [
        "Barnes",
+       "Clarke",
        "Wesley",
-       "Clarke"
+       "Vincent"
       ]
      },
      {
-      "position": "The Samaritan idea of the Messiah was less political.",
+      "position": "What he concealed elsewhere was the title Son of God.",
       "holders": [
-       "Vincent"
+       "Poole"
       ]
      }
     ]
@@ -1248,36 +1334,44 @@
     "question": "At what did the disciples marvel?",
     "sides": [
      {
-      "position": "That he talked with a woman, against rabbinic rule.",
+      "position": "That he talked with a woman in public, against rabbinic rule.",
       "holders": [
        "Robertson",
+       "Vincent",
        "Ellicott",
+       "Gill",
        "Lightfoot"
       ]
      },
      {
-      "position": "At his humility, or at a good thing.",
+      "position": "At his humility, gentleness and seeking of the lost.",
       "holders": [
        "Chrysostom",
-       "Augustine"
+       "Augustine",
+       "Cyril of Alexandria"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Gill",
+    "note": "Suggests the disciples overheard him declare himself the Messiah."
+   }
+  ],
   "themes": [
    "I know that Messias cometh",
+   "he will tell us all things",
    "I that speak unto thee am he",
-   "the disciples marvelled",
-   "talked with the woman"
+   "marvelled that he talked with the woman"
   ],
   "range": "25-27",
   "pericope_label": "I that speak unto thee am he",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1303,43 +1397,59 @@
  "28": {
   "voices": [
    "John Chrysostom",
-   "John Gill",
+   "Origen",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Matthew Henry",
    "John Lightfoot",
-   "Albert Barnes",
+   "John Gill",
    "Adam Clarke",
-   "Charles Ellicott",
+   "Albert Barnes",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
+   "Charles Ellicott",
    "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Alcuin",
+   "Marvin Vincent",
    "Matthew Poole",
-   "Marvin Vincent"
+   "Cyril of Jerusalem"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom makes the waterpot zeal, says she did what the Apostles did after her ability, and that Christ had not told her all her life but persuaded her he knew the rest."
+    "summary": "Chrysostom says she did what the Apostles did after her ability, leaving her water pot as they left their nets, said Come, see rather than Come, believe, and was persuaded from what was said that he knew the rest."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Origen says she is almost turned into an Apostle and converted to chastity; Cyril of Alexandria says she now disregards thirst and drink to share the good she found and would have been rejected had she named the Christ at once; Cyril of Jerusalem sets her proclaiming him against the chief priests who knew him not."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine takes the waterpot as lust and bids preachers throw away their water-pot at the well; Alcuin says she came to preach Christ by degrees, first calling him a man."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry gives kindness, haste and carelessness as reasons for the pot, says she becomes an apostle, proposes rather than imposes her faith, and that knowledge of Christ reached by conviction of sin is most likely to be sound; Poole says the townsmen went, possibly out of curiosity."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says she did the office of a trumpet and not a teacher and that Christ set many sins before her in few words; Gill thinks the pot forgotten and the townsmen moved chiefly by divine grace."
+    "summary": "Calvin says she does the office of a trumpet or a bell, not a teacher, and tells no lie since Christ set many sins before her in few words; Gill thinks the pot forgotten and credits the townsmen's coming chiefly to divine grace."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes, Robertson and Ellicott read her question as modest and the pot as left in agitation or as a pledge; Lightfoot makes it courtesy and gives the Ben Coziba test; Vincent notes the tenses; Jamieson, Fausset and Brown see the water springing up in her."
+    "summary": "Lightfoot makes the pot a kindness and with Clarke tells the Ben Coziba story; Barnes and Robertson see agitation, Ellicott a pledge of return, Jamieson, Fausset and Brown the living water springing up; Barnes, Robertson, Ellicott, Vincent and Jamieson, Fausset and Brown read her question as modest or hesitant, and Robertson calls her claim an exaggeration."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports Barchochab and the test of secret hearts; Wesley says her own conscience told her the rest."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says the townsmen went, possibly only from curiosity, and did not scorn a woman's word."
+    "summary": "Wesley says his words awakened her conscience, which told her the rest; Clarke thinks she forgot her errand."
    }
   ],
   "debates": [
@@ -1347,24 +1457,30 @@
     "question": "Why did she leave the waterpot?",
     "sides": [
      {
-      "position": "Zeal, or the living water springing up.",
+      "position": "A sign of renouncing worldly desire, or zeal like the Apostles leaving their nets.",
       "holders": [
+       "Augustine",
+       "Origen",
        "Chrysostom",
-       "Jamieson, Fausset and Brown"
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "Forgetfulness or agitation.",
+      "position": "Kindness, that Christ might have water to drink.",
+      "holders": [
+       "Lightfoot",
+       "Henry"
+      ]
+     },
+     {
+      "position": "Forgetfulness, haste or agitation.",
       "holders": [
        "Gill",
+       "Clarke",
        "Barnes",
-       "Robertson"
-      ]
-     },
-     {
-      "position": "Courtesy.",
-      "holders": [
-       "Lightfoot"
+       "Robertson",
+       "Wesley",
+       "Henry"
       ]
      }
     ]
@@ -1379,11 +1495,12 @@
       ]
      },
      {
-      "position": "No falsehood, since Christ set many sins before her, or her conscience told the rest.",
+      "position": "No falsehood: Christ set many sins before her, or she was persuaded he knew the rest, or her conscience told her the rest.",
       "holders": [
        "Calvin",
+       "Chrysostom",
        "Wesley",
-       "Chrysostom"
+       "Henry"
       ]
      }
     ]
@@ -1392,15 +1509,16 @@
     "question": "Why did the townsmen come?",
     "sides": [
      {
-      "position": "Possibly only curiosity.",
+      "position": "Possibly out of curiosity.",
       "holders": [
        "Poole"
       ]
      },
      {
-      "position": "Chiefly the efficacy of divine grace.",
+      "position": "Chiefly the efficacy of divine grace inclining their hearts.",
       "holders": [
-       "Gill"
+       "Gill",
+       "Henry"
       ]
      }
     ]
@@ -1409,16 +1527,18 @@
   "outliers": [],
   "themes": [
    "left her waterpot",
+   "the woman an apostle",
    "come, see a man",
    "told me all things that ever I did",
-   "is not this the Christ"
+   "is not this the Christ",
+   "they went out of the city"
   ],
   "range": "28-30",
   "pericope_label": "The woman left her waterpot and went into the city",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1437,64 +1557,101 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.15
    }
   }
  },
  "31": {
   "voices": [
    "John Chrysostom",
-   "Theophylact",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Adam Clarke",
-   "Albert Barnes",
-   "Matthew Poole",
+   "John Gill",
+   "Origen",
+   "Charles Ellicott",
    "Jamieson, Fausset and Brown",
-   "Marvin Vincent"
+   "Matthew Henry",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "Matthew Poole",
+   "Adam Clarke",
+   "Theophylact",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Albert Barnes"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom finds love in the urging, names the food as the salvation of men, notices Christ's indirectness and the disciples' literalism; Theophylact gives two senses of what they did not know."
+    "summary": "Chrysostom finds love, not impatience, in the urging, names the food as the salvation of men, says Christ speaks darkly to make the meaning weigh more, and notes the disciples' modesty; Theophylact gives two senses of what they did not know and infers that Christ received food from others so that poverty need not blush."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Origen fixes the moment between the woman's going and the Samaritans' coming; Cyril of Alexandria holds Christ up to teachers as disregarding fatigue for those being saved, and sees the Divine Nature counting the return of the lost as meat."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine sets the disciples' failure to understand the meat beside the woman's failure to understand the water."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the opportunity of saving souls made Christ forget his hunger and that the disciples never thought he meant to plant the gospel among the Samaritans; Poole says he was more intent on gospelizing them than on his hunger, and that spiritual things are hard to conceive till God opens our eyes."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin finds the refusal puzzling and answers that the business in hand absorbed Christ, teaching that the kingdom of God comes before bodily comfort."
+    "prevalence": "several",
+    "summary": "Calvin finds the refusal surprising and answers that the business in hand absorbed Christ, teaching that the kingdom of God comes before bodily comfort; Gill notes his disinclination to food, takes the meat as the conversion of the Samaritans, and thinks the disciples wondered whether an angel or the woman brought food."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke reads the saying as a method of raising minds from earthly to heavenly things and guesses at the disciples' thought of Elijah fed by ravens."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says Christ was more intent on gospelizing the Samaritans than on his hunger."
+    "summary": "Clarke reads the saying as a method of raising minds from earthly to heavenly things and thinks the disciples remembered Elijah fed by ravens."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott restores the Hebrew word and notes the question expects no; Robertson says their concern overcame their surprise; Barnes counts it slowness; Vincent reads ye know not as ignorance of its virtue; Jamieson, Fausset and Brown hear that he has been eating all the while."
+    "summary": "Robertson reads the imperfect as kept beseeching and says concern overcame surprise; Ellicott would restore Rabbi and, with Robertson, says the question expects no; Jamieson, Fausset and Brown see hunger as a common infirmity and hear that he had been eating all the while; Barnes counts it slowness; Vincent prefers ye know not."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What did the disciples not know?",
+    "sides": [
+     {
+      "position": "That he called the salvation of men his food.",
+      "holders": [
+       "Theophylact",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "That the Samaritans were about to believe, or that he meant to plant the gospel among them.",
+      "holders": [
+       "Theophylact",
+       "Henry",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "Master, eat",
    "I have meat to eat that ye know not of",
    "hath any man brought him ought to eat",
-   "the disciples' literalism"
+   "the disciples' literalism",
+   "zeal above food"
   ],
   "range": "31-33",
   "pericope_label": "I have meat to eat that ye know not of",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1520,49 +1677,64 @@
  "34": {
   "voices": [
    "John Calvin",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Adam Clarke",
    "John Gill",
-   "John Lightfoot",
-   "Chrysostom",
-   "John Chrysostom",
+   "Matthew Henry",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Wesley",
+   "Adam Clarke",
+   "Cyril of Alexandria",
+   "Ambrose of Milan",
+   "John Cassian",
+   "Albert Barnes",
    "Matthew Poole",
-   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "John Chrysostom",
+   "Theophylact",
+   "Origen",
+   "Hilary of Poitiers",
+   "Eusebius of Caesarea",
    "Augustine of Hippo",
-   "Marvin Vincent"
+   "Irenaeus",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Cyril of Jerusalem"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin reads the saying as delight in the Father's will; Gill holds that Christ cheerfully accepted what was disagreeable to his human nature, rejects the proverb, and places the common joy at the end of the world."
+    "summary": "Calvin reads the saying as delight in the Father's will and makes the sowing the Law and the Prophets and the Gospel the harvest, some seed having reached Samaria; Gill says Christ cheerfully agreed even to suffering, rejects the proverb, dates the scene to the passover reckoning and puts the common joy at the end of the world."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry makes the salvation of sinners God's will, Christ's finishing of his work an example, the fields white by God's decree and John's preparing, and bids ministers rejoice in one another's success; Poole takes the four months as the usual interval and the wages as eternal life."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes takes four months for a proverb; Ellicott and Robertson deny it and date the scene; Lightfoot sets out the barley paradox; Vincent says together means at once; Jamieson, Fausset and Brown make the wages the joy of the harvest."
+    "summary": "Barnes takes four months for a proverb; Ellicott and Robertson doubt it and date the scene; Lightfoot sets out the barley paradox; Ellicott and Robertson make Christ the sower and the disciples the reapers, rejoicing at once; Vincent says together means simultaneously; Jamieson, Fausset and Brown make the wages the joy of harvest."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke computes the date from Shebat and moves already to the next verse."
+    "prevalence": "several",
+    "summary": "Clarke presses ministers to put souls before life, reckons the date but holds it an illustration, and makes sower and reaper one person; Wesley calls the will of God what satisfies the soul and puts the shared joy in heaven."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom takes the eyes as bodily and spiritual and has the prophets rejoice with the apostles; Theophylact sets the spiritual harvest against the material."
+    "prevalence": "several",
+    "summary": "Chrysostom takes the eyes as bodily and spiritual, explains the use of figures, and has the Prophets rejoice with the reapers; Theophylact sets the spiritual harvest against the material."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole takes the four months as the usual interval, dismisses calendar calculations, and makes the wages eternal life."
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria makes Christ a type of zeal for teachers and the will the Father's good will to the lost, and the sickle the Apostles' word finishing the Prophets' sowing; Origen reads the four months as natural life and puts the shared joy in another world, foretasted at the Transfiguration. Eusebius reads the white fields as the gathering in of the Gentiles; Cyril of Jerusalem cites the verse among the proofs of eternal life."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine distinguishes the ripe harvest in Judaea from another rising among tares to be reaped at the end of the world."
+    "prevalence": "several",
+    "summary": "Augustine sees the harvest ripe in Judea and another to be reaped by angels; Hilary reads the eye of the understanding turned to the final harvest; Ambrose says the work is unfinished while we are imperfect; Cassian rebukes those who cite the verse to excuse idleness. Irenaeus names the sowers as patriarchs and prophets."
    }
   ],
   "debates": [
@@ -1577,11 +1749,17 @@
       ]
      },
      {
-      "position": "No such proverb; a real interval, or four months to the next passover.",
+      "position": "No such proverb; a real interval, dating the scene.",
       "holders": [
        "Ellicott",
        "Robertson",
        "Gill"
+      ]
+     },
+     {
+      "position": "The four months stand for our natural life.",
+      "holders": [
+       "Origen"
       ]
      }
     ]
@@ -1590,15 +1768,20 @@
     "question": "When do sower and reaper rejoice together?",
     "sides": [
      {
-      "position": "Simultaneously, as the harvest followed at once.",
+      "position": "At once, the harvest following the sowing.",
       "holders": [
-       "Vincent"
+       "Vincent",
+       "Robertson",
+       "Ellicott",
+       "Clarke"
       ]
      },
      {
-      "position": "At the end, or with the prophets who sowed long before.",
+      "position": "In heaven or at the end, the Prophets sharing the reward.",
       "holders": [
        "Gill",
+       "Wesley",
+       "Origen",
        "Chrysostom"
       ]
      }
@@ -1622,19 +1805,25 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Reads the four months as the four elements, our natural life."
+   }
+  ],
   "themes": [
    "my meat is to do the will of him that sent me",
    "four months, and then cometh harvest",
    "the fields are white already",
-   "he that reapeth receiveth wages"
+   "he that reapeth receiveth wages",
+   "sower and reaper rejoice together"
   ],
   "range": "34-36",
   "pericope_label": "My meat is to do the will of him that sent me",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1659,42 +1848,58 @@
  },
  "37": {
   "voices": [
+   "John Wesley",
    "Albert Barnes",
    "Charles Ellicott",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
-   "John Chrysostom",
    "Marvin Vincent",
    "Matthew Poole",
+   "John Calvin",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Irenaeus",
+   "Origen",
+   "Matthew Henry",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
    "John Gill"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Barnes lists four sowers and Ellicott denies the proverb is the ideal truth; Robertson calls it sad and widens the sowers to the woman; Vincent holds the saying completely fulfilled and takes her whole testimony; Jamieson, Fausset and Brown keep Christ in the background."
+    "summary": "Wesley names the prophets and Christ as sowers, the apostles and later ministers as reapers; Clarke gives the proverb's plain sense, names the patriarchs and prophets, reports Pearce's reading, and calls the woman the first apostle in Samaria."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke keeps the proverb's bitterness, names the patriarchs and prophets as sowers, and calls the woman the first apostle in Samaria."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes finds the proverb in Greek writers and the Old Testament and adds the teachers, the Baptist and the Saviour as sowers; Ellicott denies it is the ideal truth and with Robertson counts the woman among the sowers; Robertson calls the proverb sad and gives her a share in the harvest; Vincent holds it completely fulfilled; Jamieson, Fausset and Brown keep Christ in the background."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin distinguishes the proverb from the case, will not infer that the Prophets witness the Church, and thinks believed used loosely; Gill holds they truly believed him the Messiah."
+    "summary": "Calvin makes the Prophets companions of the Apostles' joy without inferring that they now know the Church's affairs, bids ministers share their labours without envy, and takes believed for a commencement of faith; Gill holds they truly believed him the Messiah."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the prophets' seed made the woman's expectation possible, that God uses weak instruments, and that their belief was owning him a prophet; Poole turns the proverb to rightful inheritance and takes believed in a lower sense."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says the prophets rejoice and share the reward and the work was made easy, and reasons from the Samaritans' belief against the Jews."
+    "summary": "Chrysostom says the hard work of sowing was done, and reasons from the woman's admiration for one who rebuked her."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole inverts the proverb to those who rightly inherit others' labours and takes believed in a lower sense."
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria gives Prophets and Apostles one honour; Origen reads the sower and reaper as those under the Law and the Gospel with one end, and says the Samaritans were not yet ready for the third day."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine names the patriarchs and prophets as sowers and traces faith from report to Christ's presence; Irenaeus says one God gives seed to the sower and bread to the reaper, the Church reaping what the prophets sowed."
    }
   ],
   "debates": [
@@ -1716,34 +1921,18 @@
     ]
    },
    {
-    "question": "Do the prophets share the harvest now?",
-    "sides": [
-     {
-      "position": "They rejoiced in their lifetime, but are not witnesses of the Church.",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "They rejoice with the reapers and share the reward.",
-      "holders": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
     "question": "How far did the Samaritans believe?",
     "sides": [
      {
-      "position": "Only owned him a prophet, being prepared.",
+      "position": "They owned him a prophet: a commencement of faith.",
       "holders": [
        "Calvin",
-       "Poole"
+       "Poole",
+       "Henry"
       ]
      },
      {
-      "position": "Truly believed him the Messiah.",
+      "position": "They believed him the Messiah before they saw him.",
       "holders": [
        "Gill"
       ]
@@ -1751,19 +1940,25 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Clarke",
+    "note": "Reports Bishop Pearce's reading that the disciples were sent away so that a harvest might await their return."
+   }
+  ],
   "themes": [
    "one soweth, and another reapeth",
    "other men laboured",
+   "the prophets as sowers",
    "many of the Samaritans believed",
-   "he told me all that ever I did"
+   "the woman's testimony"
   ],
   "range": "37-39",
   "pericope_label": "One soweth, and another reapeth",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1788,42 +1983,57 @@
  },
  "40": {
   "voices": [
+   "Matthew Henry",
    "John Chrysostom",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
    "Matthew Poole",
    "John Gill",
+   "Origen",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Adam Clarke",
    "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Calvin",
    "Marvin Vincent",
+   "Irenaeus",
    "C.I. Scofield"
   ],
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says they sought one who told them their faults, that their faith grew in matter, certainty and ground, and that they hoped the Saviour of the world would take them in; Poole explains the short stay by the Gentiles' calling not yet come, distinguishes the two believings, and names God as the efficient cause of their faith and the woman's word as the occasion; Scofield glosses world as mankind."
+   },
+   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom contrasts the believing Samaritans with the Jews who drove him off, and says Saviour of the world shows the world was lost and him the mightiest Saviour."
+    "summary": "Chrysostom says they believed without a sign, that the scholars overshot their instructress, said we know and not we think, and owned a Saviour of a lost world, one of the very mightiest."
    },
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds no miracle was needed among a teachable people, and finds in it an answer to why none are wrought now."
-   },
-   {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Ellicott dwells on the unrecorded two days and the passage to personal conviction; Robertson sees a continuous revival and refuses Sanday's synonym; Vincent marks talk against word; Jamieson, Fausset and Brown find solace in the stay and note unparalleled knowledge displayed."
+    "summary": "Origen reads the stay mystically and distinguishes hearing from one who has seen from seeing oneself; Cyril of Alexandria says Christ dwells with those who gladden him and that their faith springs from what they heard."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine makes the two days two precepts of charity; Irenaeus counts the Samaritans among those who feared God and ran to Christ."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin draws a rule of unceasing work and says faith must acknowledge Christ speaking through ministers; Gill gives the short stay as avoiding offence to the Jews and takes the world as the Gentiles and the elect."
+    "summary": "Calvin draws a rule of unceasing work, takes believed now as proper faith, and says faith must know that Christ speaks by his ministers; Gill thinks miracles uncertain and takes the world as all God's elect of every nation."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke holds no miracle was needed for a teachable people and takes the world to include Jews, Samaritans and Gentiles."
+   },
+   {
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Poole tentatively explains the short stay by the Gentiles' calling not yet come and distinguishes the lower and higher believings; Scofield glosses world as mankind."
+    "summary": "Ellicott notes Christ accepting Samaria's hospitality and the passage to personal conviction; Robertson sees a continuous revival and rejects Sanday's synonym; Vincent marks talk against word and the Samaritan origin of the title; Jamieson, Fausset and Brown note supernatural knowledge displayed."
    }
   ],
   "debates": [
@@ -1837,7 +2047,7 @@
       ]
      },
      {
-      "position": "None recorded, but supernatural knowledge was shown, and it is uncertain.",
+      "position": "None recorded, but supernatural knowledge was shown, or it is uncertain.",
       "holders": [
        "Jamieson, Fausset and Brown",
        "Gill"
@@ -1849,13 +2059,14 @@
     "question": "What is meant by the world of which he is Saviour?",
     "sides": [
      {
-      "position": "Mankind.",
+      "position": "Mankind, or Jews, Samaritans and the whole Gentile world.",
       "holders": [
-       "Scofield"
+       "Scofield",
+       "Clarke"
       ]
      },
      {
-      "position": "The Gentiles, even all God's elect.",
+      "position": "All God's elect of every nation, not every individual.",
       "holders": [
        "Gill"
       ]
@@ -1863,19 +2074,25 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine",
+    "note": "Reads the two days as two precepts of charity."
+   }
+  ],
   "themes": [
    "they besought him that he would tarry",
    "many more believed because of his own word",
    "not because of thy saying",
-   "the Saviour of the world"
+   "the Saviour of the world",
+   "faith by hearing"
   ],
   "range": "40-42",
   "pericope_label": "Many believed because of his own word",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1900,49 +2117,59 @@
  },
  "43": {
   "voices": [
-   "Augustine",
+   "Matthew Henry",
+   "Cyril of Alexandria",
    "Augustine of Hippo",
+   "John Calvin",
    "John Chrysostom",
-   "Adam Clarke",
+   "John Gill",
+   "Matthew Poole",
    "Albert Barnes",
    "John Wesley",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Matthew Henry",
-   "Matthew Poole",
    "Jamieson, Fausset and Brown",
-   "John Gill"
+   "Adam Clarke",
+   "Theophylact",
+   "Origen",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Apostolic Constitutions",
+   "Bede"
   ],
   "schools": [
    {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Christ left Samaria to preach to other cities, that prophets ought to be honoured but most often are not at home, and that the Galileans' diligence at the feast brought them benefit; Poole takes Galilee as excluding Nazareth and finds the Galileans' faith less noble."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says the faith sown in Samaria was to grow, and that Christ passed by Nazareth because we think little of what we are used to and he would not seek honour like a braggart; Origen takes the prophets' country as Judea and thinks the cleansing of the temple prepared the Galileans."
+   },
+   {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine resolves the difficulty by arithmetic, two days in Samaria and belief, as long in Galilee and none, and reads the Galileans as the Jews and the Samaritans as believers who have not seen."
+    "prevalence": "several",
+    "summary": "Augustine poses the difficulty and answers that Samaria believed in two days while Galilee believed little in many; Bede reads the return mystically of the end of the world; the Apostolic Constitutions apply the saying to welcoming visiting teachers."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds Augustine too subtle and Chrysostom unconvincing, agrees with Cyril on Nazareth, explains the proverb as what commonly happens, and says miracles prepare the way for doctrine; Gill denies that Judea is meant and takes Nazareth."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom thinks the country is Capernaum, where they gave him no heed, and holds the Samaritans better than the Galileans, who believed after miracles."
+    "prevalence": "several",
+    "summary": "Chrysostom takes the country as Capernaum and holds the Samaritans' faith above the Galileans'; Theophylact says Christ explains why he was not always in Galilee."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke reports Pearce's conjecture that he went into Galilee but not to Nazareth; Wesley agrees it was that one town."
+    "summary": "Wesley says it was at Nazareth only that he had no honour; Clarke reports Pearce's filling of the sense, but not to Nazareth."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes has him go though he had said it, foreknowing belief; Robertson canvasses the options and settles on Galilee; Ellicott answers narratively that honour is brought from without; Jamieson, Fausset and Brown take his own country as Nazareth and find the Galileans possibly won to investigate."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry draws three observations on the honour denied prophets at home; Poole takes Galilee as the country part excluding Nazareth and finds the Galileans' faith less noble."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill rejects a Judaean reading, since Bethlehem was there, and takes the verse as the reason he avoided Nazareth."
+    "summary": "Barnes reads it as not to Nazareth, or as going though he had said it; Robertson weighs the options and settles on Galilee; Ellicott holds the geographical solutions brought to the text and the honour brought from without; Jamieson, Fausset and Brown take Nazareth and find the Galileans perhaps proud yet not despised."
    }
   ],
   "debates": [
@@ -1956,23 +2183,31 @@
       ]
      },
      {
-      "position": "Judaea, or the Jewish people.",
+      "position": "Judea.",
       "holders": [
-       "Augustine"
+       "Origen"
       ]
      },
      {
       "position": "Nazareth, and he did not go there.",
       "holders": [
-       "Clarke",
-       "Wesley",
-       "Poole",
+       "Cyril of Alexandria",
+       "Calvin",
        "Gill",
-       "Jamieson, Fausset and Brown"
+       "Poole",
+       "Wesley",
+       "Jamieson, Fausset and Brown",
+       "Clarke"
       ]
      },
      {
-      "position": "The question is brought to the text; the point is that honour comes from without.",
+      "position": "Galilee, where he had not yet laboured.",
+      "holders": [
+       "Robertson"
+      ]
+     },
+     {
+      "position": "The geographical question is brought to the text; the honour comes from without.",
       "holders": [
        "Ellicott"
       ]
@@ -1983,7 +2218,7 @@
     "question": "How good was the Galileans' faith?",
     "sides": [
      {
-      "position": "Not so noble as the Samaritans', resting on miracles seen.",
+      "position": "Less noble than the Samaritans', resting on miracles seen.",
       "holders": [
        "Chrysostom",
        "Poole"
@@ -1998,10 +2233,16 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the return to Galilee as Christ's return to his own country at the end of the world."
+   }
+  ],
   "themes": [
    "a prophet hath no honour in his own country",
    "he departed into Galilee",
+   "not to Nazareth",
    "the Galileans received him",
    "all the things that he did at Jerusalem"
   ],
@@ -2010,8 +2251,8 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "B",
+   "generated": "2026-12-27",
+   "grade": "A",
    "checks": [
     "length",
     "refs-linked",
@@ -2037,95 +2278,102 @@
   "voices": [
    "Matthew Poole",
    "John Chrysostom",
-   "Chrysostom",
+   "Cyril of Alexandria",
+   "Matthew Henry",
+   "Augustine of Hippo",
    "Charles Ellicott",
    "John Calvin",
+   "A.T. Robertson",
+   "John Gill",
    "Adam Clarke",
+   "Jamieson, Fausset and Brown",
    "Origen",
    "John Lightfoot",
    "Gregory",
-   "Jamieson, Fausset and Brown",
-   "Albert Barnes",
-   "John Gill",
-   "A.T. Robertson"
+   "Albert Barnes"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole thinks the reason for coming to Cana vainly guessed at, reports that the courtier may have been a disciple of John, and holds Christ checked a man who came only on a natural account."
+    "prevalence": "several",
+    "summary": "Poole thinks the reason for going to Cana vainly guessed at and likens the man to Naaman; Henry says Christ came to water what he had planted, finds sincerity and infirmity mixed in the faith, and warns that we may pray but not prescribe."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom guesses Christ came to confirm the faith the miracle planted, calls the man's mind earthly, and offers two objects for the rebuke, the Samaritans or Capernaum."
+    "summary": "Chrysostom thinks Christ came to confirm the faith his miracle planted, holds the nobleman a different man from the centurion, and reads the rebuke as praise of the Samaritans or a touch at Capernaum."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ loves to dwell among the well disposed and that the man called him Lord without knowing him God by nature; Origen reports him taken for Herod's officer or one of Caesar's household."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine sets the proud ruler against the humble centurion, finds him lukewarm, cold or faithless, and says Christ would lift the mind above miracles; Gregory finds doubt in the request and a rebuke to pride in Christ's not going."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott prefers king's officer; Robertson finds the diminutive in some manuscripts; Lightfoot makes him a Herodian and ties the rebuke to Herod's court; Barnes thinks the miracle taught that presence was unnecessary and reads the rebuke as to the Galileans at large; Jamieson, Fausset and Brown say he did believe, imperfectly."
+    "summary": "Ellicott prefers king's officer and extends the plural to those standing near; Robertson finds petty king in some manuscripts and Jesus disappointed to be taken for a miracle worker; Lightfoot makes him a Herodian and aims the rebuke at Herod's court; Barnes praises his coming in person; Jamieson, Fausset and Brown say Christ would deepen his faith."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin rejects little king and divides the man's faith from his ignorance, finding the harshness aimed at the nation; Gill says Christ did not fault the demand for signs but the demand for more."
+    "summary": "Calvin rejects little king, divides the man's faith from his ignorance, and finds the demand for miracles before doctrine in his own day; Gill names Chuza or Manaen and finds the fault in wanting more and more signs."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke lists Chuza, Manaen and a palace officer but finds no solid proof."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Gregory finds the doubt in the request that Christ come down and answers that he is present wherever invited."
-   },
-   {
-    "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen reports that some took him for one of Caesar's household and notes that he is nowhere called a Jew."
+    "summary": "Clarke finds no solid proof for Chuza or Manaen, says the man had faith but not enough, and notes that the plural reaches beyond him."
    }
   ],
   "debates": [
    {
-    "question": "Did the courtier truly believe when he came?",
+    "question": "Did the nobleman believe when he came?",
     "sides": [
      {
-      "position": "Yes, though imperfectly, and his faith was deepened.",
+      "position": "Yes, though imperfectly, thinking Christ must be present to heal.",
       "holders": [
-       "Jamieson, Fausset and Brown",
-       "Calvin"
+       "Calvin",
+       "Henry",
+       "Clarke",
+       "Barnes",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "No, he came purely on a natural account.",
+      "position": "He was lukewarm, cold, or without faith, believing only after the sign.",
       "holders": [
-       "Poole"
+       "Augustine"
       ]
      }
     ]
    },
    {
-    "question": "At whom is the rebuke aimed?",
+    "question": "Who was the nobleman?",
     "sides": [
      {
-      "position": "The man himself, whose faith was defective.",
-      "holders": [
-       "Gregory",
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "The nation or the Galileans at large.",
+      "position": "An officer of Herod's court, perhaps Chuza or Manaen.",
       "holders": [
        "Calvin",
-       "Barnes"
+       "Ellicott",
+       "Gill",
+       "Henry",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Herod's court, which despised the Baptist.",
+      "position": "A Herodian, devoted to Herod's family from conscience.",
       "holders": [
        "Lightfoot"
+      ]
+     },
+     {
+      "position": "Reported as Herod's officer or one of Caesar's household.",
+      "holders": [
+       "Origen"
       ]
      }
     ]
@@ -2143,7 +2391,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2162,41 +2410,61 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.09
    }
   }
  },
  "49": {
   "voices": [
+   "Matthew Henry",
+   "John Calvin",
    "John Gill",
-   "Albert Barnes",
+   "Matthew Poole",
    "Adam Clarke",
+   "Albert Barnes",
    "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
-   "Jamieson, Fausset and Brown",
-   "John Chrysostom"
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Irenaeus",
+   "John Cassian",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Calvin finds the courtier modest under rebuke and the rebuke a correction of what obstructed faith; Gill finds his courteous pressing, a father cured of unbelief, and faith already present before the servants' news."
+    "summary": "Henry finds the plea patient and persistent yet blind to the reproof, says we ask for ease and Christ gives patience, and has the man go home at leisure; Poole says Christ would neither discourage weak faith nor encourage its weakness."
    },
    {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Barnes reads the urgency as a father's anxiety and the grant as the main wish met; Ellicott describes sorrow as faith's birth-pang and marks the advance to belief in Christ's word; Robertson calls it instantaneous faith; Jamieson, Fausset and Brown say he could not conceive a cure without the Physician present and showed full faith in leaving."
+    "summary": "Calvin finds the courtier silent under reproof, the rebuke a correction rather than a refusal, more granted than asked, and a single word more fruitful than many sermons; Gill finds courteous pressing, faith mixed with unbelief, the father cured of unbelief, and a start next morning."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke hears a proud man hurt at delay and holds Christ cured from a distance to remove his unbelief, the man's faith being conditional."
+    "summary": "Clarke hears a man hurt at delay, like Naaman, holds that going down would have left the unbelief, and thinks the man's faith conditional."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Barnes finds a father's anxiety and a prayer granted in another manner; Ellicott calls sorrow the birth-pang of faith and follows the father along the road; Robertson, after Bengel, notes he thought Christ's power ended at death and calls his faith instantaneous; Jamieson, Fausset and Brown see full faith in his leaving."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says the nobleman was imperfect and had to learn Christ could heal while absent, that the father was healed as well as the son, and that faith was completed later."
+    "summary": "Chrysostom contrasts the centurion's perfected faith, says the father was healed in mind with the son, places full belief at the servants' report, and teaches thanks even under chastening."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria calls the man a child in his petition and says Christ benefits even the stumbling, as God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Cassian says grace overflowed the narrow limits of the man's faith; Irenaeus speaks of the son of the centurion cured by a word."
    }
   ],
   "debates": [
@@ -2204,11 +2472,12 @@
     "question": "Was the courtier humbled under the rebuke or hurt by it?",
     "sides": [
      {
-      "position": "Modest and courteous under it.",
+      "position": "Patient and courteous under it.",
       "holders": [
        "Calvin",
        "Gill",
-       "Barnes"
+       "Henry",
+       "Poole"
       ]
      },
      {
@@ -2227,19 +2496,31 @@
       "holders": [
        "Robertson",
        "Jamieson, Fausset and Brown",
-       "Gill"
+       "Ellicott"
       ]
      },
      {
-      "position": "Conditionally, until he found his son healed.",
+      "position": "Conditionally, or fully only at the servants' report.",
       "holders": [
-       "Clarke"
+       "Clarke",
+       "Chrysostom"
       ]
-     },
+     }
+    ]
+   },
+   {
+    "question": "Is this the centurion's servant of Matthew 8?",
+    "sides": [
      {
-      "position": "Only later, released from fear.",
+      "position": "A different man, whose faith was imperfect where the centurion's was perfected.",
       "holders": [
        "Chrysostom"
+      ]
+     },
+     {
+      "position": "Spoken of as the son of the centurion.",
+      "holders": [
+       "Irenaeus"
       ]
      }
     ]
@@ -2257,7 +2538,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2283,39 +2564,56 @@
  "52": {
   "voices": [
    "John Gill",
+   "Matthew Henry",
    "Adam Clarke",
+   "John Chrysostom",
+   "Cyril of Alexandria",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
+   "John Wesley",
+   "Matthew Poole",
    "Albert Barnes",
-   "John Chrysostom",
-   "Matthew Poole"
+   "Origen",
+   "Alcuin",
+   "Bede",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin takes the question for a secret impulse from God and finds three stages of the man's faith; Gill holds he asked to compare things together, takes second as the second at Cana, and suspects the Talmud story was told to vie with the miracle."
+    "summary": "Calvin takes the question for a secret impulse from God and finds three stages of faith; Gill holds the father asked to compare things together, takes second as the second at Cana, and thinks the Talmud story perhaps told to vie with the miracle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the father sought confirmation to satisfy others, that providence observed helps us read the word, and that a master may remove what hinders his household's faith; Poole stresses the sudden cure without means, counts three steps of faith, adds Lydia, and counts second in order of time."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke thinks the father asked whether the cure was natural, reports Macknight on the evening hour, finds the sickness the means of salvation to the house, and thinks the Talmud story possibly borrowed; Wesley says exact consideration of God's works increases faith."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott finds him still short of understanding and counts four stages of faith; Robertson hears a physician's phrase, takes the hour as seven in the evening and marks the first whole believing family; Barnes gives the hour as one in the afternoon."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke thinks he asked whether the cure had a natural cause, reports Macknight on the evening hour, and thinks the Talmud story possibly borrowed."
+    "summary": "Ellicott finds the father still expecting a gradual recovery, rejects the western hours, counts four stages of faith, makes the family the unit of Christian life, and argues the sign distinct from the centurion's; Robertson hears a physician's phrase, takes the hour as seven in the evening, and marks the first believing family; Barnes gives one in the afternoon and draws Christ's knowledge, power and kindness."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom finds in the word second a further praise of the Samaritans, who believed with none."
+    "summary": "Chrysostom says the cure came all at once, the father escaped into faith, and the word second praises the Samaritans."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole takes the matching hour as confirmation that Christ is the Son of God, counts three stages of faith, and counts second in order of time."
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says the father tested the hour against the time of the grace and brought a firmer faith as a thank-offering; Origen takes second as the second in Galilee and reads the seventh hour as rest."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede finds faith formed by beginning, growth and maturity; Augustine holds the father did not yet believe when he asked; Alcuin reads the seventh hour of the sevenfold Spirit."
    }
   ],
   "debates": [
@@ -2326,19 +2624,15 @@
       "position": "About one in the afternoon.",
       "holders": [
        "Barnes",
-       "Clarke"
+       "Gill",
+       "Clarke",
+       "Ellicott"
       ]
      },
      {
-      "position": "Seven in the evening, by Roman reckoning.",
+      "position": "Seven in the evening, by Roman reckoning, as Clarke also reports from Macknight.",
       "holders": [
        "Robertson"
-      ]
-     },
-     {
-      "position": "The western reckoning is not to be assumed for this Evangelist.",
-      "holders": [
-       "Ellicott"
       ]
      }
     ]
@@ -2353,15 +2647,21 @@
       ]
      },
      {
-      "position": "The second in order of time, before the Galilean miracles.",
+      "position": "The second in order of time, or in Galilee after coming from Judea.",
       "holders": [
-       "Poole"
+       "Poole",
+       "Origen"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Alcuin",
+    "note": "Reads the seventh hour as the sevenfold Spirit."
+   }
+  ],
   "themes": [
    "the hour when he began to amend",
    "yesterday at the seventh hour",
@@ -2373,7 +2673,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
