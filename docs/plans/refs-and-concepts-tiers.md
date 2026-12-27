@@ -4,7 +4,15 @@ Part of [refs-and-concepts.md](refs-and-concepts.md), step A2. David decided on 
 
 Each line is one new Biblepedia article: the title, then (after "also") names that go in as aliases of it when it lands. The number is the survey's hit count across the BSB, syntheses, treatments and devotionals (concept-survey.json, 2026-12-25).
 
-Sorted so far: the doctrine and Bible-phrase group (210 candidates). 53 became aliases of existing articles (shipped with this list), the rest are below. Still to sort: the Bible-dictionary headwords (403), the encyclopedia headwords (540) and the mined phrases (487).
+Sorted so far:
+- the doctrine and Bible-phrase group (210 candidates): 53 became aliases of existing articles, the rest are below;
+- the Bible-dictionary headwords (403): 62 became aliases; the strongest are below, marked (dict). The rest are left out: fragments ("Sons Of", "In The Lord", "That Day"), number phrases, gates, towers and family names that already have their own articles, or headwords too narrow for an article.
+
+- the encyclopedia headwords (540): 25 became aliases (Day of Judgment and Judgment Day go to "Judgment, The final"; Chosen People to Election; Virgin Mary to Mary; Second Advent to Second Coming and others). The creeds, confessions, councils and historic doctrines make Tier 3; a few strong Bible items join Tiers 1 and 2. Left out: Jewish Encyclopedia senses ("Of An", Jewish rabbis), philosophy headings ("Common Sense", "Moral Sense", "Body and Mind"), and narrow church-custom headings (Holy Water, Canonical Hours, Children of Mary).
+
+- the mined phrases (487): nearly all are fragments ("Because He", "Says Paul", "Do You"). 20 became aliases (Tent of Meeting to Tabernacle, Word of the Lord to Word of God, Spirit of Truth to Holy Spirit, Second Adam and Last Adam to Adam in the New Testament and others); the real concepts are below, marked (mined).
+
+All four groups are sorted: about 53 articles in Tier 1, 129 in Tier 2 and 47 in Tier 3, some 230 in all.
 
 ## Tier 1 (50 hits or more, and the Revelation set)
 
@@ -12,13 +20,12 @@ Sorted so far: the doctrine and Bible-phrase group (210 candidates). 53 became a
 - Hand of God (341)
 - Most High (306)
 - Last Day (272)
-- Day of Judgment (234), also Judgment Day
 - Presence of God (173)
 - Covenant of Grace (170)
 - Throne of Grace (164)
 - King of Kings (149), also Lord of Lords
 - Last Days (143), also Latter Days, End Times
-- Good Shepherd (142)
+- Good Shepherd (142), also Great Shepherd, Chief Shepherd
 - Sun of Righteousness (136)
 - Righteousness of God (123)
 - Promised Land (114)
@@ -41,6 +48,19 @@ Sorted so far: the doctrine and Bible-phrase group (210 candidates). 53 became a
 - Empty Tomb (55)
 - Feast of Unleavened Bread (53)
 - Fruit of the Spirit (51)
+- Holy One (401, dict), also Holy One of Israel
+- House of God (349, dict)
+- Third Day (296, dict)
+- False Prophets (285, dict)
+- Old Man and New Man (233, dict), also Old Man, New Man, Inner Man, Inward Man, Outward Man
+- Seventy Years (170, dict)
+- King of the Jews (80, dict)
+- Love of God (394, mined)
+- Will of God (372, mined)
+- Son of David (276, mined)
+- God the Father (183, mined), also Heavenly Father
+- Providence (86, enc), id divine-providence, also Divine Providence
+- Names of God (9, dict), also Divine Names, El Elyon: the hub for the Jehovah-, Shaddai and I Am articles
 - Revelation set: Seven Spirits of God (17), also Sevenfold Spirit; Seven Seals (15); Seven Trumpets (12); Seven Bowls (10); Twenty-four Elders (19); Great White Throne (21); Marriage Supper of the Lamb (15)
 
 ## Tier 2 (the rest of the doctrine and Bible list)
@@ -133,6 +153,11 @@ Sorted so far: the doctrine and Bible-phrase group (210 candidates). 53 became a
 - Priesthood of Believers (0)
 - Penal Substitution (0), Christus Victor (0): atonement teachings, written with the other sides named
 - Noahic Covenant (0)
+- From the dictionary group: Cutting Off (128); Spiritual Sacrifice (51), also Spiritual House; Respect of Persons (43); Four Horsemen (38), also White Horse, Red Horse; Natural Man and Spiritual Man (30); Earthen Vessels (29); New Commandment (28); Human Sacrifice (25); Seven Stars (19), also Angels of the Seven Churches; Middle Wall of Partition (15); Blood and Water (12); Synagogue of Satan (10); Simon Magus (63); Body of Death (10); Community of Goods (10); Seventy Disciples (8); Covenant of Salt (8); Book of Remembrance (8); Apple of the Eye (8); Unknown God (7); Faithful Sayings (5); Time, Times and a Half (3); Bill of Divorcement (3)
+- From the encyclopedia group: Attributes of God (36), also Divine Attributes, Holiness of God; Precious Blood (90), the blood of Christ; Joseph of Arimathea (40); Song of Moses (40); Peace of God (36); Messianic Prophecy (9), also Suffering Messiah
+- From the mined group: Divine Nature (320); Righteous One (97), also Just One; Daughter of Zion (96); Head of the Church (65); Lord of Glory (43), also King of Glory; Man of Sorrows (31); Lord of the Sabbath (28); Holiness to the Lord (26); Good Samaritan (22)
+- Feast of Unleavened Bread also takes Unleavened Bread; Triumphal Entry also takes Palm Sunday; Keys of the Kingdom also takes Power of the Keys; Guardian Angels also takes Guardian Angel
+- Day of Pentecost also takes Tongues of Fire; Water from the Rock also takes Spiritual Rock
 
 ## Left out of the doctrine group
 
@@ -141,4 +166,14 @@ Sorted so far: the doctrine and Bible-phrase group (210 candidates). 53 became a
 
 ## Tier 3 (to come)
 
-Encyclopedia headwords that serve the site: creeds and confessions, councils, historic doctrines. Sorted in the next pass.
+Encyclopedia headwords that serve the site: creeds and confessions, councils, historic doctrines, and the churches and Fathers the commentary names. Doctrines on which churches differ are written with each church's teaching named and argued, as the Biblepedia rules require.
+
+- Creeds and confessions: Nicene Creed (108); Augsburg Confession (136); Formula of Concord (59); Thirty-Nine Articles (36); Heidelberg Catechism (6); Te Deum (6); Rule of Faith (8)
+- Creeds and confessions, from the mined group: Westminster Confession (46), also Westminster Larger Catechism; Confession of Dositheus (89); Methodist Articles of Religion (22); Joint Declaration on the Doctrine of Justification (25)
+- Councils: Council of Trent (163); Council of Chalcedon (20); Second Vatican Council (47), with Dei Verbum, Lumen Gentium and Nostra Aetate as aliases
+- Catena Aurea (50)
+- Historic doctrines: Beatific Vision (23); Intermediate State (17), also Future State, State of the Dead; Law and Gospel (19); Real Presence (4); Sacrifice of the Mass (3); Immaculate Conception (3); Veneration of Images (7); Vicar of Christ (4); Auricular Confession (4); Extreme Unction (4); Natural Law (22); Capital Punishment (22)
+- Churches: Roman Catholic Church (52), also Church of Rome, Latin Church; Eastern Orthodox Church (20), also Greek Church, Eastern Churches; Church of England (9); Reformed Churches (16)
+- Fathers named in the commentary who have no article: Justin Martyr (26); Clement of Rome (16); Clement of Alexandria (16); Dionysius of Alexandria (44); Ignatius of Antioch (3); Theodore of Mopsuestia (3); Ephraem the Syrian (4)
+- Texts and manuscripts: Masoretic Text (4); Codex Bezae (34); Codex Alexandrinus (9); Harmony of the Gospels (4)
+- From the dictionary group: Church Government (10); Book of Enoch (10); Apostolic Fathers (1); Roman Law (71); Arch of Titus (13)
