@@ -1,0 +1,63 @@
+{
+  "id": "ruth",
+  "title": "Ruth",
+  "testament": "OT",
+  "genre": "narrative",
+  "overview": {
+    "argument": "<p>Ruth is a short story in four chapters about how the LORD brought a foreign widow into Israel and, through her, the line that led to David. It begins with loss. A family from Bethlehem goes to Moab in a famine, the father and both sons die, and Naomi is left with two daughters-in-law (<a class=\"ref\" data-ref=\"Ruth 1:1-5\">1:1–5</a>). One goes home; Ruth clings to Naomi and takes her people and her God (<a class=\"ref\" data-ref=\"Ruth 1:16-17\">1:16–17</a>). The two arrive in Bethlehem at the barley harvest (<a class=\"ref\" data-ref=\"Ruth 1:22\">1:22</a>).</p><p>The middle chapters turn on a field and a threshing floor. Ruth gleans in the field of Boaz, a kinsman, who protects and feeds her (<a class=\"ref\" data-ref=\"Ruth 2:1-23\">chapter 2</a>). At Naomi’s direction she goes to him at night and asks him to take her as a redeemer (<a class=\"ref\" data-ref=\"Ruth 3:1-18\">chapter 3</a>). Boaz settles the claim at the city gate, marries Ruth, and a son is born, Obed, the grandfather of David (<a class=\"ref\" data-ref=\"Ruth 4:1-17\">4:1–17</a>). The book closes with the line from Perez to David (<a class=\"ref\" data-ref=\"Ruth 4:18-22\">4:18–22</a>). The story moves from a house emptied to a lap filled.</p>",
+    "occasion": "<p>The events belong to the days when the judges ruled (<a class=\"ref\" data-ref=\"Ruth 1:1\">Ruth 1:1</a>). Which judge is not said. <strong>lutheran</strong> Keil and Delitzsch think the time of Gideon most probable, when Midian stripped the land (<a class=\"ref\" data-ref=\"Judges 6:3\">Judges 6:3</a>), and <strong>grammatical-historical</strong> Ellicott, noting that Boaz was the son of Salmon and Rahab, places the events early in the period.</p><p>On the writer, <strong>reformed</strong> Gill says that what the Talmudists assert, which he judges most probable, is that Samuel wrote it, and <strong>wesleyan</strong> Clarke thinks it most likely that the writer of the books of Samuel wrote this one too, since it completes his history of David. <strong>reformed</strong> Poole holds that who wrote it is not material to know. The book speaks of a custom ‘in former times in Israel’ (<a class=\"ref\" data-ref=\"Ruth 4:7\">Ruth 4:7</a>), an explanation for its own readers. In the Hebrew Bible it stands among the Writings, and in the Greek, Latin and English Bibles after Judges.</p>",
+    "theology": "<p>The book shows God at work in ordinary things. He is named as giving food to his people (<a class=\"ref\" data-ref=\"Ruth 1:6\">Ruth 1:6</a>) and as giving conception to Ruth (<a class=\"ref\" data-ref=\"Ruth 4:13\">Ruth 4:13</a>), and much of the story in between is told through harvest, kinship, law and loyalty. The word <em>ḥesed</em>, loyal kindness, runs from Naomi’s blessing (<a class=\"ref\" data-ref=\"Ruth 1:8\">Ruth 1:8</a>) to Naomi’s praise of the LORD’s kindness to the living and the dead (<a class=\"ref\" data-ref=\"Ruth 2:20\">Ruth 2:20</a>). The law’s provision for the poor and for the childless widow is shown being kept, and kept generously.</p><p>Several doctrines are set out in the commentary at the places where the text raises them: providence at <a class=\"ref\" data-ref=\"Ruth 2:3\">Ruth 2:3</a>, grace and the will at <a class=\"ref\" data-ref=\"Ruth 1:16\">1:16</a>, merit at <a class=\"ref\" data-ref=\"Ruth 2:12\">Ruth 2:12</a> and the atonement at <a class=\"ref\" data-ref=\"Ruth 4:9\">Ruth 4:9</a>. The commentary points back to these places instead of repeating them.</p>",
+    "christ": "<p>The book closes on David, and the New Testament carries the line on to Christ. Matthew names Ruth in it (<a class=\"ref\" data-ref=\"Matthew 1:5\">Matthew 1:5</a>), and Luke gives the same men in his genealogy (<a class=\"ref\" data-ref=\"Luke 3:31-33\">Luke 3:31–33</a>). The kinsman-redeemer, who had to be of the family and able to pay, has long been read as a picture of Christ, who took our flesh to redeem us (<a class=\"ref\" data-ref=\"Hebrews 2:14-17\">Hebrews 2:14–17</a>; <a class=\"ref\" data-ref=\"Galatians 4:4-5\">Galatians 4:4–5</a>). <strong>reformed</strong> Henry calls our Lord Jesus our Goel. <strong>reformed</strong> Gill sees in the call of Ruth a pledge of the conversion of the Gentiles, and <strong>dispensational</strong> Scofield a foreview of the church, the Gentile bride.</p>",
+    "structure": [
+      {
+        "label": "Loss in Moab and return to Bethlehem",
+        "range": "1:1–22",
+        "gist": "A family goes to Moab in famine; Naomi returns bereaved, with Ruth who takes her God."
+      },
+      {
+        "label": "Ruth gleans in the field of Boaz",
+        "range": "2:1–23",
+        "gist": "Ruth finds favour with a kinsman who protects, feeds and blesses her."
+      },
+      {
+        "label": "The threshing floor",
+        "range": "3:1–18",
+        "gist": "Ruth asks Boaz to act as redeemer; he promises, with a nearer kinsman to be asked first."
+      },
+      {
+        "label": "Redemption at the gate and the birth of Obed",
+        "range": "4:1–17",
+        "gist": "Boaz redeems the land, marries Ruth, and Obed is born to Naomi’s comfort."
+      },
+      {
+        "label": "The line to David",
+        "range": "4:18–22",
+        "gist": "The generations from Perez to David."
+      }
+    ]
+  },
+  "witnesses": [
+    "John Gill",
+    "Matthew Poole",
+    "Matthew Henry",
+    "Jamieson, Fausset and Brown",
+    "John Wesley",
+    "Adam Clarke",
+    "Keil and Delitzsch",
+    "Charles Ellicott",
+    "C.I. Scofield"
+  ],
+  "external": [],
+  "ai_assisted": true,
+  "_source": {
+    "kind": "commentary",
+    "method": "ai-assisted",
+    "generated": "2026-12-27",
+    "inputs": [
+      "data/commentary/cow/ruth/*.json",
+      "data/commentary/cow-synthesis/ruth/*.json",
+      "data/synthesis/ruth/*.json",
+      "data/bible/BSB/ruth.json"
+    ]
+  }
+}
