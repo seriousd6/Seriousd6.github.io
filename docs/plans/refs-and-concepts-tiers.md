@@ -14,6 +14,8 @@ Sorted so far:
 
 All four groups are sorted: about 53 articles in Tier 1, 129 in Tier 2 and 47 in Tier 3, some 230 in all.
 
+Written so far (docs/plans/biblepedia-articles/rc-*.txt): rc-01..rc-03 Tier 1 and the first of Tier 2; rc-04 Little Horn through Fullness of the Gentiles (80 articles). Next: Day of Pentecost onward.
+
 ## Tier 1 (50 hits or more, and the Revelation set)
 
 - Lord of Hosts (669)
