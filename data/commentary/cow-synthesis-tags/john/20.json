@@ -1,41 +1,58 @@
 {
  "1": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Chrysostom",
    "John Calvin",
-   "John Chrysostom",
-   "John Gill",
    "Matthew Henry",
-   "Matthew Poole"
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "John Gill",
+   "John Chrysostom",
+   "A.T. Robertson",
+   "Bede",
+   "Theophylact",
+   "Cyril of Alexandria",
+   "Dionysius of Alexandria",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the empty grave begins the proof, and the evidence was kept for chosen witnesses; Poole: the four Gospels agree on the time, and an angel rolled the stone before the women came."
-   },
-   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: other women came with Mary to anoint him, and an angel removed the stone; Calvin: John gathers many proofs because the hope of life depends on the rising."
+    "summary": "Calvin: the resurrection is the chief article, proved first by a woman's witness; John names Mary without excluding the others; she set out in the dark and arrived at dawn. Gill: the women came to anoint the body, and an angel removed the stone by order of divine justice."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the empty sepulchre is the first step of the proof; Mary was the most forward, and love to Christ, if cordial, is constant. Poole: the Gospels agree on the time, and an angel rolled the stone away and Christ arose before the women came."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Mary was the most ardent in love; the first day is the Lord's day; Mark's sunrise means the dawn; the earthquake and the stone came before the women. Bede: one day after the sabbath."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: Christ rose with stone and seals in place and the tomb was opened afterwards; Mary came early seeking comfort."
+    "prevalence": "several",
+    "summary": "Chrysostom: Christ rose with stone and seals in place, the tomb being opened afterwards; Mary could not rest and came seeking consolation. Theophylact: the first day is a type of the life to come."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Robertson, Barnes and Ellicott: the idiom of the first day and the harmony with the other Gospels; John relates only what he knew personally."
+    "summary": "Cyril of Alexandria: John's dawn and Matthew's late night meet at the same point, and the inspired writers are not at variance. Dionysius of Alexandria: all agree the Lord rose on that one night."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the verse introduces the chapter's whole course."
+    "summary": "Clarke: John relates these verses from Mary's account and gives a fuller history of her; Wesley refers to the parallels."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: the cardinal 'one' for 'first'; Mary Magdalene is not Mary of Bethany; she started in the dark. Ellicott: the stone's removal is emphatic in every account. Jamieson, Fausset and Brown and Barnes refer to the parallel narratives."
    }
   ],
   "debates": [
@@ -43,13 +60,13 @@
     "question": "Did Christ rise before or after the stone was moved?",
     "sides": [
      {
-      "position": "he rose with the stone and seals still in place; the tomb was opened afterwards",
+      "position": "he rose while stone and seals were still in place; the tomb was opened afterwards",
       "holders": [
        "Chrysostom"
       ]
      },
      {
-      "position": "an angel rolled the stone away and then Christ arose",
+      "position": "an angel rolled the stone away and Christ arose",
       "holders": [
        "Poole"
       ]
@@ -59,15 +76,17 @@
   ],
   "outliers": [],
   "themes": [
-   "empty tomb",
-   "first day of the week",
-   "Mary Magdalene's errand",
-   "proof of the resurrection"
+   "proof of the resurrection",
+   "the empty sepulchre",
+   "Mary Magdalene's love",
+   "the first day of the week",
+   "while it was yet dark",
+   "the stone taken away"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -86,45 +105,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.06
    }
   }
  },
  "2": {
   "voices": [
+   "John Chrysostom",
    "A.T. Robertson",
    "Adam Clarke",
-   "Charles Ellicott",
-   "Cyril of Jerusalem",
    "John Gill",
+   "Matthew Poole",
+   "John Calvin",
+   "Matthew Henry",
    "Marvin Vincent",
-   "Matthew Poole"
+   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "Cyril of Alexandria",
+   "Gregory the Great",
+   "Cyril of Jerusalem"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott: the vivid present and the indefinite plural; Ellicott on the plural 'we know not'; Vincent: the plural shows she was not alone."
+    "summary": "Chrysostom: Mary ran without entering, thinking the body removed, and the Evangelist does not deny her the praise of bringing the news first. Cyril of Jerusalem: the Song of Songs' search by night."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: even when he was dead she called him Lord; she remembered the rulers' hatred and suspected a removal."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Jesus loved all, but John especially; some Greek copies read 'my Lord', which he had not found. Gregory: she puts the part for the whole."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Mary had been sent by the angel she saw in the tomb, and could report the body gone because she had looked in."
+    "prevalence": "several",
+    "summary": "Calvin: John passes by the other apostles because only he and Peter went; the plural shows she was not alone. Gill: the angel sent her to Peter; Christ may be removed from his people for a time and is found in word and ordinances."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: Luke names other reporters too; the women may only have guessed the body gone from the open door."
+    "prevalence": "several",
+    "summary": "Henry: Peter's company with John shows his repentance; weak believers complain of what is ground of hope. Poole: her chief discourse was with Peter and John; the women may have entered or guessed."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: she told the other apostles as well as the two who ran."
+    "summary": "Clarke: she ran after seeing the angels, but spoke by halves, and told the other apostles too."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Cyril of Jerusalem: the Song of Songs lies under the scene; her report is true in what she saw and wrong in what she concluded."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: she left before seeing the angels and feared a grave robbery; the plural includes the other women. Vincent: the verb of personal affection; she was not alone. Ellicott: the word used of Lazarus; the plural may be despair. Jamieson, Fausset and Brown: her dead Lord is still the Lord."
    }
   ],
   "debates": [
@@ -132,30 +168,33 @@
     "question": "Had Mary seen the angels before she ran to Peter?",
     "sides": [
      {
-      "position": "she left before seeing any angels",
+      "position": "she left at once, before seeing any angels",
       "holders": [
        "Robertson"
       ]
      },
      {
-      "position": "the angel she saw in the tomb told her to go to Peter",
+      "position": "she ran after the angels had appeared",
       "holders": [
+       "Clarke",
        "Gill"
       ]
      }
     ]
    },
    {
-    "question": "Did she come and speak alone?",
+    "question": "What does the plural 'we know not' show?",
     "sides": [
      {
-      "position": "she was not alone; the plural shows company",
+      "position": "other women were with her",
       "holders": [
+       "Calvin",
+       "Robertson",
        "Vincent"
       ]
      },
      {
-      "position": "the plural may be only her despair speaking for all human effort",
+      "position": "it may be only her despair at all human effort",
       "holders": [
        "Ellicott"
       ]
@@ -165,15 +204,16 @@
   ],
   "outliers": [],
   "themes": [
+   "Mary runs to Peter and John",
    "they have taken away the Lord",
-   "Mary's report",
-   "supposed theft",
-   "who is 'we'"
+   "the disciple whom Jesus loved",
+   "we know not",
+   "a dead Lord still called Lord"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -198,42 +238,60 @@
  },
  "3": {
   "voices": [
-   "A.T. Robertson",
-   "Augustine of Hippo",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill"
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "John Chrysostom",
+   "Gregory the Great",
+   "Theophylact",
+   "Matthew Henry",
+   "Gregory Nazianzen",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Robertson: the vivid eyewitness account peculiar to John, with the imperfect tense picturing the journey; Jamieson, Fausset and Brown: Mary follows the two back to the tomb."
+    "summary": "Ellicott: the visit is peculiar to John and told with an eyewitness's exactness, with a change of tense for the journey. Robertson and Vincent: the imperfect pictures them on the way. Jamieson, Fausset and Brown: the particulars have an air of artless truth."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: Luke names Peter alone by recapitulation because Mary brought him the first news, and Cleopas attests that two went; the Gospels betray no discrepancies. Gregory: Peter and John went first because they loved most."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: they drew near with great eagerness. Theophylact: the guards had withdrawn after the earthquake. Gregory Nazianzen: be a Peter or a John and hasten to the sepulchre."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the most honoured should be the most active; they went to see for themselves and to answer Mary's fears. Poole: Luke must be expounded by John."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: their zeal outran their faith; a seed of faith remained, quenched for a time; Gill: Peter went forth on hearing Mary."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: John at the tomb believed only the woman's report that the body had been taken."
+    "summary": "Calvin: their zeal outran a faith almost extinct, a hidden seed of faith from which true faith sprang. Gill: the others stayed behind waiting for the report of the two."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "Peter and John run",
-   "eyewitness vividness",
-   "zeal outrunning faith",
-   "seed of faith"
+   "Peter and John go out",
+   "eyewitness detail",
+   "Luke and John harmonized",
+   "the hidden seed of faith",
+   "the honoured should be active"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -252,48 +310,71 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.44
+    "expansion": 0.45
    }
   }
  },
  "4": {
   "voices": [
    "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
    "Charles Ellicott",
-   "John Gill"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Gregory Nazianzen",
+   "John Calvin",
+   "Augustine of Hippo",
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: the younger John simply ran faster, and the allegory of love outrunning fear does not suit the context; Robertson: a race of eagerness."
+    "summary": "Robertson: a race in eagerness, which John won; the verb to run on before. Vincent: the imperfect 'they were running', lost in the A.V. Ellicott: John was simply younger and more active; love outrunning fear does not suit the context. Jamieson, Fausset and Brown: the younger outran the older, love perhaps lending wings."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: John was younger and swifter, and Peter may have been held back by the memory of his denial. Calvin: Peter made less haste yet entered first; many are given more at the end than at the beginning."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill: John was the younger and swifter, and Peter's mind may have held him back."
+    "summary": "Henry: the disciple most loved and loving ran first, Peter was clogged by guilt; haste, good company and honest emulation in a good work."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: John goes back to tell how they came, and speaks of himself as of another."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom: the evangelist neither robs the woman of her praise nor hides that the men had the news from her."
+    "summary": "Chrysostom: the Evangelist without boasting records Peter's more exact search. Gregory Nazianzen: run the noble race, and if beaten in speed win the victory of zeal."
    }
   ],
   "debates": [
    {
-    "question": "Was Peter slowed by his guilt?",
+    "question": "Why did John reach the tomb first?",
     "sides": [
      {
-      "position": "his sorrow for the denial held him back",
+      "position": "simply because he was younger and more active",
       "holders": [
-       "Gill",
-       "Henry"
+       "Ellicott"
       ]
      },
      {
-      "position": "he set out just as eagerly; John was only younger and more active",
+      "position": "youth, with love perhaps adding speed",
       "holders": [
-       "Ellicott"
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "love sped John while the guilt of the denial held Peter back",
+      "holders": [
+       "Henry",
+       "Gill"
       ]
      }
     ]
@@ -301,15 +382,16 @@
   ],
   "outliers": [],
   "themes": [
+   "the race to the tomb",
    "John outran Peter",
-   "eyewitness detail",
-   "love and guilt in the race",
-   "how they passed the guard"
+   "love and guilt",
+   "emulation in a good work",
+   "the narrator speaks of himself as another"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -328,40 +410,56 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.32
+    "expansion": 1.39
    }
   }
  },
  "5": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
    "John Gill",
    "John Lightfoot",
-   "Matthew Poole"
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Calvin",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Gregory Nazianzen",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Lightfoot: the burial cave explains the stooping; Ellicott: the verb means peering in, and the pause was wonder, perhaps with fear; Robertson: the cloths were seen lying in position."
+    "prevalence": "majority",
+    "summary": "Lightfoot: the graves lay four cubits below the cave floor. Ellicott: the verb means to stoop and peer in; John waited in wonder, perhaps with fear. Robertson: perhaps just to peep in; the clothes lying show no removal; John's timid nature made him pause. Vincent: John's simple sight against Peter's intent gaze. Jamieson, Fausset and Brown: a reverential fear held him back."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: John waited in the porch, perhaps afraid; Calvin: the linen was left as spoils pointing to the resurrection."
+    "summary": "Gill: John stood in the court and had to stoop; perhaps he was afraid to go in alone. Calvin: the linen clothes are spoils pointing to the resurrection, since neither friend nor enemy would strip the body."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: to know Christ we must stoop and look in; warm affections are not always bold. Poole: John would not venture in."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: John was satisfied the body was gone."
+    "summary": "Clarke: John was satisfied that the body was not there."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: John enquired no further and left the search to Peter. Gregory Nazianzen: not looking into the tomb, but going in."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Poole: John looked in from outside but would not venture in."
+    "summary": "Augustine: the details have meaning; Peter too first stooped and looked in, as Luke says, and then entered before John."
    }
   ],
   "debates": [
@@ -369,19 +467,323 @@
     "question": "Why did John not go in?",
     "sides": [
      {
-      "position": "he was satisfied the body was not there",
+      "position": "he was satisfied that the body was not there",
       "holders": [
        "Clarke"
       ]
      },
      {
-      "position": "wonder, perhaps mixed with fear",
+      "position": "wonder or reverence, perhaps mixed with fear",
       "holders": [
-       "Ellicott"
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "hesitation or fear of venturing in",
+      "position": "timidity or fear of going in alone",
+      "holders": [
+       "Robertson",
+       "Gill",
+       "Henry"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "stooping down to look in",
+   "the burial cave",
+   "the linen clothes lying",
+   "why John stayed outside",
+   "Luke and John harmonized"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.81
+   }
+  }
+ },
+ "6": {
+  "voices": [
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Theophylact",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Augustine of Hippo",
+   "John Wesley"
+  ],
+  "schools": [
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole: Peter, the boldest spirit, goes into the cave. Henry: John could out-run Peter, but Peter could out-dare John; diversity of gifts, but one Spirit; Christians need not fear the grave since Christ has lain in it."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: the fervent Peter looked at everything carefully, and the Evangelist records it without boasting; thieves would not have stripped a body glued to its linen by myrrh. Theophylact: Peter practical and prompt, John contemplative; the practical by zeal sees first into the mystery."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Ellicott: Peter beholds with careful notice, where John only saw from without. Jamieson, Fausset and Brown: the bolder Peter goes in at once and is rewarded with bright evidence."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the verb means to look steadily so as to discover what a thing is. Wesley: the angels who ministered at the rising folded the napkin and linen clothes."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill: Peter stooped first, then went in; two witnesses saw the linen, a sign the body was not stolen, since unwrapping the many foldings would have taken time and trouble."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: Peter first stooped and looked in as Luke says, then went in, still before John."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "Peter enters the tomb",
+   "boldness and swiftness",
+   "diversity of gifts",
+   "careful observation",
+   "the linen left behind against theft"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 1.21
+   }
+  }
+ },
+ "7": {
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Matthew Henry",
+   "John Calvin",
+   "Gregory the Great",
+   "Augustine of Hippo"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the napkin is the face-cloth or head binding; folded apart, it shows thought and composure, not haste or thieves, and was laid so by the Lord or the angels. Calvin: the napkin about the head tells against a single sheet for the whole body; Christ laid aside the tokens of death to testify to his immortal life."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: rolled up in order, with no haste. Ellicott: eyewitness detail reaches its climax. Jamieson, Fausset and Brown: folded, not thrown down, it shows the grand tranquillity of the rising; with Bengel, the two angels laid the cloths."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: God's providence ordered these small matters as proof against the chief priests' story of theft."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the napkin apart shows no confusion or haste; since the Lord arose naked, cease from costly funerals."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: Christ left the grave-clothes because he rose to die no more and to be clothed in glory; they sheet the grave for the saints; their order disproves theft."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory the Great: the napkin apart figures the Godhead beyond our knowledge, the unity of the Church, and Christ's innocent, willing suffering. Augustine: the details have a meaning."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Who folded the napkin?",
+    "sides": [
+     {
+      "position": "the Lord himself or the angels",
+      "holders": [
+       "Gill"
+      ]
+     },
+     {
+      "position": "the two angels of verse 12",
+      "holders": [
+       "Bengel (as reported by Jamieson, Fausset and Brown)"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "the folded napkin",
+   "no haste",
+   "eyewitness detail",
+   "proof against theft",
+   "the grave-clothes left behind"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.57
+   }
+  }
+ },
+ "8": {
+  "voices": [
+   "John Gill",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Charles Ellicott",
+   "John Calvin",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
+   "Adam Clarke",
+   "John Wesley",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: John, animated by Peter, went in as a second witness; the first was last; he believed the body gone, taken or raised, the latter doubtful. Calvin: to take 'believed' as crediting Mary's report is a poor exposition; Peter too thought of something greater."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: Peter had more sight, John more insight; John first believed Jesus risen before seeing him. Ellicott: the gentler character was the more receptive and saw with the eye of the mind. Vincent: he believed at length that Jesus was risen. Jamieson, Fausset and Brown: probably sooner and surer than Peter."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: Peter's boldness encouraged John, who began to believe Jesus risen, though weakly; a contemplative mind may sooner receive divine evidence. Poole: he believed Christ risen, or, as some think, only that the body was taken."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: from the grave-clothes they believed in the Resurrection."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: two witnesses, as the Law enjoined, inferred the Resurrection from the linen clothes."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: he could not believe Jesus risen when he did not yet know he must rise; he saw the tomb empty and believed the woman's report."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke and Wesley: he believed the body had been taken away, as Mary said, not that he was risen."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What did John believe on seeing the empty tomb?",
+    "sides": [
+     {
+      "position": "that Jesus was risen, the beginning of resurrection faith",
+      "holders": [
+       "Robertson",
+       "Ellicott",
+       "Henry",
+       "Calvin",
+       "Vincent",
+       "Jamieson, Fausset and Brown",
+       "Chrysostom",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "only what Mary had said, that the body had been taken away",
+      "holders": [
+       "Augustine",
+       "Clarke",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "either, the question left open",
       "holders": [
        "Poole",
        "Gill"
@@ -392,241 +794,17 @@
   ],
   "outliers": [],
   "themes": [
-   "linen clothes lying",
-   "the burial cave",
-   "why John paused",
-   "first evidence against theft"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.73
-   }
-  }
- },
- "6": {
-  "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Gill",
-   "John Wesley"
-  ],
-  "schools": [
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: John could out-run Peter, but Peter could out-dare John; the warmest affections are not always joined to the boldest resolve."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott: Peter enters and beholds with careful notice where John only saw from outside; Jamieson, Fausset and Brown: the folded cloths mark a calm, unhurried exit."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom: a thief would not have stripped the body, and the myrrh would have made the linen cling; Theophylact: Peter practical, John contemplative."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: a thief would have spent time and trouble unwrapping the many foldings; the two apostles agree as two witnesses."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: the verb means looking steadily; Wesley: the angels who ministered to the rising Lord folded the cloths."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "Peter enters the tomb",
-   "careful observation",
-   "the tidy grave against theft",
-   "who folded the cloths"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 1.17
-   }
-  }
- },
- "7": {
-  "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Gill"
-  ],
-  "schools": [
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the word means the cloth that wipes the face, and its placing was careful, whether by the Lord or the angels; Calvin: the separate napkin refutes the relic of a single winding sheet, and Christ laid aside death's tokens on purpose."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson: the folded cloth is the climax of eyewitness detail, rolled up in order without haste."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: thieves would not have wrapped and laid the cloths apart; God ordered these small matters to refute the guards' story."
-   }
-  ],
-  "debates": [],
-  "outliers": [],
-  "themes": [
-   "the folded napkin",
-   "against theft",
-   "eyewitness detail",
-   "against relics"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.48
-   }
-  }
- },
- "8": {
-  "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill",
-   "John Wesley",
-   "Marvin Vincent",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott: John saw into the meaning, the beginning of resurrection faith; Vincent: he believed at length that Jesus was risen; Jamieson, Fausset and Brown: probably sooner and surer than Peter."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: the verb means the beginning of faith, not only crediting Mary's report; Gill: he believed the body gone, taken or raised, and it is doubtful which."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley: he believed only that the body was taken, not that he was risen."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: sets the resurrection reading first, and the reading that someone took the body as one some hold."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine: he saw the tomb empty and believed the woman, not yet knowing the Scripture."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What did John believe on seeing the empty tomb?",
-    "sides": [
-     {
-      "position": "the beginning of resurrection faith",
-      "holders": [
-       "Robertson",
-       "Calvin",
-       "Ellicott",
-       "Vincent",
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "only that the body had been taken away",
-      "holders": [
-       "Clarke",
-       "Wesley",
-       "Augustine"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
+   "John enters after Peter",
    "he saw and believed",
    "sight and insight",
    "what John believed",
-   "incipient faith"
+   "two witnesses"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -644,50 +822,70 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.86
+    "expansion": 0.76
    }
   }
  },
  "9": {
   "voices": [
-   "A.T. Robertson",
+   "Matthew Henry",
    "Adam Clarke",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "John Gill",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill"
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
+   "John Calvin"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Gill: the Scripture is the Old Testament at large; the rising was determined, predicted and needed for the elect's salvation, yet unknown to them; Calvin: the failure sprang from their hearts, and the scriptures teach the rising plainly."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Barnes and Ellicott supply the texts, chiefly Psalm 16:10; Jamieson, Fausset and Brown: the facts convinced them first and then gave the key to the predictions."
+    "summary": "Henry: the evangelist owns his own fault; Christ had not yet opened their understandings; their slowness shows them cautious men, not credulous ones. Poole: the Scripture includes Psalms 2, 16 and 110 and the types."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the Hebrew of the psalm shows the ignorance of the two to be a reproach."
+    "summary": "Clarke: Psalm 16 and the sign of Jonah foretold the rising; John's confession of his own dulness proves his sincerity and the truth of his narrative."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson and Vincent: probably Psalm 16:10; the divine 'must' runs through the Gospels; the prediction was forgotten in sorrow. Ellicott: from this moment they saw in the absent body that he must rise. Jamieson, Fausset and Brown: the facts convinced them first and then gave the key to the predictions."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the Old Testament at large, in type and prophecy; dulness and hope of a temporal kingdom hid it, though the rising was determined, predicted and required for the elect's salvation. Calvin: John accuses himself; the defect of faith lies in ignorance of Scripture, which teaches the rising plainly (Isaiah 55:3, Psalm 16:10, Psalm 110:1, Isaiah 53:8)."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: seeing events in the light of the prophecies, their faith was rooted on a firm basis."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: they had heard the rising foretold plainly, but, used to parables, took it to mean something else."
    }
   ],
   "debates": [
    {
-    "question": "What brought the disciples to believe in the rising?",
+    "question": "Did Scripture or the facts first bring the disciples to believe?",
     "sides": [
-     {
-      "position": "ignorance of the scriptures was the whole deficiency of their faith",
-      "holders": [
-       "Calvin"
-      ]
-     },
      {
       "position": "the facts convinced them first and then unlocked the predictions",
       "holders": [
        "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the defect of their faith lay in ignorance of the Scriptures, which teach the rising plainly",
+      "holders": [
+       "Calvin"
       ]
      }
     ]
@@ -696,14 +894,15 @@
   "outliers": [],
   "themes": [
    "knew not the Scripture",
+   "the evangelist's confession",
    "Psalm 16:10",
-   "the necessity of the rising",
-   "facts before texts"
+   "the divine must",
+   "facts and prophecy"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -729,67 +928,79 @@
  "10": {
   "voices": [
    "A.T. Robertson",
-   "Augustine of Hippo",
-   "Charles Ellicott",
-   "Gregory",
-   "John Calvin",
-   "John Chrysostom",
    "John Gill",
-   "Matthew Poole"
+   "Charles Ellicott",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Robertson: they went to their lodgings, the errand done, one of them perhaps hastening to tell Mary the mother."
+    "summary": "Robertson: literally 'to themselves'; John hurried home to tell the mother of Jesus. Ellicott: to their lodgings, the errand done; one had grasped that the Lord was not in the grave and went to ponder, tell or wait. Jamieson, Fausset and Brown: the whole visit has an air of artless truth."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: their faith was still doubtful, a confused remembrance like a trance; Gill: they returned to their own company, not to their senses."
+    "summary": "Gill: not 'came to themselves' but returned to the rest of the disciples, gathered to pray and consult. Calvin: their faith was still a confused remembrance like a trance; Christ hid himself because they sought him with too much superstition."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: their own houses, friends' houses, or a hired lodging where they met for worship."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: they went home not much the wiser, hovering between faith and unbelief, from fear, perplexity and to report to the rest; the angels appear and disappear at pleasure. Poole: they went home believing only that someone had removed the body."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Poole: they went home believing only that someone had taken the body."
+    "summary": "Cyril of Alexandria: with sufficient evidence they went to tell their fellow-workers; they withdrew before daylight from prudence given by Christ, not cowardice; Mary's love left her without fear."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: they went home astonished, having believed; Mary stayed, and was rewarded."
+    "summary": "Chrysostom: having believed, they went home in astonishment, not yet to Galilee, perhaps waiting for the others; the tomb comforted Mary."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine and Gregory: Mary stayed by a stronger love while the men went home."
+    "summary": "Augustine: they went where they were dwelling, believing only what Mary had told them. Gregory the Great: Mary, burning with love, did not leave when the others did."
    }
   ],
   "debates": [
    {
-    "question": "What did Peter and John believe as they went home?",
+    "question": "What did Peter and John carry home?",
     "sides": [
      {
-      "position": "they believed only that someone had removed the body",
+      "position": "belief in the resurrection, with astonishment or settled evidence",
       "holders": [
-       "Poole"
+       "Ellicott",
+       "Chrysostom",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "one at least had grasped that he was not to be sought in the grave",
+      "position": "a faith still confused or wavering",
       "holders": [
-       "Ellicott"
+       "Calvin",
+       "Henry"
       ]
      },
      {
-      "position": "they believed and went away astonished",
+      "position": "only the belief that someone had removed the body",
       "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "their faith was a doubtful, confused remembrance",
-      "holders": [
-       "Calvin"
+       "Poole",
+       "Augustine"
       ]
      }
     ]
@@ -798,15 +1009,16 @@
   "outliers": [],
   "themes": [
    "the disciples go home",
-   "unsettled faith",
-   "Mary's lingering love",
-   "first to the devoted"
+   "where home was",
+   "faith and perplexity",
+   "prudence not cowardice",
+   "Mary stays"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -824,156 +1036,129 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.13
    }
   }
  },
  "11": {
   "voices": [
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "John Wesley",
+   "John Calvin",
+   "Matthew Henry",
+   "John Gill",
+   "Marvin Vincent",
    "A.T. Robertson",
    "Adam Clarke",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill",
-   "Matthew Henry"
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine: he cannot say why she looked a second time, and guesses her grief was so great she scarcely trusted her eyes."
+    "summary": "Augustine: a stronger affection kept her at the tomb, grieving more that he was taken away than that he was slain; he cannot say why she looked in again, unless from excess of grief or a divine impulse; his Harmony places her before the rock within the garden. Gregory the Great: one look is not enough for love; holy longings gain strength by delay."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: her love left her free from fear; she watched and wept because he was dead and, as she thought, taken away."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the sight of the tomb comforted her; she wept as Peter did not because she did not yet understand the Resurrection."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry: love clings to Christ's grave; tears must not hinder seeking, and the last at the grave is first to see him."
+    "prevalence": "several",
+    "summary": "Henry: true love cleaves to Christ even without its comfort; her tears counted; we look again where we last had what we lost; weeping must not hinder seeking. Poole: this is Mary Magdalene (verse 14; Mark 16:9)."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: she looked to see whether she and the disciples had been mistaken; Calvin: other women were probably with her."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Ellicott and Jamieson, Fausset and Brown: how she came to be alone at the tomb, whether having followed the men out or arriving by another way."
+    "summary": "Gill: she stood in the court, outside the inner tomb; she looked to see whether they had been mistaken; Christ's absence grieves gracious souls. Calvin: other women were probably with her; their staying was idle and useless weeping."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: she stayed some while after the two had gone."
-   }
-  ],
-  "debates": [
-   {
-    "question": "How did Mary come to be at the tomb alone?",
-    "sides": [
-     {
-      "position": "she went back, then followed them out again",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "she arrived by another way after they left",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Mary weeping at the tomb",
-   "why look twice",
-   "persevering love",
-   "first to see the Lord"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.09
-   }
-  }
- },
- "12": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Poole"
-  ],
-  "schools": [
+    "prevalence": "several",
+    "summary": "Wesley: she stood with more constancy. Clarke: she remained after Peter and John went home; John had verses 11-18 from Mary."
+   },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Lightfoot: the angels at head and foot recall the cherubim of the mercy seat; Ellicott: they sit watching the body, and the vision to Mary alone must be judged with care; Robertson: only the women saw them; Jamieson, Fausset and Brown: they may mark the narrow space where he lay."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: surely two angels, one seen first on the stone; the vision came after Peter and John had gone."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: the forbearance shown to Mary and the honour paid to the grave; one angel spoke; Gill: good angels are expected in white."
+    "summary": "Vincent: continued standing after the apostles left. Robertson: a pathetic and common picture; she peeped in without entering. Ellicott: she followed them back and remained, not venturing in. Jamieson, Fausset and Brown: she perhaps arrived by another way."
    }
   ],
   "debates": [
    {
-    "question": "How many angels did Mary and the women see?",
+    "question": "Why did Mary stay weeping at the tomb?",
     "sides": [
      {
-      "position": "two, one seen first on the stone and both afterwards within",
+      "position": "from constant love, rewarded by what followed",
       "holders": [
-       "Poole"
+       "Henry",
+       "Cyril of Alexandria",
+       "Wesley",
+       "Gregory the Great"
       ]
      },
      {
-      "position": "Matthew names one because only one spoke",
+      "position": "from grief that the body was gone and her faith not yet risen to the Resurrection",
+      "holders": [
+       "Augustine",
+       "Chrysostom"
+      ]
+     },
+     {
+      "position": "from idle weeping, while the disciples carried joy away",
       "holders": [
        "Calvin"
       ]
      }
     ]
+   },
+   {
+    "question": "Why did she look into the tomb again?",
+    "sides": [
+     {
+      "position": "excess of grief, or a divine impulse",
+      "holders": [
+       "Augustine"
+      ]
+     },
+     {
+      "position": "love looks again and again",
+      "holders": [
+       "Gregory the Great",
+       "Henry"
+      ]
+     },
+     {
+      "position": "to see whether they had been mistaken",
+      "holders": [
+       "Gill"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [],
   "themes": [
-   "two angels in white",
-   "head and foot",
-   "cherubim of the mercy seat",
-   "a vision to Mary alone"
+   "Mary stays at the tomb",
+   "love and tears",
+   "standing without",
+   "looking again",
+   "seeking with affection"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -992,58 +1177,246 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.31
+    "expansion": 0.1
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Gill",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "Origen",
+   "Matthew Poole"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the woman saw first what the disciples did not, a reward for her zeal; the angels' shining garments raised her from her sorrow."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: the disciples had the Scriptures, the woman needed the angels; their places showed the body had been guarded. Origen: one angel and two are not contradictory; one rolled the stone, two sat within."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: amazing forbearance to the women; white the emblem of heavenly glory; only one angel spoke; no ground for Augustine's allegory, the angels' honour removes the ignominy of the cross. Gill: the Jewish notion of good angels in white; Luke calls them men; the body's direction uncertain."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: white for purity and glory; two to bear witness; the cherubim of the mercy seat, directing us to the way of life; angels in the grave teach us not to fear it. Poole: one angel on the stone, two within, seen after Peter and John left."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: better to own ignorance why only the women saw them. Vincent: angels are rare in John. Ellicott: God had given his angels charge concerning him; the Evangelist's record by the Spirit is decisive. Lightfoot: the cherubim at the mercy seat. Jamieson, Fausset and Brown: they marked the narrow space where the Lord had lain."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: she knew them by their robes; the cherubim; Matthew and Mark name the one that spoke."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: head and feet signify the gospel preached from beginning to end. Gregory the Great: the Word in the beginning and the Word made flesh, or the two testaments."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What do the angels at the head and the feet signify?",
+    "sides": [
+     {
+      "position": "a guard over the body, which no one had wronged",
+      "holders": [
+       "Cyril of Alexandria",
+       "Ellicott"
+      ]
+     },
+     {
+      "position": "the cherubim at the mercy seat",
+      "holders": [
+       "Lightfoot",
+       "Clarke",
+       "Henry"
+      ]
+     },
+     {
+      "position": "the gospel preached from head to foot, or the Word and the Word made flesh",
+      "holders": [
+       "Augustine",
+       "Gregory the Great"
+      ]
+     },
+     {
+      "position": "no allegory; the angels' honour to the tomb",
+      "holders": [
+       "Calvin"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How do one angel in Matthew and Mark and two in Luke and John agree?",
+    "sides": [
+     {
+      "position": "only one spoke",
+      "holders": [
+       "Calvin",
+       "Clarke"
+      ]
+     },
+     {
+      "position": "one rolled away the stone, two sat within",
+      "holders": [
+       "Origen",
+       "Poole"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "angels in white",
+   "head and feet",
+   "mercy seat",
+   "one angel or two",
+   "reward of love"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.3
    }
   }
  },
  "13": {
   "voices": [
-   "Adam Clarke",
-   "Albert Barnes",
-   "Charles Ellicott",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "John Gill",
    "John Calvin",
+   "Matthew Henry",
    "John Chrysostom",
-   "John Gill"
+   "Gregory the Great",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Cyril of Jerusalem"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: the angels forbade her tears, announcing joy; 'my Lord' means his body, the part for the whole; his Harmony has the angels rise to stand, as in Luke. Gregory the Great: the Scriptures that move our tears wipe them away with the promise of seeing our Redeemer."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the angels bid her stop weeping, for death was subdued and her tears dishonoured a festival."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: a door opened, she was led little by little toward the Resurrection, yet had not received the doctrine. Cyril of Jerusalem: the seeker of the Song of Songs; the angels cure her ignorance."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: grief made her fearless of who spoke; the angels' question meant she had cause to rejoice; Calvin: the exchange is reproof mingled with comfort."
+    "summary": "Gill: no reason to weep but to rejoice; Beza's copy adds 'whom seekest thou'; her grief made her fearless. Calvin: reproof mingled with comfort, a summary of a longer talk."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: the question rebukes, shows the angels' care and opens the news; her answer shows weak faith and strong love; angels will not suffice without Christ."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: the singular 'I know not' with strangers, her earlier feeling still in full possession; Barnes: she supposed friends had moved the body to a fitter place."
+    "summary": "Jamieson, Fausset and Brown and Vincent: absorbed in grief, she speaks without fear as to men. Ellicott and Robertson: the singular 'I know not', for she is alone. Barnes: the body may have been laid there only over the Sabbath."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: she reckoned with a burial meant only for the sabbath."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry: the question rebukes her weeping and shows angels concerned for the saints; her answer shows weak faith and strong love."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: the angels sat apart to show they knew what had happened and so draw her question, leading her little by little to the resurrection."
+    "summary": "Clarke: she thought disciples or friends had moved the body from a resting place for the Sabbath."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What is in the angels' question?",
+    "sides": [
+     {
+      "position": "a command to stop weeping, for joy is come",
+      "holders": [
+       "Augustine",
+       "Cyril of Alexandria",
+       "Gill"
+      ]
+     },
+     {
+      "position": "reproof mingled with comfort",
+      "holders": [
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "a gentle drawing of her into speech, step by step",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "why weepest thou",
-   "my Lord taken away",
-   "grief fixed on a body",
-   "the angels' gentle introduction"
+   "grief without fear",
+   "my Lord, the part for the whole",
+   "love not satisfied with angels"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1068,59 +1441,111 @@
  },
  "14": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "John Calvin",
    "John Chrysostom",
    "John Gill",
-   "Marvin Vincent"
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Gregory the Great",
+   "John Calvin",
+   "Jerome",
+   "Cyril of Alexandria",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ appeared behind her and the awed angels drew her round; he showed himself to her in an ordinary form, to lead her gently to high things."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: either Christ concealed himself by divine power or the dark hid him; the night of the Song of Songs."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott: no cause can be given for the turn, and her recognition failed through sorrow and a changed manifestation; Vincent: she looked steadily at him as at a stranger; Robertson and Barnes: instinct, twilight and not expecting him."
+    "summary": "Gregory the Great: doubting, she turned her back on the Lord; loving, she saw him. Jerome: not knowing him lay in the eyes, not the body seen. Augustine: she turned in body and mistook him, later turned in heart and knew him."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: the fault lay in her eyes, restrained by God, not in a changed form; Gill: several causes together, including his appearance and clothes."
+    "summary": "Calvin: the fault lay in her eyes, not a new shape; our senses are bewitched by the world and Satan. Gill: the angels' gesture or a noise turned her; his form, clothes, her tears and held eyes kept her from knowing him."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: Christ appeared to Mary in a plainer, ordinary form so as not to terrify her."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: earnest seeking turned her every way, not the angels' obeisance; a careless look or held eyes; Christ is near his people unawares. Poole: Christ appears, though she does not know him at first."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Vincent (with Westcott) and Robertson: she sensed a presence behind her; 'saw' as at a stranger, 'knew' an inward conviction. Ellicott: no external cause needed; the appearance differed from the familiar. Barnes: not expecting him, in twilight. Jamieson, Fausset and Brown: clad like a gardener."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: she was turning to leave, and was so unprepared that she did not attend to his person."
+    "summary": "Clarke: she turned to go back toward the city; absorbed in grief and with no thought of resurrection, she was every way unprepared."
    }
   ],
   "debates": [
    {
-    "question": "Why did Mary not know him?",
+    "question": "Why did Mary turn round?",
     "sides": [
      {
-      "position": "the fault was in her eyes, restrained by God; he did not change shape",
-      "holders": [
-       "Calvin"
-      ]
-     },
-     {
-      "position": "he appeared in a plainer form, or differently clothed",
+      "position": "the angels' bearing showed the Lord behind her",
       "holders": [
        "Chrysostom",
-       "Gill",
-       "Ellicott"
+       "Gill"
       ]
      },
      {
-      "position": "grief, twilight and no expectation of a rising",
+      "position": "she sensed a presence",
       "holders": [
-       "Clarke",
+       "Vincent",
+       "Robertson"
+      ]
+     },
+     {
+      "position": "no outward cause: she turned away to weep, or to seek, or to go home",
+      "holders": [
+       "Ellicott",
+       "Henry",
+       "Clarke"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why did she not know him?",
+    "sides": [
+     {
+      "position": "her eyes were held or dimmed",
+      "holders": [
+       "Calvin",
+       "Jerome",
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "he appeared in an ordinary or different form",
+      "holders": [
+       "Chrysostom",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "the dark, or his own concealment",
+      "holders": [
+       "Cyril of Alexandria",
        "Barnes"
       ]
      }
@@ -1129,15 +1554,15 @@
   ],
   "outliers": [],
   "themes": [
-   "saw Jesus and knew him not",
-   "why she turned",
-   "eyes held or form changed",
-   "minds bewitched"
+   "Mary turns",
+   "Jesus unrecognised",
+   "eyes held",
+   "Christ near unawares"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1156,67 +1581,111 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.47
    }
   }
  },
  "15": {
   "voices": [
-   "A.T. Robertson",
+   "John Gill",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Gregory the Great",
    "Adam Clarke",
    "Charles Ellicott",
+   "A.T. Robertson",
    "John Calvin",
-   "John Chrysostom",
-   "John Gill",
-   "Matthew Poole"
+   "Augustine of Hippo",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Theophylact"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Clarke: Jesus was in his prime and the body weighed down with spices, yet love feels no load."
+    "summary": "Cyril of Alexandria: courteous words, asked to end her sorrow; in Mary, as firstfruits, the sorrow laid on woman is lifted."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: the question led her to answer; she thought the body moved for fear; great love but nothing lofty yet. Theophylact: she feared an outrage on the body and would hide it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory the Great: he asks to quicken her longing; perhaps she was right, for he is the spiritual Gardener; love thinks everyone knows whom it means. Augustine: no blame for calling a gardener lord, for there she was asking."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: a practical plan to take the body away with friends; Calvin: her view was wholly earthly, wanting only to keep the dead body hidden."
+    "summary": "Gill: the same question with 'whom seekest thou'; the keeper of the garden, not Joseph; she was courteous, having a favour to ask. Calvin: 'Sir' was used to labourers; she leaves out the elevation of her mind to his resurrection."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: perhaps the first word Christ spoke after rising, with some roughness, as Joseph; troubled spirits misrepresent Christ; true love thinks it can do more than it can. Poole: she thought the gardener moved the body for his convenience, and most probably was slow to believe the angels."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Robertson: her address, her verb for removing in secret, and the bare pronouns of a mind full of one subject."
+    "summary": "Ellicott: the gardener was a bailiff, Joseph's servant; 'Sir' used even to inferiors; her mind so full of him she names no one; devotion does not weigh difficulties. Robertson: plainly 'Sir', the word only here in the New Testament. Jamieson, Fausset and Brown: she can think only of One; the language of sublime affection."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Poole: she meant to remove the body to an honourable burial, and either spoke before the angels' news or found it hard to believe."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: she meant, if you moved him for fear of the Jews, tell me."
+    "summary": "Clarke: the overseer of the garden; love feels no load."
    }
   ],
   "debates": [
    {
-    "question": "What did Mary mean to do with the body?",
+    "question": "Why did Mary take him for the gardener?",
     "sides": [
      {
-      "position": "keep the dead body hidden in a tomb, an earthly view only",
+      "position": "he asked what right she had there, and troubled spirits misread Christ",
       "holders": [
-       "Calvin"
+       "Henry"
       ]
      },
      {
-      "position": "remove it to some honourable place of burial",
+      "position": "the gardener was the one likely to be there so early",
       "holders": [
-       "Poole"
+       "Gill",
+       "Ellicott"
       ]
      },
      {
-      "position": "take it away with the help of friends close by",
+      "position": "his courteous words sounded like a gardener's",
       "holders": [
-       "Gill"
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "she was in a figure right: he is the spiritual Gardener",
+      "holders": [
+       "Gregory the Great"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "How is her offer to carry him away to be judged?",
+    "sides": [
+     {
+      "position": "the language of love that feels no load",
+      "holders": [
+       "Clarke",
+       "Henry",
+       "Ellicott",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "loving but still earthly, without thought of the resurrection",
+      "holders": [
+       "Calvin",
+       "Chrysostom"
       ]
      }
     ]
@@ -1225,14 +1694,14 @@
   "outliers": [],
   "themes": [
    "supposing him the gardener",
-   "whom seekest thou",
-   "love feels no load",
-   "an earthly view"
+   "Sir",
+   "love names no one",
+   "love feels no load"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1251,54 +1720,102 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.41
+    "expansion": 0.4
    }
   }
  },
  "16": {
   "voices": [
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Gregory the Great",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "John Gill",
+   "A.T. Robertson",
+   "Matthew Poole",
    "Adam Clarke",
+   "John Calvin",
    "Albert Barnes",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Chrysostom",
-   "John Gill"
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown"
   ],
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: she had turned to the angels; Christ turned her back by calling her name; she knew him by his voice, not his appearance; the name also reproached her for such fancies about one who lived."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the name almost rebukes her slowness; she casts off her suspicions, calls him Rabboni and runs to touch the holy Body for blessing."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory the Great: first the common name of her sex, then her own: recognize him who recognizes you. Augustine: before she turned in body and mistook him; now, turned in heart, she knew him."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: he spoke like himself, with the old kindness; Christ makes himself known by his word applied to the soul in particular; Rabbon the more honourable title, perhaps a question, 'Is it my master?'; he is to be approached with godly fear."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: the shepherd calls his own by name, and Rabboni may express faith in his Godhead; Calvin: the call is a picture of conversion, known first by him."
+    "summary": "Gill: Christ knows his people before they know him; his word turns the soul from angels to himself; the form Rabbon was used of God in prayer, so perhaps a confession of his Godhead. Calvin: a lively image of our calling by the shepherd's voice; Rabboni a profession of obedience, to be answered without delay. Poole: a sound she certainly understood."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: she had sought him most fervently, and so was the first to see him and become the first herald of the risen Saviour."
+    "summary": "Clarke: the uncommon emphasis proved who it was; because she sought him most fervently she was made the first herald of the risen Saviour."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes: Rabboni is the highest grade of the title, joy and lordship together; Ellicott: the encounter was fitted to her; Jamieson, Fausset and Brown: she acted at once, not knowing the change in him, and was checked."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: she knew him by his voice, not his appearance."
+    "summary": "Robertson: the old familiar tone was in her name; Rabboni only here and in Mark 10:51; one says little in great moments. Barnes: Rab, Rabbi, Rabboni, the last the most honorable. Ellicott and Vincent: read 'in Hebrew'. Jamieson, Fausset and Brown: she tried to show by action what words could not, and was checked."
    }
   ],
   "debates": [
    {
-    "question": "What did Mary mean by 'Rabboni'?",
+    "question": "How did Mary come to recognize him?",
     "sides": [
      {
-      "position": "a title of honour given to only seven eminent teachers, joy and lordship together",
+      "position": "by his voice and the familiar way he spoke her name",
       "holders": [
-       "Barnes"
+       "Chrysostom",
+       "Henry",
+       "Robertson",
+       "Poole",
+       "Clarke"
       ]
      },
      {
-      "position": "an expression of faith in his power and Godhead",
+      "position": "by the power of his word turning her heart to him, as the shepherd calls his own",
+      "holders": [
+       "Augustine",
+       "Calvin",
+       "Gill",
+       "Gregory the Great"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does Rabboni express?",
+    "sides": [
+     {
+      "position": "the highest title of respect for a teacher, with obedience and joy",
+      "holders": [
+       "Barnes",
+       "Calvin",
+       "Henry"
+      ]
+     },
+     {
+      "position": "perhaps faith in his Godhead, since the form was used of God in prayer",
       "holders": [
        "Gill"
       ]
@@ -1308,16 +1825,17 @@
   ],
   "outliers": [],
   "themes": [
-   "Mary and Rabboni",
+   "Mary called by name",
    "recognition by the voice",
-   "the shepherd calls by name",
-   "the second turning"
+   "Rabboni",
+   "the shepherd calls his own",
+   "turned in heart"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1341,54 +1859,67 @@
  },
  "17": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
    "Augustine of Hippo",
-   "C.I. Scofield",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
+   "Leo the Great",
    "John Chrysostom",
-   "John Gill",
-   "John Wesley",
+   "Cyril of Alexandria",
+   "Origen",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Adam Clarke",
    "Marvin Vincent",
-   "Origen"
+   "John Wesley",
+   "Albert Barnes",
+   "John Gill",
+   "John Lightfoot",
+   "John Calvin",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "C.I. Scofield",
+   "Hilary of Poitiers",
+   "Tertullian",
+   "Gregory of Nyssa",
+   "Cyril of Jerusalem",
+   "Ambrose of Milan",
+   "John of Damascus",
+   "Gregory Nazianzen"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: the ban is not simple, since others touched him before the ascension; my God is the God under whom Christ stands as man and between whom and them he is mediator."
+    "prevalence": "several",
+    "summary": "Augustine: since others touched him before the ascension, a mystery lies here: Mary figures the Gentile Church, or he is to be touched spiritually, believed equal with the Father; my Father by nature, yours by grace; my God as man. Leo the Great: the same spiritual touch after the ascension. Hilary: God can have brethren only according to the flesh. Tertullian: brethren, not children, so he is the Son, not the Father. Ambrose: generation and grace distinguished."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: she wished to talk as before and saw nothing great in him; the difference of honour between Son and brethren."
+    "summary": "Chrysostom: she wished to converse as before and saw nothing great in him; 'not yet ascended' gently raised her thoughts; he was to sit on the Father's throne, they to stand by."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen: after his victory Christ still had to be washed in going up to the Father."
-   },
-   {
-    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson, Ellicott and Barnes: cease clinging, since the old fellowship is changing; Vincent: communion thereafter by faith through the Spirit, the resurrection the start of the ascension; Jamieson, Fausset and Brown: much said, little satisfactory."
+    "summary": "Cyril of Alexandria: not that he shrank from defilement; she had not yet received the Spirit, sent after the ascension; a type of the Churches keeping the unbaptized from the Holy Table; he calls God his God having taken our likeness. Origen: he needed a purification from the Father after his victory. Gregory of Nyssa: as first-fruits of our nature he makes his Father ours. Cyril of Jerusalem and John of Damascus: Father by nature, ours by adoption. Gregory Nazianzen: 'my God' said of the visible Word."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: he checked an immoderate zeal fixed on his bodily presence; Gill: his Father by nature, theirs by grace, and he has an errand requiring haste."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: detain me not now; he does not say Our God, and brethren intimates forgiveness."
+    "summary": "Calvin: he restrained an immoderate zeal fixed on his bodily presence; his resurrection complete only at the right hand; brethren are the disciples (Psalm 22:22); Son by nature, we by adoption. Gill: an errand needing haste; Father by nature, showing his eternal sonship; God his God as man. Poole: she was too fond. Lightfoot: he must ascend before giving the promised Comforter."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Scofield: three views of Touch me not, between which he does not choose."
+    "summary": "Henry: do not dote on his bodily presence, or do not stay now; public service before private satisfaction; never brethren till now; she becomes an apostle to the apostles."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley: detain me not now; their fault forgiven unmentioned; not 'our God', for no creature is raised to equality with him. Clarke: cling not to me."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: cease clinging to me; 'my God' as on the Cross. Ellicott: do not continue clinging; the Paraclete depends on his going; brethren declares his continuing human nature. Vincent: communion henceforth by faith through the Spirit; the resurrection the beginning of the ascension. Barnes: an errand needing haste. Jamieson, Fausset and Brown: old familiarities give place; Bishop Hall on 'unbrother'. Scofield: three views."
    }
   ],
   "debates": [
@@ -1396,28 +1927,41 @@
     "question": "Why was Mary told not to touch him?",
     "sides": [
      {
-      "position": "do not go on clinging; the old bodily fellowship is changing",
+      "position": "he is to be touched spiritually, believed equal with the Father",
       "holders": [
-       "Robertson",
-       "Ellicott",
-       "Wesley",
-       "Vincent"
+       "Augustine",
+       "Leo the Great"
       ]
      },
      {
-      "position": "an immoderate zeal fixed on his bodily presence",
+      "position": "she clung to the old familiar converse and must look higher",
       "holders": [
-       "Calvin"
+       "Chrysostom",
+       "Calvin",
+       "Poole",
+       "Jamieson, Fausset and Brown",
+       "Vincent",
+       "Henry"
       ]
      },
      {
-      "position": "a mystery: to believe him God, equal with the Father",
+      "position": "she had not yet received the Spirit, given after the ascension",
       "holders": [
-       "Augustine"
+       "Cyril of Alexandria",
+       "Lightfoot",
+       "Ellicott"
       ]
      },
      {
-      "position": "he still had to be washed in going up to the Father",
+      "position": "do not stay now; the errand needs haste",
+      "holders": [
+       "Barnes",
+       "Gill",
+       "Wesley"
+      ]
+     },
+     {
+      "position": "he needed a purification from the Father",
       "holders": [
        "Origen"
       ]
@@ -1425,20 +1969,20 @@
     ]
    },
    {
-    "question": "How is God 'my Father and your Father'?",
+    "question": "Why 'my Father, and your Father', not 'our Father'?",
     "sides": [
      {
-      "position": "his by nature, theirs by grace",
+      "position": "his by nature, ours by grace or adoption; his God as man",
       "holders": [
-       "Gill",
        "Augustine",
-       "Wesley"
-      ]
-     },
-     {
-      "position": "a difference of honour, since he is to sit and they to stand",
-      "holders": [
-       "Chrysostom"
+       "Cyril of Jerusalem",
+       "Ambrose",
+       "John of Damascus",
+       "Gill",
+       "Calvin",
+       "Henry",
+       "Cyril of Alexandria",
+       "Gregory Nazianzen"
       ]
      }
     ]
@@ -1447,19 +1991,21 @@
   "outliers": [
    {
     "voice": "Origen",
-    "note": "alone in thinking Christ had still to be washed before the Father, and so forbade her touch"
+    "note": "the risen Christ needed a purification from the Father before he could be touched"
    }
   ],
   "themes": [
-   "touch me not",
+   "Touch me not",
+   "not yet ascended",
+   "my brethren",
    "my Father and your Father",
-   "the ascension and the Spirit",
-   "my brethren"
+   "by nature and by grace",
+   "spiritual touch"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1484,48 +2030,100 @@
  },
  "18": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
+   "Matthew Henry",
+   "Bede",
+   "Gregory the Great",
+   "Cyril of Alexandria",
+   "Gregory Nazianzen",
+   "John Calvin",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Adam Clarke",
    "Matthew Poole"
   ],
   "schools": [
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry: she corrects the mistake that sent the men to a dead body, shares her joy, and carries both sight and message; Poole: the order of that day's appearances."
+    "summary": "Chrysostom: so great a good is perseverance; her report of his appearance and words was enough to comfort them."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott: the order of her announcement, the perfect tense, and the writer's own standpoint; Jamieson, Fausset and Brown: the first sight was given to a woman, not his mother."
+    "summary": "Cyril of Alexandria: she brought the words of life and the firstfruits of the Gospel; in her the race of women is delivered from the charge of old. Gregory Nazianzen: she first embraced Christ and made him known to the disciples."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Gregory the Great: a woman announced life where a woman had handed on death in Paradise. Bede: preachers above all must set forth what is revealed from above; mystically Mary is the Church. Augustine (Harmony): the other women told it with her, and their words seemed like madness."
    },
    {
     "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: she went at once and gladly, as an eyewitness, with assurance. Calvin: the kindness of Christ in appointing women to tell the apostles. Poole: the order of the day's appearances, all on the day he rose."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Gill: she went cheerfully on her errand."
+    "summary": "Henry: she corrects the mistake she led them into; God comforts us that we may comfort others; those who know Christ's word should share it."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the disciples could not believe her, treating it as troubled imagination."
+    "summary": "Clarke: from Mark 16:11, the apostles took it for her troubled imagination."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: the perfect 'I have seen' is a vision she carries always; fact before message; disbelief in Luke 24:11. Ellicott: 'cometh, and announceth', told from the writer's standpoint. Vincent: 'cometh telling'. Jamieson, Fausset and Brown: the honour went to a woman, and not his mother."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "What does Mary's errand teach?",
+    "sides": [
+     {
+      "position": "those comforted and taught by Christ must pass it on, preachers above all",
+      "holders": [
+       "Henry",
+       "Bede"
+      ]
+     },
+     {
+      "position": "a woman brings life where a woman brought death",
+      "holders": [
+       "Gregory the Great",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "the reward of perseverance and love",
+      "holders": [
+       "Chrysostom",
+       "Gill"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "I have seen the Lord",
-   "first herald",
-   "obedient witness",
-   "disbelieved at first"
+   "the first witness",
+   "Eve and Mary",
+   "passing on the word",
+   "disbelief of the disciples"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1543,76 +2141,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.42
+    "expansion": 0.44
    }
   }
  },
  "19": {
   "voices": [
-   "Adam Clarke",
-   "Albert Barnes",
-   "Bede",
-   "Charles Ellicott",
-   "Chrysostom",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
    "John Chrysostom",
+   "Bede",
+   "Theophylact",
+   "John Calvin",
    "John Gill",
-   "Matthew Poole"
+   "Adam Clarke",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Jerome",
+   "Leo the Great",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Wesley",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: he let not a day pass after Mary's news; he came at evening when they were most afraid; 'Peace be unto you' means 'Be not troubled', recalling his legacy of peace."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the entry through shut doors is a miracle of him who does what he will, not a sign that he rose without his body; by peace he means himself."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott: the shut doors mark a preternatural appearance but not a miraculous opening; Barnes: closed, not fastened; Jamieson, Fausset and Brown: not by the ordinary way of entrance, and the Peace conveyed peace."
+    "summary": "Augustine: the shut door was no obstacle to a body in which Godhead dwelt, as his birth left his mother's virginity inviolate; when reason fails faith is edified; the appearance is Luke 24:36. Bede: the shut doors show the apostles' infirmity. Theophylact: he waited until all were assembled. Jerome: the creature yields to the Creator. Leo the Great: the entry among the proofs of the forty days."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: the doors were barred and the bars gave way, and the disciples' fear was real; Calvin: God's providence gathered them together."
+    "summary": "Calvin: shut doors show weakness, yet they stayed together; he entered by miracle, but the text does not say the body passed through the doors; peace is the Hebrew wish for prosperity. Gill: their fear was real; bars and bolts gave way to his power. Poole: reports the Lutheran and Reformed debate; the doors opened and shut by his power."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "single",
-    "summary": "Poole: reports the Lutheran argument from the shut doors and holds that the doors opened and shut by miraculous power."
+    "summary": "Henry: the first day a Christian sabbath owned by Christ; a Christian assembly; no doors shut out Christ's presence; he opened the doors without noise; Peace the payment of his legacy."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: where no miracle is needed none is wrought, and the Jews are not said to have planned against them."
+    "prevalence": "several",
+    "summary": "Clarke: no design against them, but weak faith feared; perhaps no miracle, for none is wrought without need. Wesley: Mark 16:14; Luke 24:36."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine: the manner, once understood, is no miracle; Bede: the apostles met behind doors from the same fear as before."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: he came while their desire was still trembling, and the Peace answered Mary's news."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the risen body free of gravitation and material resistance; no miraculous opening; peace a voice from beyond the grave and the message of atonement. Barnes: closed, not fastened; no evidence of a miraculous entry; the first assembly on the Lord's Day. Robertson: news of the tomb had spread; Roman time. Jamieson, Fausset and Brown: not by the ordinary entrance; peace conveyed, not wished. Vincent: omit 'assembled'."
    }
   ],
   "debates": [
    {
-    "question": "How did Jesus enter when the doors were shut?",
+    "question": "How did he enter when the doors were shut?",
     "sides": [
      {
-      "position": "by a miracle of the body, which is not subject to material resistance",
+      "position": "his body passed the shut doors by divine power",
       "holders": [
-       "Ellicott",
        "Augustine",
-       "Jamieson, Fausset and Brown"
+       "Cyril of Alexandria",
+       "Jerome",
+       "Ellicott"
       ]
      },
      {
-      "position": "the doors, bars and bolts gave way by his power",
+      "position": "the doors gave way or opened by his power",
       "holders": [
        "Gill",
-       "Poole"
+       "Henry",
+       "Poole",
+       "Calvin"
       ]
      },
      {
-      "position": "closed, not fastened, and no miracle needed",
+      "position": "perhaps no miracle; he entered in the ordinary way",
       "holders": [
        "Barnes",
        "Clarke"
@@ -1621,17 +2235,21 @@
     ]
    },
    {
-    "question": "Were the disciples truly in danger?",
+    "question": "Why were the doors shut?",
     "sides": [
      {
-      "position": "their fear was real, after the rumour of the stolen body",
+      "position": "real fear for their lives after the crucifixion and the rumour of theft",
       "holders": [
-       "Gill"
+       "Gill",
+       "Ellicott",
+       "Robertson"
       ]
      },
      {
-      "position": "the Jews are nowhere said to have designed anything against them",
+      "position": "the weakness of their faith",
       "holders": [
+       "Bede",
+       "Calvin",
        "Clarke"
       ]
      }
@@ -1640,15 +2258,16 @@
   ],
   "outliers": [],
   "themes": [
-   "doors shut for fear",
-   "the manner of his entry",
+   "the doors shut",
+   "the risen body",
+   "the first day of the week",
    "Peace be unto you",
-   "the Lord's day assembly"
+   "the disciples' fear"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1673,62 +2292,99 @@
  },
  "20": {
   "voices": [
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "Leo the Great",
+   "Irenaeus",
+   "Jerome",
+   "Cyril of Alexandria",
    "A.T. Robertson",
    "Adam Clarke",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Chrysostom",
    "John Gill",
-   "Matthew Poole"
+   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Albert Barnes",
+   "John Calvin",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Chrysostom"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson: the unglorified body kept the marks, proof against a spirit-only rising; Ellicott: the sight of the wounds turned fear to joy; Barnes: the proof had to be given by his appearing as he died; Jamieson, Fausset and Brown: the wounds dispense peace."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the marks were kept to convince the disciples."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: kindness first, and perhaps the marks continue until his return; Calvin: the wounds are no loss of glory, but their use was temporary."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: the disciples had given little credit to the women and the Emmaus pair, and believed on seeing him."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine: the glory was present but veiled in the body, and the marks were kept to heal doubting hearts; Gregory: their faith wavered even before the body."
+    "summary": "Augustine: the marks kept to heal doubting hearts; the glory veiled, not absent; in a letter, scars kept by free exercise of power. Gregory the Great: their faith wavered even with the body before them. Leo the Great: the marks heal unbelieving hearts and show the two natures inseparable. Irenaeus: tokens of the flesh that rose, pledge that our mortal bodies will be quickened. Jerome: our risen bodies the same substance, of higher glory."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the side laid bare proves the same body raised; he appeared as of old, for their eyes could not yet bear his glory; their heaviness turned to lasting joy."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the promise to see them again is fulfilled; peace to the men, joy to the women."
+    "summary": "Chrysostom: the promise of John 16:22 fulfilled; peace to men for their war, joy to women for their sorrow."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: Christ rose for us and what serves our salvation is glorious to him; the use of the wounds was temporary, and to say he still bears them is absurd; grief dispelled by his new life. Gill: shown to end their pain and fear of a spirit and to show the source of peace; not unreasonable that the marks remain until his coming. Poole: Luke adds feet; those who doubted the reports believed on seeing."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "single",
+    "summary": "Henry: conquerors glory in their wounds; the scars speak on earth and in heaven; he will come again with his scars."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: the marks preserved so the disciples might be more fully convinced."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Robertson: ample proof of the bodily resurrection against a spirit-only or Docetic view; they disbelieved for joy. Barnes: the body not yet glorified, for the proof required his appearing as he died. Ellicott: the side told by John only; joy from proof of corporeal identity. Jamieson, Fausset and Brown: evidence, and the means of dispensing his peace."
    }
   ],
   "debates": [
    {
-    "question": "Do the wounds remain in his glorified body?",
+    "question": "Do the marks of the wounds remain in the glorified body?",
     "sides": [
      {
-      "position": "the use of the marks was temporary; to say he still bears a pierced side is absurd",
+      "position": "their use was temporary; to say he still bears them is absurd",
       "holders": [
        "Calvin"
       ]
      },
      {
-      "position": "it is not unreasonable that they continue until his return",
+      "position": "they remain, speaking in heaven and seen at his coming",
       "holders": [
+       "Henry",
        "Gill"
+      ]
+     },
+     {
+      "position": "kept as scars by his free power, his glory veiled",
+      "holders": [
+       "Augustine"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why was the risen body shown unglorified?",
+    "sides": [
+     {
+      "position": "the proof of the resurrection required his appearing as he died",
+      "holders": [
+       "Barnes",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "the glory was present but veiled for weak sight",
+      "holders": [
+       "Augustine"
       ]
      }
     ]
@@ -1737,15 +2393,16 @@
   "outliers": [],
   "themes": [
    "hands and side",
-   "bodily resurrection",
-   "the wounds as proof",
-   "fear turned to gladness"
+   "the marks of the wounds",
+   "the same body raised",
+   "the joy of the disciples",
+   "glory veiled"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1769,64 +2426,84 @@
  },
  "21": {
   "voices": [
-   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Bede",
+   "Matthew Henry",
+   "Matthew Poole",
+   "John Gill",
+   "John Calvin",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
+   "John Chrysostom",
+   "Gregory the Great",
+   "Cyril of Alexandria",
    "Adam Clarke",
    "Albert Barnes",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Chrysostom",
-   "John Gill",
-   "John Wesley",
-   "Marvin Vincent",
-   "Matthew Poole"
+   "A.T. Robertson",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott: the second Peace is farewell, and the sending identifies them with Christ in his mediatorial work; Robertson and Vincent differ on the two verbs of sending."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: the second Peace declares reconciliation and prepares attention; they are sent with the same authority to gather, instruct and govern the church."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the Peace quiets fright and conscience, and the likeness stops short at redemption; Calvin: an ordination, with Christ remaining the only Teacher."
+    "summary": "Augustine: reiteration is confirmation; the sending shows the Mediator, He me and I you. Bede: the repetition confirms, for love is twofold or Christ made twain one. Gregory the Great: sent to persecution with the same love with which the Father sent him to suffer."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: no appeal to the Father; Christ gives the power with his own authority."
+    "summary": "Chrysostom: no appeal to the Father, Christ gives the power by his own authority; the comparison cannot carry full force, or the apostles would differ in nothing from Christ."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: ordained guides and teachers of the world and ministers of the mysteries; the likeness sets their way of life, calling sinners and saving the world."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the second Peace calms their joy for attention and encourages them to the commission; their commissions infinitely inferior, prophets not priests and kings, but the equal authority proves Christ's Godhead. Poole: reconciliation, attention, the gospel of peace; sent to gather, instruct and govern the church."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the Peace quiets fright and conscience; the likeness stops short of redemption. Calvin: the Peace wins attention; an installation as ordinary ministers in a perpetual teaching office, Christ remaining the only Teacher, not sending them to atone."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: the same authority and Spirit; Wesley: peace in the soul is the foundation of the minister's mission."
+    "summary": "Wesley: peace in the soul is the foundation of the minister's mission; Christ the Father's apostle, the twelve Christ's. Clarke: clothed with the very same authority."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the second Peace a farewell; the sending identifies them with Christ's mediatorial work. Jamieson, Fausset and Brown: ready to hear him in a new character. Barnes: sent to preach and suffer. Robertson: the two verbs of sending in practically the same sense; Vincent: a distinction between them."
    }
   ],
   "debates": [
    {
-    "question": "Is the second 'Peace' a farewell or something else?",
+    "question": "Why is Peace said a second time?",
     "sides": [
      {
-      "position": "farewell, with the apostleship and an earnest of his lasting presence",
+      "position": "confirmation",
       "holders": [
-       "Ellicott"
+       "Augustine",
+       "Bede"
       ]
      },
      {
-      "position": "reconciliation, preparation of their attention, and the gospel of peace to all nations",
+      "position": "to win their attention for the commission",
       "holders": [
+       "Henry",
+       "Calvin",
+       "Gill",
        "Poole"
       ]
      },
      {
-      "position": "quieting their fright and their consciences",
+      "position": "a farewell",
       "holders": [
-       "Gill"
+       "Ellicott"
       ]
      }
     ]
@@ -1841,7 +2518,7 @@
       ]
      },
      {
-      "position": "a real distinction between the two",
+      "position": "a distinction between them",
       "holders": [
        "Vincent"
       ]
@@ -1851,15 +2528,15 @@
   ],
   "outliers": [],
   "themes": [
-   "as the Father sent me",
-   "the apostolic commission",
    "the second Peace",
+   "as the Father sent me",
+   "the Mediator's commission",
    "authority and its limit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1878,67 +2555,122 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.26
+    "expansion": 0.25
    }
   }
  },
  "22": {
   "voices": [
+   "Charles Ellicott",
    "A.T. Robertson",
-   "Adam Clarke",
+   "Marvin Vincent",
    "Albert Barnes",
+   "Cyril of Alexandria",
+   "Matthew Henry",
+   "Adam Clarke",
    "Cyril of Jerusalem",
+   "John Wesley",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "John Calvin",
    "John Chrysostom",
-   "John Gill",
-   "John Wesley",
-   "Marvin Vincent",
-   "Matthew Poole"
+   "Augustine of Hippo",
+   "John of Damascus"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson: the breath recalls the creation of man and the dry bones, a sacramental sign and firstfruits, not the Paraclete's coming; Barnes: a sign act; Vincent: no article, so an earnest and not the personal Spirit."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: new men for the work, and the origin of the word inspiration; Wesley: the Spirit from Christ's fulness, an earnest of Pentecost."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin: equipment for an impossible office, and the symbol implies the Spirit proceeds from Christ; Gill: ministerial gifts rather than regeneration."
-   },
-   {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Poole: the apostles already had sanctifying grace and miracle power; this is an earnest of Pentecost, and shows the Spirit proceeds from the Son."
+    "summary": "Augustine: the Spirit given twice for a twofold glorification, one Spirit breathed and sent; the breath a fitting sign that the Spirit proceeds from the Son also."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: the firstfruits of renewed nature, a second creation; they truly received the Spirit then, Pentecost bringing tongues; the Spirit consubstantial with the Son and through him proceeding from the Father. John of Damascus: not from the Son, yet the Spirit of the Son, imparted through him."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom: some spiritual power was given then, to remit sins, but not to raise the dead; Cyril: the fellowship of the Spirit was bestowed on the apostles."
+    "summary": "Chrysostom: some say he only made them fit, but they received power to remit sins. Cyril of Jerusalem: the second breathing on man; grace in part now, in fulness later."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: sprinkled now, filled at Pentecost; the symbol implies the Spirit proceeds from Christ; equipment for an office beyond human capacity. Gill: gifts for the work, not regeneration; a proof of his deity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the breath of the Saviour began a new world; a gift in part now; Christ the author of the gift. Poole: they already had sanctifying grace and miracles; an earnest for teaching and governing; the breath shows the Spirit proceeds from the Son."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: they were to be made new men. Wesley: an earnest of Pentecost."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the Genesis verb, a new spiritual creation; a definite imperative, sacramental, firstfruits and not the Paraclete. Robertson: Ezekiel 37:9, a foretaste of Pentecost. Vincent: a prophetic sign; no article, so an earnest. Barnes: a prophet's sign of the source of the influence. Jamieson, Fausset and Brown: an earnest of Pentecost."
    }
   ],
   "debates": [
    {
-    "question": "Was this a new creation, or a gift on top of what they had?",
+    "question": "What did the disciples receive when he breathed on them?",
     "sides": [
      {
-      "position": "a new spiritual creation, calling them from death into life",
+      "position": "the Spirit truly given then, Pentecost adding tongues or fuller power",
       "holders": [
-       "Ellicott",
-       "Clarke"
+       "Cyril of Alexandria",
+       "Augustine",
+       "Calvin",
+       "Cyril of Jerusalem"
       ]
      },
      {
-      "position": "they already had grace, and received ministerial gifts and an earnest of Pentecost",
+      "position": "an earnest, pledge or firstfruits of Pentecost",
       "holders": [
-       "Gill",
+       "Ellicott",
+       "Robertson",
+       "Wesley",
        "Poole",
+       "Jamieson, Fausset and Brown",
+       "Henry",
+       "Vincent",
+       "Gill"
+      ]
+     },
+     {
+      "position": "power to remit sins, or, as some say, only fitness to receive the Spirit",
+      "holders": [
        "Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What does the breath show about the Spirit's relation to the Son?",
+    "sides": [
+     {
+      "position": "the Spirit proceeds from the Son also",
+      "holders": [
+       "Augustine",
+       "Calvin",
+       "Poole",
+       "Henry"
+      ]
+     },
+     {
+      "position": "consubstantial with the Son and through him proceeding from the Father",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "not from the Son, but the Spirit of the Son, imparted through him",
+      "holders": [
+       "John of Damascus"
       ]
      }
     ]
@@ -1947,15 +2679,15 @@
   "outliers": [],
   "themes": [
    "he breathed on them",
-   "Receive the Holy Ghost",
+   "a new creation",
    "earnest of Pentecost",
-   "the Spirit proceeds from the Son"
+   "the Spirit and the Son"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1973,48 +2705,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.13
    }
   }
  },
  "23": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Cyril of Jerusalem",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Gregory the Great",
    "John Lightfoot",
+   "Matthew Henry",
+   "John Gill",
+   "Adam Clarke",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "John Calvin",
    "John Wesley",
-   "Matthew Poole"
+   "Charles Ellicott",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Lightfoot: a greater authority than the earlier binding and loosing; Robertson and Barnes: rabbinical binding and loosing by declaring the terms of pardon; Ellicott: the asymmetry of forgiveness and the tenses; Jamieson, Fausset and Brown: never exercised literally by the apostles."
+    "summary": "Augustine: the Church's love, shed abroad by the Spirit, discharges or retains sins; the Spirit remits, not men. Gregory the Great: the bishops now hold the apostles' place; great the honour, heavy the burden."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Poole: this speaks of persons' sins, and the apostles may have had more through discerning of spirits."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: God alone forgives, and the apostles declare the terms of reconciliation; Calvin: the power is inseparable from preaching."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Wesley: remitted if they repent and believe, retained if they remain impenitent."
+    "summary": "Cyril of Alexandria: only the Lawgiver pardons, yet the Spirit in those he fills remits and retains through human instrumentality, by admitting to baptism and by rebuking and pardoning erring members."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril of Jerusalem: the authority rests on the fellowship of the Spirit just given."
+    "summary": "Chrysostom: a king's governors with power to bind and release; honour the priests, who lend tongue and hand while the Trinity gives all; what priests do below God ratifies above."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: strictly a commission to the first preachers with discerning of spirits, and a general charter exercised by doctrine and discipline. Poole: ministers only declare pardon to true faith and repentance; the apostles may have had more."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: God alone forgives; the power is doctrinal or ministerial. Calvin: inseparable from teaching; Christ forgives through his ministers; preachers, not confessors."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: God alone can forgive sins. Wesley: a power of declaring the terms of pardon with authority, and of censures."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot: more than the earlier binding and loosing, reaching persons. Barnes: the terms of pardon, not forgiving individuals. Robertson: assurance by announcing the terms. Jamieson, Fausset and Brown: ministerial or declarative, seen in discipline. Ellicott: rests on their sending and the Spirit; forgiveness promised to repentance. Vincent: the verb used of sins only here in John."
    }
   ],
   "debates": [
@@ -2022,37 +2770,44 @@
     "question": "What is the power to remit and retain sins?",
     "sides": [
      {
-      "position": "more than the earlier binding and loosing: it reaches persons' sins",
+      "position": "the Spirit remitting or retaining through the Church's ministers, by baptism, rebuke and pardon; the priest's or bishop's office",
       "holders": [
-       "Lightfoot",
-       "Poole"
+       "Cyril of Alexandria",
+       "Chrysostom",
+       "Gregory the Great",
+       "Augustine"
       ]
      },
      {
-      "position": "the rabbinical binding and loosing, a declaring of the terms of pardon",
+      "position": "a declaring of the terms of pardon by the preaching of the gospel, with discipline",
       "holders": [
-       "Robertson",
-       "Barnes",
        "Gill",
+       "Clarke",
+       "Barnes",
+       "Robertson",
+       "Jamieson, Fausset and Brown",
+       "Poole",
        "Calvin",
-       "Wesley"
+       "Wesley",
+       "Henry"
       ]
      }
     ]
    },
    {
-    "question": "Did the apostles have a larger power than later ministers?",
+    "question": "Did the apostles hold more than later ministers?",
     "sides": [
      {
-      "position": "perhaps, through their gift of discerning spirits",
+      "position": "yes, through an extraordinary discerning of spirits",
       "holders": [
+       "Henry",
        "Poole"
       ]
      },
      {
-      "position": "never exercised or understood by themselves in any literal sense",
+      "position": "more than the earlier binding and loosing, reaching persons",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Lightfoot"
       ]
      }
     ]
@@ -2061,14 +2816,14 @@
   "outliers": [],
   "themes": [
    "remit and retain sins",
-   "the power of the keys",
-   "declarative not priestly",
-   "no Petrine primacy"
+   "the Spirit forgives",
+   "ministry and absolution",
+   "doctrine and discipline"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2087,46 +2842,62 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.17
+    "expansion": 0.15
    }
   }
  },
  "24": {
   "voices": [
-   "Adam Clarke",
+   "John Lightfoot",
+   "John Gill",
+   "Alcuin",
+   "A.T. Robertson",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Bede",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "John Calvin",
-   "John Chrysostom",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Poole"
+   "Cyril of Alexandria",
+   "Matthew Poole",
+   "Gregory the Great"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Lightfoot: Thomas and Didymus are one name in two tongues; Ellicott: the absence fits his desponding temper; Robertson: 'the twelve' still after Judas's death; Jamieson, Fausset and Brown: the reason is unknown and they will not call it sullen despondency."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: by absenting himself Thomas lost the blessing of the meeting, and his unbelief grew unreasonable, obstinate and presumptuous."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: three possible reasons for his absence; Calvin: his unbelief is recorded to confirm the faith of the godly."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: whether the absent Thomas received the Spirit is not much to the purpose."
+    "summary": "Alcuin: Didymus double or doubtful, Thomas depth. Bede: Thomas had gone out when the Emmaus pair returned. Gregory the Great: no accident; his unbelief profits our faith more than the others' belief."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: his absence followed the dispersion; he sought proof from the grossest sense; Christ condescended for a single soul and waited eight days to kindle his desire."
+    "summary": "Chrysostom: probably not yet returned after the dispersion; the Lord's lovingkindness to a single soul."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: the absent Thomas still received the Spirit, as Eldad and Medad prophesied though left behind."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: both names mean a twin; three possible causes of absence; neglect of the assembly brings leanness. Calvin: justly deprived for leaving the standard of union; his unbelief told to confirm the godly."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: illness, no notice, business or fear, his cowardice called prudence; those absent know not what they lose; the Spirit knew where to find him. Poole: whether he received the Spirit is not much."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: by forsaking the company he lost the sight of Christ and the Spirit, and his unbelief grew unreasonable, obstinate and presumptuous."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Lightfoot: one name in two tongues; the scattered disciples gathered again on news of the rising. Robertson: the pessimist of the band; still the twelve. Ellicott: the absence fits his desponding temper. Jamieson, Fausset and Brown: reason unknown, not sullen despondency; a loving apology."
    }
   ],
   "debates": [
@@ -2134,22 +2905,54 @@
     "question": "Why was Thomas absent?",
     "sides": [
      {
-      "position": "he had simply not come back after the dispersion",
+      "position": "he had not yet returned after the dispersion",
       "holders": [
        "Chrysostom",
+       "Lightfoot",
        "Gill"
       ]
      },
      {
-      "position": "it fits his desponding temper",
+      "position": "he had gone out for a time",
+      "holders": [
+       "Bede"
+      ]
+     },
+     {
+      "position": "his desponding temper",
       "holders": [
        "Ellicott"
       ]
      },
      {
-      "position": "the reason is unknown, and sullen despondency is not to be assumed",
+      "position": "illness or no notice, or else business or fear",
+      "holders": [
+       "Henry",
+       "Gill"
+      ]
+     },
+     {
+      "position": "unknown, and not to be called sullen despondency",
       "holders": [
        "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did the absent Thomas receive the Spirit?",
+    "sides": [
+     {
+      "position": "yes, as Eldad and Medad did",
+      "holders": [
+       "Cyril of Alexandria",
+       "Henry"
+      ]
+     },
+     {
+      "position": "the question matters little",
+      "holders": [
+       "Poole"
       ]
      }
     ]
@@ -2159,13 +2962,13 @@
   "themes": [
    "Thomas absent",
    "Didymus the twin",
-   "the loss of forsaking the assembly",
-   "doubt as occasion for proof"
+   "forsaking the assembly",
+   "doubt turned to our profit"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2184,55 +2987,96 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.27
+    "expansion": 0.24
    }
   }
  },
  "25": {
   "voices": [
    "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Origen",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Matthew Poole",
+   "Cyril of Alexandria",
    "Albert Barnes",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Poole"
+   "Marvin Vincent",
+   "John Lightfoot"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine: he would not believe even his own eyes; the scars kept to be touched and to heal the wounds of his heart."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: distracted by grief rather than distrust; his want of faith opportune, proving the very body raised, no phantom. Origen: Thomas could believe a soul seen, not a body raised."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: the grossest sense sought, not trusting his eyes, deeming resurrection impossible; he knew of the side from the disciples, whose truthfulness hides no faults."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: a sensual judgment, the root of wisdom in one's own conceit; Gill: aggravated by what he had seen at Lazarus's tomb and heard of the rising, and determined not even to trust his eyes."
+    "summary": "Calvin: a sensual judgment, wisdom from one's own understanding; the reading print or place left to the reader. Gill: the witnesses could not be mistaken; his sin aggravated by Lazarus and the promise; many seek marks in themselves; nails shown only here."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: his refusal shows him ignorant of Christ's Deity and heedless of what Christ had said of the third day."
+    "prevalence": "several",
+    "summary": "Henry: they told him to inform, not upbraid; he slighted Christ's word and ten witnesses, limited the Holy One, and gave scandal. Poole: much ignorant of Christ's Deity and the third day."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes: grief and despondency, and the refusal proves the apostles were no conspirators; Ellicott: the variant print and place and the strongest form of refusal; Robertson: the brethren use Mary's words; Jamieson, Fausset and Brown: dread of mistake, as with Nathanael; Lightfoot: Moses was charged with the same weakness."
+    "summary": "Robertson: Mary's words in the plural; the strong refusal. Jamieson, Fausset and Brown: the prevailing style; dread of mistake, as with Nathanael; Bengel on the form. Barnes: grief and despondency, and proof the apostles were no conspirators. Ellicott: print or place, a determination near obstinacy, the double negative. Vincent: the double negative. Lightfoot: Moses charged with the same words."
    }
   ],
   "debates": [
    {
-    "question": "Was Thomas's refusal stubborn unbelief, or an understandable demand?",
+    "question": "Was Thomas's refusal culpable unbelief or understandable grief?",
     "sides": [
      {
-      "position": "a sensual judgment, ignorance of the Deity and of the promised rising, aggravated by what he had seen",
+      "position": "culpable: a gross or sensual demand, ignorance and slighting of Christ's word and the witnesses",
       "holders": [
+       "Chrysostom",
        "Calvin",
        "Poole",
-       "Gill"
+       "Gill",
+       "Henry"
       ]
      },
      {
-      "position": "grief, or dread of mistake in so vital a matter",
+      "position": "grief, despondency or dread of mistake",
       "holders": [
+       "Cyril of Alexandria",
        "Barnes",
        "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Print or place of the nails?",
+    "sides": [
+     {
+      "position": "either; the reader may choose",
+      "holders": [
+       "Calvin"
+      ]
+     },
+     {
+      "position": "the repetition expresses a determination near obstinacy",
+      "holders": [
+       "Ellicott"
       ]
      }
     ]
@@ -2240,15 +3084,15 @@
   ],
   "outliers": [],
   "themes": [
+   "we have seen the Lord",
    "except I see and touch",
-   "obstinate or cautious",
-   "the apostles no conspirators",
-   "an old failing"
+   "obstinate or grieving",
+   "the apostles no conspirators"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2267,62 +3111,78 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.32
+    "expansion": 0.31
    }
   }
  },
  "26": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "Chrysostom",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
+   "Matthew Henry",
    "John Chrysostom",
    "John Gill",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Cyril of Alexandria",
    "John Lightfoot",
-   "Matthew Henry",
-   "Matthew Poole"
+   "Augustine of Hippo",
+   "Jerome",
+   "Origen",
+   "Irenaeus",
+   "Marvin Vincent",
+   "John Calvin"
   ],
   "schools": [
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry: the delay showed he now belonged to another world, and rebuked the absent man; Poole: after eight days counts the resurrection day, and the church began keeping the first day."
+    "summary": "Henry: he deferred his coming as one belonging to another world, made Thomas wait, honoured the first day as the Christian sabbath; Thomas came back and was welcomed. Poole: eight days counted inclusively; no assembly of Christians alone on the Jewish sabbath after the resurrection."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill: the delay was his pleasure, to rebuke Thomas and try their faith, and again the doors gave way; Calvin: he readily yields to an improper request to overcome unbelief."
+    "summary": "Gill: the time was Christ's pleasure, also rebuking Thomas and trying the others; the doors gave way by his power; Thomas greeted notwithstanding his unbelief. Calvin: having treated the entrance and greeting, he passes to the invitation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: the meeting need not have been a special observance, but fits the passage from sabbath to Sunday; Barnes: the day was set apart with Christ's sanction; Lightfoot: the doors were shut for fear, not penetrated; Jamieson, Fausset and Brown: he reserved the appearance to inaugurate the Lord's day."
+    "summary": "Robertson: the next Sunday evening; graphic present. Ellicott: the first Sunday after Easter; not necessarily a special observance, but a step to the Christian Sunday; the greeting may include Thomas. Jamieson, Fausset and Brown: the appearance designedly reserved to inaugurate the Lord's day. Barnes: his presence sanctioned the day. Lightfoot: the doors shut for danger, not penetrated. Vincent: Jesus cometh, graphic."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: the apostles' weekly meeting, which Thomas was resolved not to miss."
+    "summary": "Clarke: the apostles' weekly meeting, which Thomas was determined not to miss."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: because one person would examine him, Christ allowed it."
+    "summary": "Chrysostom: the delay let the disciples' teaching inflame Thomas to more eager desire."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: the churches rightly meet on the eighth day; Christ comes invisibly as God and visibly in the Body; the Eucharist a confession of his dying and rising. Origen: a body intermediate between former grossness and a soul unclothed."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: the power that brought the infant from his virgin mother brought him through the closed door. Jerome: the closed doors set beside the virginity of Christ's mother. Irenaeus: as he could be handled, so he entered through closed doors."
    }
   ],
   "debates": [
    {
-    "question": "Was this meeting the start of the Lord's day observance?",
+    "question": "Does the meeting mark the start of the Lord's day?",
     "sides": [
      {
-      "position": "the first day was already being kept, and Christ designedly inaugurated it",
+      "position": "yes: Christ honoured, sanctioned or inaugurated the first day",
       "holders": [
-       "Poole",
+       "Henry",
        "Jamieson, Fausset and Brown",
-       "Barnes"
+       "Barnes",
+       "Poole"
       ]
      },
      {
@@ -2337,9 +3197,12 @@
     "question": "Did Christ pass through the shut doors?",
     "sides": [
      {
-      "position": "the doors, locks and bars gave way by his power",
+      "position": "yes, by divine power",
       "holders": [
-       "Gill"
+       "Gill",
+       "Augustine",
+       "Jerome",
+       "Irenaeus"
       ]
      },
      {
@@ -2351,17 +3214,23 @@
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "after the resurrection Christ existed in a body intermediate between his former grossness and a soul unclothed"
+   }
+  ],
   "themes": [
    "after eight days",
    "the Lord's day",
    "Thomas present",
-   "Christ condescends to the doubter"
+   "the shut doors",
+   "peace repeated"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2386,51 +3255,90 @@
  },
  "27": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
+   "John Chrysostom",
+   "Matthew Henry",
+   "John Gill",
    "Charles Ellicott",
+   "A.T. Robertson",
    "Jamieson, Fausset and Brown",
-   "John Gill"
+   "Matthew Poole",
+   "Adam Clarke",
+   "John Calvin",
+   "Gregory the Great",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
+   "Athanasius",
+   "Gregory of Nyssa",
+   "Jerome",
+   "Marvin Vincent"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom: Christ speaks first in Thomas's own words, showing he was present; the marks a condescension, proving the Crucified rose and no other; the doubt came before Thomas received the Spirit."
+   },
+   {
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott: Christ names Thomas's own tests, which shows he heard them and brings conviction and shame; become not unbelieving, a step back from the Spirit's intuition to the senses; Jamieson, Fausset and Brown: his words purposely echo Thomas's to put him to shame, gently."
+    "summary": "Henry: he answered word for word, having heard unseen; condescension to a needless fancy; in the Supper we put our finger into the print of the nails; if faithless, Christless. Poole: a wonderful condescension to his weakness."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: Christ singled him out and called him by name, without upbraiding."
+    "prevalence": "several",
+    "summary": "Calvin: Christ yielded to an improper request for our faith too; Thomas's stupidity monstrous; he touched before he repented. Gill: omniscience, no upbraiding; unbelief the root of all evil; a word from Christ enabled faith."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke: infinite compassion toward an obstinate but sincere disciple."
+    "summary": "Clarke: accommodation to an obstinate though sincere disciple; very probably Thomas did touch."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Chrysostom: a rebuke in the offered wounds and then an admonition; the wounds are condescension; faith wavers before the Spirit and is firm after."
+    "summary": "Ellicott: the knowledge carried conviction and shame; become not unbelieving, a step back from faith to sense. Robertson: as if he came for Thomas's sake; stop becoming disbelieving. Vincent: become not; unbelieving, believing. Jamieson, Fausset and Brown with Luthardt: couched in Thomas's words to shame him."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: Thomas, having the Spirit, might touch where Mary might not; the marks shown to leave no excuse, and shown to the angels at the ascension. Athanasius: God the Word speaks of his own side and hands. Gregory of Nyssa: the scar shows the depth of the wound."
    },
    {
     "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Augustine: he kept the wounds on purpose, to show to the unbelieving Thomas and one day to his enemies."
+    "summary": "Gregory the Great: incorruptible and yet palpable, same nature, different glory. Augustine: the scars kept to heal the doubter; real marks prove a real body. Jerome: we shall rise with the same members."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Had Thomas received the Spirit when he doubted?",
+    "sides": [
+     {
+      "position": "yes, with the whole company",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "no, the doubt came before he received the Spirit",
+      "holders": [
+       "Chrysostom"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
-   "reach hither thy finger",
-   "his words overheard",
-   "be not faithless but believing",
-   "why the wounds remain"
+   "Christ knows the words of unbelief",
+   "condescension to the doubter",
+   "the marks in an incorruptible body",
+   "become not unbelieving"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2449,165 +3357,97 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.68
+    "expansion": 0.69
    }
   }
  },
  "28": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
-   "C.I. Scofield",
+   "Matthew Henry",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
    "John Gill",
    "John Wesley",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson: direct address, not exclamation, and he did not touch; Barnes: Christ's acceptance proves his deity; Jamieson, Fausset and Brown: Thomas did not touch, and the cry cannot be surpassed."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke: no rule of construction allows another address; the first man to give Jesus the title of God; Wesley: the most explicit confession of Godhead yet."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill: his assurance rested on the omniscience just shown, the power in the words, and the certainty of the resurrection."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole: the first time in the Gospel the name of God is given to Christ, and Thomas the first to acknowledge him as God over all; Scofield: the confession belongs among the passages where Christ approved human worship."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is 'My Lord and my God' addressed to Christ?",
-    "sides": [
-     {
-      "position": "direct address to Christ, accepted and commended by him",
-      "holders": [
-       "Ellicott",
-       "Robertson",
-       "Clarke",
-       "Barnes",
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "an exclamation of surprise to the Father",
-      "holders": [
-       "Theodore of Mopsuestia"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Poole",
-    "note": "alone in observing that this is the first time in the Gospel that the name of God is given to Christ"
-   }
-  ],
-  "themes": [
-   "My Lord and my God",
-   "the deity of Christ",
-   "confession accepted as worship",
-   "the doubter the boldest confessor"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.34
-   }
-  }
- },
- "29": {
-  "voices": [
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Ambrose of Milan",
+   "John Cassian",
+   "Theophylact",
    "A.T. Robertson",
    "Adam Clarke",
    "Albert Barnes",
-   "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
    "John Calvin",
-   "John Chrysostom",
-   "John Gill",
-   "John Lightfoot",
-   "Matthew Poole"
+   "Hilary of Poitiers",
+   "Athanasius",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "John Chrysostom"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott: probably a question, approving yet pointing to the higher blessedness of the unseen; Robertson: sight and not touch convinced him; Jamieson, Fausset and Brown: measured commendation with an indirect rebuke; Barnes: a benediction."
+    "summary": "Henry: it seems he did not touch; not a man made God but God made man; my is consent, the vital act of faith. Poole: the first time the Gospel gives Christ the name of God."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: his slowness, needing the senses, is at variance with faith; Gill: his faith, though late, was sure and appropriating, and some at Jerusalem already believed on testimony."
+    "summary": "Calvin: Lord as Mediator, then carried up to his eternal Divinity; Christ's approval refutes Arius; faith choked, not extinguished. Gill: confessed without examining the wounds; subjection, affection, faith."
    },
    {
     "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: a later believer loses nothing by never having seen Christ."
+    "prevalence": "several",
+    "summary": "Wesley: the Godhead confessed more explicitly than before, without touching the side. Clarke: address, not exclamation; Theodore of Mopsuestia first read it otherwise and was condemned; Thomas first gave Jesus the title God."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole: belief on evidence of sense is no believing beyond confirming what revelation had given; the less faith needs sense, the stronger it is."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: he did not use the tests; the words cannot be an exclamation to God. Robertson: address, accepted and praised. Barnes: spoken to Jesus, unrebuked, commended as faith. Jamieson, Fausset and Brown: he did not touch; the cry surpasses all yet uttered. Scofield: Christ received worship."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: he saw and touched the man and confessed the God; the Tractate leaves the touching open. Hilary: not a title of honour but a confession of nature. Ambrose: the titles pass between Father and Son. Cassian: he believed he had touched God."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: the article marks the One Lord and God; Emmanuel not divided into two Sons; Christ approved and sent him to teach. Athanasius: reverence Thomas, who handled the Crucified and called him Lord and God."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom: the other disciples believed on the proof of the napkins before they saw the body, so the beatitude includes them."
+    "prevalence": "several",
+    "summary": "Theophylact: My Lord the human nature, My God the divine, one Person. Chrysostom: fully satisfied, he breathed again and cried aloud."
    }
   ],
   "debates": [
    {
-    "question": "Does the blessing on those who have not seen include the ten?",
+    "question": "Did Thomas touch the wounds before he confessed?",
     "sides": [
      {
-      "position": "no, the ten also saw before they believed; it looks forward to the church",
+      "position": "no: seeing sufficed",
       "holders": [
-       "Ellicott"
+       "Henry",
+       "Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Gill",
+       "Wesley"
       ]
      },
      {
-      "position": "yes, they believed from the napkins before they saw the body",
+      "position": "yes, he touched and then confessed",
       "holders": [
-       "Chrysostom"
+       "Cyril of Alexandria",
+       "Ambrose of Milan",
+       "John Cassian",
+       "Theophylact",
+       "Athanasius"
       ]
      },
      {
-      "position": "it was already true of some at Jerusalem who believed on testimony",
+      "position": "it is not written; perhaps he dared not",
       "holders": [
-       "Gill"
+       "Augustine"
       ]
      }
     ]
@@ -2615,15 +3455,15 @@
   ],
   "outliers": [],
   "themes": [
-   "blessed who have not seen",
-   "faith above sight",
-   "faith on testimony",
-   "the beatitude for later believers"
+   "My Lord and my God",
+   "address, not exclamation",
+   "Christ accepts the confession",
+   "two natures, one Person"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2642,53 +3482,196 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.32
+   }
+  }
+ },
+ "29": {
+  "voices": [
+   "Adam Clarke",
+   "Charles Ellicott",
+   "John Gill",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "John Chrysostom",
+   "Theophylact",
+   "Cyril of Alexandria",
+   "Leo the Great",
+   "Albert Barnes",
+   "Tertullian",
+   "Origen",
+   "John Lightfoot"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine: seen stands for every sense; the faith of the Gentiles, foretold in the past tense; we are here designated. Gregory the Great: he saw the man and confessed the God; we are included if faith works. Leo: sight gave way to doctrine. Tertullian: we are the more blessed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom: the others sought no such proof; the blessing reaches later believers. Theophylact: those disciples who believed without seeing the nail-prints."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria: Christ forestalls sceptics who would demand Thomas's sight; blessed who believe through the apostles. Origen: the inferior beatitude; the apostles' eyes were more blessed."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin: only his slowness is blamed; faith springs from the word; Matthew 13:16 speaks of revelation, not bodily sight. Gill: a gentle reproof; some in Jerusalem already believed on testimony."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: Christ owns and upbraids him; faith without sight more laudable; Old Testament saints or Gentiles. Poole: credit on sense is properly no believing."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke: many copies lack Thomas; later believers suffer no loss; the proselyte saying."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: perhaps a question; approval, not wholly; the blessing general, for a Church on apostolic witness. Robertson: perhaps interrogative; echoed in 1 Peter 1:8. Jamieson, Fausset and Brown: measured commendation. Barnes: force of a comparative. Vincent: omit Thomas. Lightfoot: the proselyte dearer than those at Sinai."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Are those who believe without seeing more blessed than the apostles?",
+    "sides": [
+     {
+      "position": "yes, theirs is the higher or more laudable faith",
+      "holders": [
+       "Barnes",
+       "Tertullian",
+       "Henry",
+       "Augustine"
+      ]
+     },
+     {
+      "position": "no: theirs is the inferior beatitude",
+      "holders": [
+       "Origen"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Whom does the blessing describe?",
+    "sides": [
+     {
+      "position": "all later believers, or the Gentiles",
+      "holders": [
+       "Chrysostom",
+       "Augustine",
+       "Gregory the Great",
+       "Ellicott",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "disciples who believed without seeing the nail-prints",
+      "holders": [
+       "Theophylact"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "seeing and believing",
+   "faith rests on the word",
+   "blessed who have not seen",
+   "apostolic witness"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
    }
   }
  },
  "30": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
-   "Augustine of Hippo",
-   "Charles Ellicott",
-   "John Calvin",
    "John Chrysostom",
-   "John Gill",
    "Matthew Henry",
-   "Matthew Poole"
+   "John Gill",
+   "Adam Clarke",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Albert Barnes",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke: the unrelated miracles were for the disciples only, and nothing needful was left out."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom: the signs are those after the resurrection, done for the disciples alone, and most were omitted for their number and because more would not persuade unbelievers."
+    "summary": "Chrysostom: the signs after the resurrection, done before the disciples alone; the evangelists wrote for use, not display, and enough to bring belief."
    },
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill: the signs are the post-resurrection ones, some written elsewhere and many in no book; Calvin: the note shows the account is not exhaustive."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott and Robertson: the signs are the works of the whole ministry, and this verse closes the original Gospel; Barnes: many were recorded by others and many never recorded."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole: the signs include every one in John's Gospel; Henry: what is written was set down that all might believe."
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: John left the other disciples to publish what they remembered, and chose the signs best able to convince."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine: the paragraph seems to end the book, yet the sea of Tiberias is added to give the later narrative greater prominence."
+    "summary": "Augustine: as it were the end of the book, set there to give the following narrative of the sea of Tiberias greater eminence."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the signs after the resurrection; evidence enough and to spare; it seemed good to the Holy Spirit; God does not produce all, for he can give faith. Poole: all the signs of John's Gospel."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill: the signs of the forty days, some written elsewhere. Calvin: John warns that his account is not complete; the Gospel sealed by a vast number of miracles."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke: the entries through shut doors; nothing of real use left out. Wesley: not written by John nor the other evangelists."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott: the signs of the whole life, argued from the wording; chapter 21 an appendix from the Apostle's own hand. Robertson: a purposeful selection, including signs John alludes to. Barnes: many recorded by others, many never. Jamieson, Fausset and Brown: signs are miracles."
    }
   ],
   "debates": [
@@ -2696,19 +3679,20 @@
     "question": "Which signs does John mean?",
     "sides": [
      {
-      "position": "the signs after the resurrection, done before his disciples only",
+      "position": "the signs after the resurrection",
       "holders": [
        "Chrysostom",
+       "Henry",
        "Gill",
        "Clarke"
       ]
      },
      {
-      "position": "the works of the whole ministry, in any part of the Gospel",
+      "position": "the signs of Christ's whole ministry",
       "holders": [
        "Ellicott",
-       "Robertson",
-       "Poole"
+       "Poole",
+       "Robertson"
       ]
      }
     ]
@@ -2717,14 +3701,14 @@
   "outliers": [],
   "themes": [
    "many other signs",
-   "a selective record",
-   "which signs",
-   "the original ending"
+   "a selected record",
+   "enough to believe",
+   "the close of the book"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2743,76 +3727,79 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.11
+    "expansion": 0.1
    }
   }
  },
  "31": {
   "voices": [
-   "A.T. Robertson",
-   "Adam Clarke",
-   "Albert Barnes",
    "Charles Ellicott",
-   "Cyril of Jerusalem",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Marvin Vincent",
    "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "John Wesley",
    "John Calvin",
-   "John Chrysostom",
    "John Gill",
-   "John Wesley"
+   "Hilary of Poitiers",
+   "Irenaeus",
+   "Cyril of Alexandria",
+   "Tertullian",
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott: the statement of the Gospel's object and its fitting close, with life in his name; Robertson: the present subjunctive, keep on believing; Barnes: the design to prove Jesus the Messiah; Jamieson, Fausset and Brown: the signs are sufficient specimens, and the two titles are official and personal."
+    "summary": "Ellicott: the writer's own statement of his object; the growth of faith ends in Thomas's confession; in his name. Barnes: the clue to the design, a connected demonstration. Robertson: keep on believing; against the Cerinthian division and the Docetic phantom. Vincent: a gospel, not a biography. Jamieson, Fausset and Brown: sufficient specimens; official and personal titles."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin: John wrote what is abundantly sufficient, against vain curiosity; Gill: Son of God is a title of nature, and faith is the way to life but not its cause."
+    "summary": "Calvin: miracles aid faith, which rests on the word; the written record abundantly sufficient; Son by nature, not adoption; out of Christ we are dead. Gill: the Christ takes in all his offices; Son of God a name of nature; faith the way and means, not the title, to life."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry: the evangelists wrote to bring men to Christ; Son of God before Mediator. Poole: eternal life through his name alone."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke: full proof that Jesus is the promised Messiah, with eternal life for the believer; Wesley: belief first, life following."
+    "summary": "Wesley: confirmed in believing; faith sometimes by reading. Clarke: eternal life; read the first epistle next."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Hilary: the name of Son is no appendage of adoption, and he is no creature. Irenaeus: written against systems that divide the Lord. Tertullian: written to show the Son, against making Father and Son the same."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria: against those who teach two Christs; the Word one with his flesh, not converted into it."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Cyril of Jerusalem: Jesus is the Christ against those who allow the man and not the title; Chrysostom: 'in his name' means through him, and faith profits the believer."
+    "prevalence": "single",
+    "summary": "Chrysostom: in his name means through him, for he is the Life; the faith profits us."
    }
   ],
-  "debates": [
-   {
-    "question": "Is life 'in his name' or 'through his name'?",
-    "sides": [
-     {
-      "position": "life in his name, which returns the reader to the opening of the Gospel",
-      "holders": [
-       "Ellicott"
-      ]
-     },
-     {
-      "position": "in his name means through him, for he is the Life",
-      "holders": [
-       "Chrysostom"
-      ]
-     }
-    ]
-   }
-  ],
+  "debates": [],
   "outliers": [],
   "themes": [
-   "that ye might believe",
+   "the purpose of the Gospel",
    "the Christ, the Son of God",
    "life in his name",
-   "the Gospel's purpose"
+   "signs and the word"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "B",
+   "generated": "2026-12-27",
+   "grade": "A",
    "checks": [
     "length",
     "refs-linked",
@@ -2830,7 +3817,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.2
+    "expansion": 0.18
    }
   }
  }
