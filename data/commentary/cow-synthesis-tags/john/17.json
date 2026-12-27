@@ -2,66 +2,77 @@
  "1": {
   "voices": [
    "John Chrysostom",
+   "Cyril of Alexandria",
    "John Calvin",
    "Matthew Henry",
-   "Augustine of Hippo",
-   "Matthew Poole",
-   "Marvin Vincent",
-   "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
+   "Bede",
+   "Augustine of Hippo",
+   "Marvin Vincent",
+   "Matthew Poole",
+   "Albert Barnes",
+   "John Wesley",
    "John Gill",
+   "Jamieson, Fausset and Brown",
    "A.T. Robertson",
-   "C.I. Scofield"
+   "C.I. Scofield",
+   "Hilary of Poitiers",
+   "Ambrose of Milan",
+   "Athanasius"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom reads the prayer as a pattern for the tempted, the lifted eyes as a lesson in intentness, and the glorifying as at the crucifixion, to which Christ goes willingly."
+    "summary": "Chrysostom reads the prayer as teaching the tempted to flee to God, calls it a discoursing with the Father, and places the glory at the cross, to which Christ goes willingly."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril sees the Father's glory asked before our needs and calls it folly to think the Son lacks glory; Athanasius says the Son asks humanly, because of the body, at the hour he himself appointed."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the Son prayed aloud to teach, denies fate in the hour, and puts the glory chiefly in the resurrection; Hilary finds the same divinity in glory given and repaid; Ambrose refers the asking to the flesh; Bede says the discourse was spoken sitting and standing."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the turn to prayer a rule for teachers and denies that the lifted eyes localise God; Gill counts glory at the death, asked as man and Mediator, with the hour welcome from eternal covenant."
+    "summary": "Calvin makes prayer the rule for teachers and promises the spur to prayer, and sees a hidden triumph in the death; Gill takes the hour as agreed from eternity and the request as made by the man and Mediator."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry counts four things the prayer was at once, from the first of which he draws the duty to pray for those we preach to; Poole holds that posture is no necessary gesture and offers three senses for the glorifying; Scofield counts a second personal petition in verse 5."
+    "summary": "Henry finds six things in the prayer and has the Son glorified in, by and after his sufferings; Poole calls the lifted eyes usual but not necessary; Scofield counts a second personal petition in verse 5."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes the prayer as teaching, the glory as the resurrection after humility on the cross, and the hour as God's ordering and no fate."
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley finds the simple address fitting for the only-begotten Son; Clarke lays the prayer over the Day of Atonement and reads the glory as Christ's acknowledgment as Messiah."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Vincent notes that John nowhere says Jesus prayed; Barnes puts the prayer in the open air on the road; Ellicott keeps them in the chamber and calls it the High Priest's Prayer; Jamieson, Fausset and Brown treat the lifted eyes as an indelible eyewitness memory; Robertson calls the glorifying the only personal petition in the prayer."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke places the party on the road and lays the prayer over the Day of Atonement."
+    "summary": "Vincent notes that John nowhere says Jesus prayed; Barnes puts the prayer on the road; Ellicott keeps it in the chamber; Jamieson, Fausset and Brown read the glory as carrying him through the hour; Robertson calls it the only personal petition."
    }
   ],
   "debates": [
    {
-    "question": "When is the Son glorified?",
+    "question": "Where is the Son glorified?",
     "sides": [
      {
-      "position": "At the resurrection and exaltation, because the passion shows humility",
+      "position": "At the cross itself",
       "holders": [
-       "Augustine of Hippo"
+       "John Chrysostom",
+       "John Calvin"
       ]
      },
      {
-      "position": "Already at the crucifixion and death, as the world comes to know him",
+      "position": "Chiefly in the resurrection, the passion showing humility",
       "holders": [
-       "John Chrysostom",
-       "John Gill"
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -94,7 +105,7 @@
       ]
      },
      {
-      "position": "No, verse 5 asks a second for himself",
+      "position": "No, verse 5 asks a second",
       "holders": [
        "C.I. Scofield"
       ]
@@ -104,28 +115,28 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine of Hippo",
-    "note": "Alone turns the hour against the astrologers."
+    "voice": "Adam Clarke",
+    "note": "Alone lays the prayer over the Day of Atonement."
    },
    {
-    "voice": "Adam Clarke",
-    "note": "Alone lays the whole prayer over the Day of Atonement."
+    "voice": "Bede",
+    "note": "Alone says how the discourse was spoken, partly sitting and partly standing."
    }
   ],
   "themes": [
-   "prayer after the sermon",
+   "prayer after the discourse",
    "the lifted eyes",
-   "where it was spoken",
+   "the hour and Christ's willingness",
    "what glorifying means",
-   "the hour and Christ's willingness"
+   "the Son's undiminished glory"
   ],
   "range": "1",
   "pericope_label": "Father, the hour is come; glorify thy Son, that thy Son also may glorify thee",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -150,380 +161,83 @@
  "2": {
   "voices": [
    "John Calvin",
-   "John Gill",
-   "Matthew Poole",
-   "Adam Clarke",
-   "John Wesley",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Origen",
    "Augustine of Hippo",
+   "Gregory Nazianzen",
+   "John Gill",
+   "Cyril of Alexandria",
    "John Chrysostom",
+   "A.T. Robertson",
+   "Charles Ellicott",
    "Marvin Vincent",
    "Jamieson, Fausset and Brown",
-   "C.I. Scofield"
+   "Matthew Poole",
+   "Matthew Henry",
+   "Albert Barnes",
+   "John Wesley",
+   "Adam Clarke",
+   "Cyprian of Carthage",
+   "Hilary of Poitiers",
+   "Athanasius",
+   "Ambrose of Milan",
+   "Irenaeus",
+   "Leo the Great",
+   "John Cassian"
   ],
   "schools": [
    {
-    "school": "reformed",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Calvin makes authority universal but the gift limited to the elect, and the knowledge itself the life, which is faith; Gill takes all flesh of every kind of man and the power as delegated to the Mediator, the life going to those given."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole refuses an elect-only all flesh, offers receiving Christ as the sign of being given, and argues that only excludes idols; Scofield rests the believer's security on the Father's faithfulness to his Son."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke reads the grant as universal in intent; Wesley agrees the sacrifice was designed for all and that only excludes false gods."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes marks the distinction between all flesh and those given, and the exclusive clause as against idols; Ellicott finds the asymmetry in the grammar; Robertson calls the claim to authority stupendous and puzzles over Jesus Christ in the prayer; Vincent takes the present tense as a continuing knowledge; Jamieson, Fausset and Brown take Jesus Christ as the Lord's own compound name and as implying his Godhead."
+    "summary": "Augustine refers the power to Christ's humanity and reads the Father and the Son together as the only true God; Hilary reports the Arian use of only true God and answers it; Ambrose calls the Son the Truth itself; Cyprian, Irenaeus, Leo and John Cassian cite the verse."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen reads the only true God as the Father alone, the Word being God by participation."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the whole Trinity into the only true God."
+    "prevalence": "several",
+    "summary": "Cyril says Christ receives as Man what he has as God, extends the favour to all flesh, and calls faith the mother of eternal life; Athanasius says a creature would not rank himself with his Creator."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom argues that only does not exclude the Son and that he always had the power."
+    "prevalence": "several",
+    "summary": "Chrysostom sees the first invitation to the Gentiles and says that for Christ's part all believed; he reads only as Paul's I only and Barnabas; Gregory Nazianzen reads all flesh as every man."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin limits the saving grace to the elect and makes the knowledge the same with faith; Gill names those given in the everlasting covenant and answers the Arian and Unitarian use of the verse."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole calls as many as plainly restrictive yet sends the reader to Christ, not to heaven's rolls; Henry sees the elect made over to the Redeemer and takes only against false gods."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the given as all believers and the verse as proof that the sacrifice avails for all; Clarke says all were given to Christ that he might reconcile them all."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott and Vincent read the neuter singular collectively and to them individually; Robertson calls the power a claim no mere man could make; Barnes holds the atonement not in vain; Jamieson, Fausset and Brown cite Alford on the Son's Godhead."
    }
   ],
   "debates": [
    {
-    "question": "Is the gift of life for all or only for those given?",
+    "question": "Whom does as many as thou hast given him take in?",
     "sides": [
      {
-      "position": "For all in design",
-      "holders": [
-       "Adam Clarke",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Power over all, life only for the given",
+      "position": "The elect only, to whom alone the saving grace is given",
       "holders": [
        "John Calvin",
-       "Matthew Poole",
        "John Gill",
-       "Albert Barnes"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Does the only true God exclude the Son?",
-    "sides": [
-     {
-      "position": "No, it excludes only idols; the Son is true God",
-      "holders": [
        "Matthew Poole",
-       "John Chrysostom",
-       "Albert Barnes",
-       "John Wesley"
+       "Matthew Henry"
       ]
      },
      {
-      "position": "The Father alone is the only true God, the Word being God by participation",
+      "position": "All believers, the sacrifice designed to avail for all",
       "holders": [
-       "Origen"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Origen",
-    "note": "Alone ranks the Word beneath the only true God."
-   }
-  ],
-  "themes": [
-   "all flesh and the given",
-   "the Son's authority",
-   "assurance of being given",
-   "the only true God",
-   "knowing as life"
-  ],
-  "range": "2-3",
-  "pericope_label": "That he should give eternal life to as many as thou hast given him... this is life eternal, that they might know thee the only true God",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.05
-   }
-  }
- },
- "4": {
-  "voices": [
-   "Cyril of Jerusalem",
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "Adam Clarke",
-   "John Calvin",
-   "John Wesley",
-   "Albert Barnes",
-   "John Gill",
-   "John Chrysostom",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown",
-   "Marvin Vincent"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Cyril of Jerusalem uses the verse to distinguish natural from adoptive fatherhood; Chrysostom offers three tentative explanations of the finishing and takes the glory asked as that of the dispensation, not of the essence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson sees no failure in the words and takes the pre-existence as actual and conscious; Ellicott ties the two clauses together and allows verse 5 only one sense, a claim to divine glory; Barnes includes the death in the finishing and takes verse 5 as the plainest declaration of pre-existence; Jamieson, Fausset and Brown insist on the past tense, including the death, and read the glory as resumed in our nature; Vincent notes the participle having finished, the manner of the glorifying."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke has Christ speak as already sacrificed; Wesley says Christ always had the glory and emptied himself of it."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the sacrifice remained but is spoken of as done, and that Christ asks only to appear in flesh as he was before the world; Gill spells out the work and refuses both the human-nature and the divine-glory readings of verse 5, asking instead the glory of the God-man as Mediator."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says the passion was so near it is spoken of as done, and the glory is communicated to the human nature."
-   }
-  ],
-  "debates": [
-   {
-    "question": "In what sense is the work finished before the cross?",
-    "sides": [
-     {
-      "position": "It includes the death still to come, spoken of as done",
-      "holders": [
-       "Albert Barnes",
-       "John Calvin",
-       "Matthew Poole",
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "Three explanations, the root of blessings being laid",
-      "holders": [
-       "John Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What glory does verse 5 ask for?",
-    "sides": [
-     {
-      "position": "The divine glory of his pre-existence, laid aside and now asked again",
-      "holders": [
-       "Albert Barnes",
-       "Charles Ellicott",
-       "A.T. Robertson",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "The glory of the God-man as Mediator, not the divine glory in itself",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The glory of the dispensation, the flesh not yet glorified",
-      "holders": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "position": "The divine glory communicated to his human nature",
-      "holders": [
-       "Matthew Poole",
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "Cyril of Jerusalem",
-    "note": "Alone uses the verse to distinguish natural from adoptive fatherhood."
-   }
-  ],
-  "themes": [
-   "the work finished before the cross",
-   "the glorifying on earth",
-   "pre-existent glory",
-   "what is asked in verse 5"
-  ],
-  "range": "4-5",
-  "pericope_label": "I have glorified thee on the earth... glorify thou me with thine own self with the glory which I had with thee before the world was",
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.12
-   }
-  }
- },
- "6": {
-  "voices": [
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "John Gill",
-   "Jamieson, Fausset and Brown",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "John Calvin",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "John Wesley",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says the name was known only to Jews and refuses a literal reading of Thine they were."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says the name is my Father, which all nations did not know, and that the past tenses declare what the disciples would be."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes the giving as eternal election and thy name as the Gospel, rather than a divine name; Calvin makes the giving elective and finds here the chief part of faith."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Jamieson, Fausset and Brown take the name as his whole character towards mankind; Ellicott makes the separation moral, reads Thine they were as prior preparation and renders now they do know; Robertson takes the apostles as the Father's gift, with real though imperfect knowledge; Barnes takes Thine they were of creation and preservation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke restricts out of the world to the Jewish people and reads election; Wesley takes it of creation and descent from Abraham."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says their faith was not yet perfect in the eternal Son, and that ministers must speak only God's word."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Who knew the Father's name before Christ?",
-    "sides": [
-     {
-      "position": "Only the Jews, and not all of them",
-      "holders": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "position": "All nations knew God as maker; the new name is my Father",
-      "holders": [
-       "Augustine of Hippo"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "In what sense were they the Father's before they were given?",
-    "sides": [
-     {
-      "position": "By creation and preservation, or descent from Abraham",
-      "holders": [
-       "Albert Barnes",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "By moral preparation",
-      "holders": [
-       "Charles Ellicott"
-      ]
-     },
-     {
-      "position": "By election",
-      "holders": [
-       "Adam Clarke",
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "What are all things which are of thee?",
-    "sides": [
-     {
-      "position": "That Christ is of the Father, who gave all in begetting him",
-      "holders": [
-       "Augustine of Hippo"
-      ]
-     },
-     {
-      "position": "All given to the Mediator out of love",
-      "holders": [
-       "John Gill"
+       "John Wesley",
+       "Adam Clarke"
       ]
      }
     ]
@@ -532,22 +246,21 @@
   "outliers": [
    {
     "voice": "Augustine of Hippo",
-    "note": "Alone presses the arithmetic of the glorifying."
+    "note": "Reads the word order as knowing the Father and Jesus Christ together as the only true God."
    }
   ],
   "themes": [
-   "the name manifested",
-   "who the given men are",
-   "Thine they were",
-   "how much they knew",
-   "words given and received"
+   "power over all flesh",
+   "those given to the Son",
+   "knowledge as eternal life",
+   "the only true God and the Arians"
   ],
-  "range": "6-8",
-  "pericope_label": "I have manifested thy name unto the men which thou gavest me out of the world... they have received them, and have known surely that I came out from thee",
+  "range": "2-3",
+  "pericope_label": "That he should give eternal life to as many as thou hast given him... this is life eternal, that they might know thee the only true God",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -566,97 +279,92 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.05
+    "expansion": 0.04
    }
   }
  },
- "9": {
+ "4": {
   "voices": [
-   "John Gill",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Wesley",
-   "Matthew Poole",
-   "Adam Clarke",
-   "Albert Barnes",
-   "C.I. Scofield",
-   "Augustine of Hippo",
-   "Jamieson, Fausset and Brown",
-   "John Calvin",
    "John Chrysostom",
-   "Cyril of Jerusalem"
+   "John Calvin",
+   "John Gill",
+   "Hilary of Poitiers",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "Albert Barnes",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "John Wesley",
+   "Irenaeus",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "Athanasius",
+   "Hippolytus of Rome",
+   "Ambrose of Milan"
   ],
   "schools": [
    {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads on the earth against the glory the Son already had in heaven, gives three senses of I have finished, and refers verse 5 to the Dispensation, the flesh not yet glorified."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril says the Word was never robbed of his majesty yet asks as Man for his ancient glory; Athanasius calls him the Lord of glory even as he asked."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads I have finished as future made certain, argues equality from mutual glorifying, and takes the glory as that predestined for the man Christ; Hilary has the assumed nature raised to the glory never renounced; Irenaeus and Hippolytus speak of glory eternal and restored; Ambrose alone reads the glory of paradise."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill refuses flatly to pray for those for whom Christ did not die, and takes verse 10 of persons, not things; Calvin says our prayers for all are limited to the elect and draws assurance from verse 10."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott insists on the strict present and reads verse 10 as all-inclusive; Robertson says Christ died for sinners and prayed for sinners, and finds comfort in the perfect tense; Barnes takes the world morally and says the passage settles nothing about sinners; Jamieson, Fausset and Brown take the disciples as representatives of all such in every age."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Wesley argues from parity and calls verse 10 too grand for any creature; Clarke narrows the clause historically."
+    "summary": "Calvin finds the death included in the finished work and calls verse 5 proof that Christ is no newly contrived God; Gill reads the glory as that of the God-man and Mediator, the essential glory not being prayed for."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole notes that Christ afterwards prays for the world and reads verse 10 of things; Scofield glosses world as the world-system."
+    "summary": "Henry and Poole take the divine glory as now shown in the human nature, Poole concluding Christ's Godhead from the verse."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads a definition of the world and finds equality in verse 10."
-   },
-   {
-    "school": "eastern-antiochene",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Chrysostom finds love rather than limit and equality in the reversed terms; Cyril of Jerusalem cites verse 10 to show no opposition in those who work."
+    "summary": "Wesley notes that the Son does not say received, since he always had the glory; Clarke has the eternal divinity penetrate the humanity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Barnes and Robertson read verse 5 as plain pre-existence and divine glory; Jamieson, Fausset and Brown keep the past tense and add now in our nature; Vincent prefers having finished."
    }
   ],
   "debates": [
    {
-    "question": "Does I pray not for the world limit Christ's intercession?",
+    "question": "What glory does the Son ask in verse 5?",
     "sides": [
      {
-      "position": "Yes, he prays only for those for whom he died",
+      "position": "His eternal divine glory, now shown in the nature he assumed",
       "holders": [
-       "John Gill"
+       "Matthew Henry",
+       "Adam Clarke",
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown",
+       "Hilary of Poitiers",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "No, only for this petition now; he prays also for sinners and for those who will believe",
-      "holders": [
-       "Charles Ellicott",
-       "A.T. Robertson",
-       "John Wesley",
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "The world is being defined, and the given have left it",
+      "position": "The glory predestined for the man Christ before the world",
       "holders": [
        "Augustine of Hippo"
       ]
-     }
-    ]
-   },
-   {
-    "question": "Are all mine are thine things or persons?",
-    "sides": [
-     {
-      "position": "All things, with absolute community",
-      "holders": [
-       "Charles Ellicott",
-       "Matthew Poole"
-      ]
      },
      {
-      "position": "Persons, the elect",
+      "position": "His glory as God-man and Mediator, made manifest",
       "holders": [
        "John Gill"
       ]
@@ -664,20 +372,24 @@
     ]
    }
   ],
-  "outliers": [],
-  "themes": [
-   "I pray not for the world",
-   "what the world is",
-   "praying for all",
-   "all mine are thine",
-   "assurance"
+  "outliers": [
+   {
+    "voice": "Ambrose of Milan",
+    "note": "Alone reads the glory before the world as the glory of paradise before the fall, asked for us."
+   }
   ],
-  "range": "9-10",
-  "pericope_label": "I pray for them: I pray not for the world... and all mine are thine, and thine are mine; and I am glorified in them",
+  "themes": [
+   "glorifying the Father on earth",
+   "the finished work before the cross",
+   "the Son's eternal glory",
+   "glory in the assumed nature"
+  ],
+  "range": "4-5",
+  "pericope_label": "I have glorified thee on the earth... glorify thou me with thine own self with the glory which I had with thee before the world was",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -696,99 +408,378 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.11
    }
   }
  },
- "11": {
+ "6": {
   "voices": [
-   "Adam Clarke",
-   "Charles Ellicott",
-   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Hilary of Poitiers",
+   "Cyril of Alexandria",
+   "John Chrysostom",
    "Albert Barnes",
    "John Wesley",
-   "John Calvin",
+   "Jamieson, Fausset and Brown",
    "Matthew Henry",
-   "John Chrysostom",
-   "Matthew Poole",
+   "John Calvin",
    "John Gill",
+   "Matthew Poole",
+   "Charles Ellicott",
    "A.T. Robertson",
-   "Jamieson, Fausset and Brown"
+   "Bede",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Athanasius"
   ],
   "schools": [
    {
-    "school": "wesleyan-arminian",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Clarke reports the manuscript evidence for the relative reading, and asks why Judas, given, was lost; Wesley keeps the instrumental sense and reads Judas as decisive against unchangeable decree."
+    "summary": "Augustine reads the name manifested as the name of Father, refers the receiving to the Son as man, and reads kept as what they would be once the Spirit came; Hilary says God is manifested as Father; Bede takes thy word as Christ himself."
    },
    {
-    "school": "grammatical-historical",
+    "school": "eastern-alexandrian",
     "prevalence": "several",
-    "summary": "Ellicott adopts the relative reading, dates the danger between the death and Pentecost, and distinguishes the two verbs of verse 12; Vincent calls the relative reading correct and notes the play of words on perishing; Barnes keeps in thy name and narrows the giving to apostles; Robertson takes Christ as sentinel and the son of perdition as final loss, not annihilation; Jamieson, Fausset and Brown deny that the son of perdition was among those given."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the disciples are soon to lose his bodily presence and that the keeping he leaves is visible guardianship only; Gill takes the leaving as bodily and Judas as given only as an apostle."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry says the petitions are for keeping from sin and not for worldly greatness; Poole takes the world as the habitable earth and says Judas was passed over in eternal counsel."
+    "summary": "Cyril says the Son revealed a coequal and coeternal Offspring and calls his words the Father's by identity of substance; Athanasius says the Son received gifts so that man, united to him, might partake."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom refuses a literal no more in the world and says those who are lost go away of themselves."
+    "summary": "Chrysostom distinguishes learning that God is Creator from learning that he has a Son, sees the giving as a sign of unanimity, and rejects the reading Now I know."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds the eternity of election by pure grace, manifested in Christ alone, and calls the certainty of faith knowledge; Gill speaks of eternal election and covenant and refers came out from thee to Christ's commission as Mediator."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry has Christ alone manifest the name and applies the giving to the apostles and then all the elect, praising their faith despite its infirmity; Poole cites the eternal counsel and says they believed him the Messiah."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the name as God's attributes and his paternal relation to believers; Clarke says the disciples acknowledged Jesus as the promised Messiah."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott reads thine they were as moral preparation and places the varying effect in the hearer's heart; Robertson finds loyalty, not perfection; Vincent and Robertson distinguish words from word; Barnes and Jamieson, Fausset and Brown read the name as God's character."
    }
   ],
   "debates": [
    {
-    "question": "What does the loss of Judas prove?",
+    "question": "How were the disciples the Father's before they were given?",
     "sides": [
      {
-      "position": "That the decree is not unchangeable",
+      "position": "By eternal election and covenant",
       "holders": [
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Nothing, since he was given only as an apostle and never in eternal election",
-      "holders": [
-       "Albert Barnes",
+       "John Calvin",
        "John Gill",
-       "Matthew Poole"
+       "Matthew Poole",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "He was never among those given",
+      "position": "By moral preparation under the earlier revelation",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Charles Ellicott"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Takes thy word as Christ himself, the Father's Word."
+   }
+  ],
+  "themes": [
+   "the name of Father manifested",
+   "given out of the world",
+   "kept thy word",
+   "words received and faith as knowledge"
+  ],
+  "range": "6-8",
+  "pericope_label": "I have manifested thy name unto the men which thou gavest me out of the world... they have received them, and have known surely that I came out from thee",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.04
+   }
+  }
+ },
+ "9": {
+  "voices": [
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Athanasius",
+   "John Wesley",
+   "Adam Clarke",
+   "A.T. Robertson",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "John Gill",
+   "John Calvin",
+   "Matthew Poole",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
+   "Gregory of Nyssa",
+   "Origen",
+   "Basil the Great"
+  ],
+  "schools": [
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the prayer as showing the disciples Christ's love and the converted terms of verse 10 as declaring equality."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril makes Christ Priest, Victim and Mediator praying as Man, reads 1 John 2:2 of every nation called through faith, and finds one kingdom of the consubstantial Trinity; Athanasius says he prayed for us, taking what is ours; Origen finds the Father's omnipotence in the Son; Gregory of Nyssa argues that the Son has the Father's goodness, and Basil that he works with equal power, in no menial service."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine takes the world as those outside the gracious lot of the chosen and finds equality in the saints belonging to both."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin holds that Christ here sees the Father's secret judgments and prays for the elect, and that the unity of Father and Son leaves nothing separate; Gill says Christ prays for none he did not die for, and takes all mine as persons."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry has Christ pass by the chaff yet bids us pray for all men, and says only one equal in substance could say all thine are mine; Poole limits the clause to this place and notes the neuter."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley limits the clause to these petitions and calls verse 10 too grand for a creature; Clarke says Christ has not yet reached that part of his intercession."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott sets Luke 23:34 against any limitation; Barnes says the verse settles nothing on prayer for sinners; Robertson cites Luther and finds the disciples glorifying Christ despite their failings; Vincent and Jamieson, Fausset and Brown read the neuter as full community."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What does I pray not for the world exclude?",
+    "sides": [
+     {
+      "position": "Only the world at this point of the prayer; Christ prays for it later and for sinners elsewhere",
+      "holders": [
+       "John Wesley",
+       "Adam Clarke",
+       "A.T. Robertson",
+       "Charles Ellicott",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "The loss lies in those who go away of themselves",
+      "position": "Those not given to Christ, for whom he does not intercede",
       "holders": [
-       "John Chrysostom"
+       "Augustine of Hippo",
+       "Matthew Henry",
+       "John Gill",
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "question": "What is the true text and sense of keep through thy name?",
+    "question": "Does all mine are thine speak of things or persons?",
     "sides": [
      {
-      "position": "The relative agrees with name: in the name thou hast given me",
+      "position": "All things, the neuter showing full community",
       "holders": [
-       "Adam Clarke",
        "Charles Ellicott",
-       "Marvin Vincent"
+       "Matthew Poole",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Instrumental: thy power",
+      "position": "Persons, the elect",
+      "holders": [
+       "John Gill"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Reconciles the verse with 1 John 2:2 by reading the whole world as every nation called through faith."
+   }
+  ],
+  "themes": [
+   "intercession as love",
+   "not for the world",
+   "community of Father and Son",
+   "glorified in the disciples"
+  ],
+  "range": "9-10",
+  "pericope_label": "I pray for them: I pray not for the world... and all mine are thine, and thine are mine; and I am glorified in them",
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.08
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Charles Ellicott",
+   "John Gill",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Wesley",
+   "Matthew Henry",
+   "Ambrose of Milan"
+  ],
+  "schools": [
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads no more in the world of the bodily departure, finds the Son's oneness of nature with the Father in as we are, says Father and Son do not keep by turns, and calls Judas foreordained to perdition; Ambrose answers those who reduce the divine unity to a unity of devotion."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says Christ speaks as a man to the disciples' thoughts, praises concord, and calls it Scripture's manner to speak of events as if caused by it."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril says Christ will keep the disciples absent as God, received the name as man, prays for a unity of purpose resembling the natural unity, and holds that Judas perished by his own wickedness, not by irresistible decree."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin finds the Son more earnest as he leaves, likens the unity to a seal on wax, ends the visible guardianship at his death and denies that the prophecy caused the fall; Gill calls the absence bodily and Judas given only as an apostle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry offers three senses of thy name and says Judas was among the given but not of them; Poole takes the world as the habitable earth and Judas as never given by eternal gift."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley reads the name as God's power, mercy and wisdom and the loss of Judas as against an unchangeable decree; Clarke reports the manuscript reading of the name and denies that the prediction caused the treachery."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott dates the danger to the days before Pentecost, distinguishes keeping and guarding, and counts Judas among those given; Vincent and Robertson note the verbs and the play on perishing; Barnes reads the name as the knowledge of God; Jamieson, Fausset and Brown weigh Holy Father and deny that Judas was among the given."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Was Judas among those the Father gave the Son?",
+    "sides": [
+     {
+      "position": "Yes, and his loss shows the decree is not unchangeable",
       "holders": [
        "John Wesley"
+      ]
+     },
+     {
+      "position": "Yes, guarded like the rest, and lost by his own act",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Given outwardly, as an apostle, but never by eternal gift",
+      "holders": [
+       "John Gill",
+       "Matthew Poole",
+       "Albert Barnes",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Not among the given at all",
+      "holders": [
+       "Jamieson, Fausset and Brown"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the oneness of as we are?",
+    "sides": [
+     {
+      "position": "A likeness of the oneness of nature, which shows the Son's oneness of substance with the Father",
+      "holders": [
+       "Augustine of Hippo",
+       "Ambrose of Milan"
+      ]
+     },
+     {
+      "position": "A unity of mind, love and purpose, likeness not equality",
+      "holders": [
+       "Cyril of Alexandria",
+       "John Wesley",
+       "John Gill",
+       "Albert Barnes",
+       "A.T. Robertson"
       ]
      }
     ]
@@ -796,18 +787,19 @@
   ],
   "outliers": [],
   "themes": [
-   "keep through thy name",
-   "why the prayer is needed now",
    "no more in the world",
-   "the oneness prayed for",
-   "the son of perdition"
+   "Holy Father",
+   "kept in the name",
+   "one as we are",
+   "the son of perdition",
+   "Scripture fulfilled without compulsion"
   ],
   "range": "11-12",
   "pericope_label": "Holy Father, keep through thine own name those whom thou hast given me... and none of them is lost, but the son of perdition",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -834,111 +826,138 @@
   "voices": [
    "John Calvin",
    "Charles Ellicott",
-   "Albert Barnes",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown",
-   "A.T. Robertson",
-   "John Gill",
-   "C.I. Scofield",
-   "Augustine of Hippo",
+   "Matthew Henry",
    "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Matthew Poole",
+   "John Gill",
+   "Bede",
    "Adam Clarke",
-   "John Wesley",
-   "Marvin Vincent"
+   "Marvin Vincent",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the prayer is spoken aloud to remove all doubt and that safety means continuing safe in the midst of dangers; Gill finds the hatred's reason in the word and says they are kept from the dominion of sin, not its presence."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Ellicott takes the joy as Christ's own, makes the hatred causal, and sets out the Christian ideal as strength and not freedom; Barnes takes the joy prospectively and says it is better for them to remain and show the power of religion; Jamieson, Fausset and Brown take the joy as Christ's own, tasted by hearers and readers, and say removal would leave the world unblessed; Robertson reads the joy as continuing and warns the disciples not to take their spirit from the world; Vincent prefers the evil one by John's usage."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole takes the joy as rejoicing in the ascent, the giving of the word as opening their hearts, and the prayer as against sinful evil; Scofield places the hatred in the world-system."
-   },
-   {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine takes the past tense as prophecy and their separation as the work of regeneration."
+    "prevalence": "several",
+    "summary": "Augustine makes the joy the peace of the world to come, reads the past tense as prophecy, and grounds not being of the world in regeneration; Bede says the disciples stay to preach and asks that they be kept from every evil, especially schism."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom reconciles out of the world with not of the world as nature and wicked actions, and counsels patience under hatred."
+    "summary": "Chrysostom says the words suit the disciples' infirmity, that they are hated for the Father's word and owed his care, and that as in verse 16 is not exact."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril makes the joy the knowledge that Christ is true God, traces the hatred to the world's refusal of his teaching, and says the apostles must first finish their course."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the prayer is spoken to remove the disciples' doubt, calls Christ the author of their joy, and says God lets his people fight but not be mortally wounded; Gill traces the hatred to a word that destroys boasting and includes the devil, sin and the world in the evil."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the spoken prayer gave the disciples satisfaction and that good people are spared to live; Poole says Christ opened their hearts to the word and limits the evil to sin."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes the evil as personal; Wesley takes the evil as the evil one."
+    "summary": "Wesley takes the evil as the evil one who reigns in the world; Clarke says their testimony is still needed and names the devil who entered Judas."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott calls the prayer a lesson, gives a Christian ideal of strength rather than exemption, and thinks the evil one likely; Vincent reads out of the hands of the evil one; Robertson leaves the ambiguity and warns against taking the world's spirit; Jamieson, Fausset and Brown and Barnes say the disciples remain for their testimony."
    }
   ],
   "debates": [
    {
-    "question": "Whose joy is meant, and what is it?",
+    "question": "Is the evil the evil one, or evil in general?",
     "sides": [
      {
-      "position": "The joy that follows his resurrection and ascension",
+      "position": "The evil one, the devil",
       "holders": [
-       "Albert Barnes",
-       "Matthew Poole"
+       "Charles Ellicott",
+       "Marvin Vincent",
+       "John Wesley",
+       "Adam Clarke"
       ]
      },
      {
-      "position": "Christ's own joy",
+      "position": "Left open, or every evil including sin and the devil",
+      "holders": [
+       "A.T. Robertson",
+       "Matthew Henry",
+       "John Gill",
+       "Bede"
+      ]
+     },
+     {
+      "position": "What is sinfully evil",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "What is the joy to be fulfilled?",
+    "sides": [
+     {
+      "position": "The peace and blessedness to come, tied to oneness",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "The knowledge that Christ is true God, able to save though absent",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "Christ's own joy from the Father's presence or in his intercession",
       "holders": [
        "Charles Ellicott",
        "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "A continuing state of having his joy",
+      "position": "Joy that follows the resurrection, ascension and intercession",
       "holders": [
-       "A.T. Robertson"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Is the evil a person or a thing?",
-    "sides": [
-     {
-      "position": "The evil one",
-      "holders": [
-       "Adam Clarke",
-       "John Wesley",
-       "Marvin Vincent"
-      ]
-     },
-     {
-      "position": "Undecided: the man, Satan or the deed",
-      "holders": [
-       "A.T. Robertson"
+       "Albert Barnes"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Bede",
+    "note": "Reads the evil as every evil, especially schism."
+   }
+  ],
   "themes": [
-   "why he prays aloud",
-   "the joy fulfilled",
+   "prayer spoken aloud",
+   "my joy fulfilled",
    "the world's hatred",
-   "kept in the world, not taken out",
-   "the evil one"
+   "not taken out of the world",
+   "kept from the evil"
   ],
   "range": "13-16",
   "pericope_label": "That they might have my joy fulfilled in themselves... I pray not that thou shouldest take them out of the world, but that thou shouldest keep them from the evil",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -963,87 +982,106 @@
  "17": {
   "voices": [
    "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
    "Jamieson, Fausset and Brown",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Gill",
-   "John Chrysostom",
+   "Augustine of Hippo",
    "John Calvin",
    "Matthew Henry",
+   "Albert Barnes",
+   "Adam Clarke",
    "John Wesley",
-   "Matthew Poole"
+   "John Gill",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Matthew Poole",
+   "Ambrose of Milan",
+   "Athanasius"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Ellicott says the root idea is separation and truth the sphere of sanctification; Robertson takes sanctify as consecrate and cautions that Christ's act does not replace personal consecration; Jamieson, Fausset and Brown read sanctify as the positive advancement of a begun holiness and reject truly sanctified; Barnes takes both senses and joins them."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke takes both senses and reads the self-sanctifying as devotion to death; Wesley holds both office and holiness together."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill allows both senses but takes the ministerial chiefly, and limits the sacrifice to the disciples; Calvin takes renewal by the Spirit, the word as the instrument, and the holiness of Christ as spread like first-fruits."
+    "summary": "Augustine says the sanctified still grow in holiness, reads thy word as the Logos, notes that apostle means one sent, and says Christ sanctified himself the man in himself the Word and his members in himself; Ambrose says the flesh, not the Godhead, needed sanctification."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes sanctify tentatively as setting apart for preaching, and says the apostles were sent for Christ's own end."
+    "summary": "Chrysostom reads sanctify as the gift of the Spirit and right doctrines or setting apart for preaching, finds nothing false or typical in the word, and glosses I sanctify myself as I offer a sacrifice."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril takes the truth as the Word in whom the sanctifying Spirit proceeds and the prayer as the renewal of the first likeness; Athanasius calls Christ not the sanctified but the Sanctifier, giving his manhood the Spirit for us."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes sanctification lifelong, finds the sanctifying truth only in the word, calls the calling of Christ and the apostles one, and says Christ's holiness reaches us not by imputation only; Gill thinks the ministerial sense chief and takes the sacrifice as his human nature in union with his divine person."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry unfolds three requests: confirm, carry on and crown the work; Poole prefers through the knowledge of thy truth and denies that the sending was for the same end in all things."
+    "summary": "Henry reads the petition for the disciples as Christians and as ministers, calls the written word entire truth without deficiency, and sees Christ as priest and sacrifice; Poole notes that Christ alone was sent to purchase salvation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley joins consecration to office with perfection in holiness and calls Christ a victim; Clarke says God blesses no word but his own and reads the consecration as devotion to death."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott makes the root idea separation and truth the sphere of consecration; Vincent and Robertson give the sense of dedication; Jamieson, Fausset and Brown call the petition positive; Barnes joins holiness and office and denies personal purifying in Christ; Robertson says Christ's act never replaces personal consecration."
    }
   ],
   "debates": [
    {
-    "question": "Does sanctify mean consecrate or make holy?",
+    "question": "Does sanctify ask for consecration to office or for growth in holiness?",
     "sides": [
      {
-      "position": "Consecrate: the root is separation",
+      "position": "Separation or consecration chiefly",
       "holders": [
        "Charles Ellicott",
-       "A.T. Robertson"
+       "John Gill",
+       "John Chrysostom"
       ]
      },
      {
-      "position": "Make holy, the advancement of what is begun",
+      "position": "Growth in holiness already begun",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Jamieson, Fausset and Brown",
+       "Augustine of Hippo",
+       "John Calvin"
       ]
      },
      {
-      "position": "Both at once",
+      "position": "Both together",
       "holders": [
+       "Matthew Henry",
        "Albert Barnes",
        "Adam Clarke",
-       "John Wesley",
-       "John Gill"
+       "John Wesley"
       ]
      }
     ]
    },
    {
-    "question": "Were the apostles sent for the same end as Christ?",
+    "question": "What is the truth in which they are sanctified?",
     "sides": [
      {
-      "position": "Yes, the same calling and commission",
+      "position": "The Son, the Word, in whom the Spirit proceeds",
       "holders": [
-       "John Calvin",
-       "Adam Clarke",
-       "John Chrysostom"
+       "Augustine of Hippo",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "Not in all things, since Christ was sent to purchase salvation",
+      "position": "The word of the Gospel, the instrument of the Spirit",
       "holders": [
-       "Matthew Poole"
+       "John Calvin",
+       "Matthew Henry",
+       "Adam Clarke"
       ]
      }
     ]
@@ -1051,23 +1089,23 @@
   ],
   "outliers": [
    {
-    "voice": "A.T. Robertson",
-    "note": "Alone turns the verse on those who use the livery of heaven to serve the devil."
+    "voice": "Athanasius",
+    "note": "Reads I sanctify myself as the Word giving his own manhood the Spirit, so that all may be sanctified in him."
    }
   ],
   "themes": [
-   "what sanctify means",
-   "renewal against consecration",
-   "the truth as the means",
-   "sent as Christ was sent",
-   "I sanctify myself"
+   "sanctify as consecration",
+   "growth in holiness",
+   "thy word is truth",
+   "the apostles sent",
+   "I sanctify myself as sacrifice"
   ],
   "range": "17-19",
   "pericope_label": "Sanctify them through thy truth: thy word is truth... and for their sakes I sanctify myself",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -1093,99 +1131,104 @@
  "20": {
   "voices": [
    "Augustine of Hippo",
-   "Jamieson, Fausset and Brown",
    "John Chrysostom",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "Albert Barnes",
+   "Cyril of Alexandria",
+   "Leo the Great",
+   "Cyprian of Carthage",
    "John Calvin",
    "Matthew Henry",
-   "Matthew Poole",
-   "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "John Gill",
-   "Adam Clarke"
+   "Matthew Poole",
+   "A.T. Robertson",
+   "Hilary of Poitiers",
+   "Ambrose of Milan",
+   "Jerome",
+   "Athanasius",
+   "John Wesley",
+   "Adam Clarke",
+   "Origen"
   ],
   "schools": [
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine extends the all to every later believer, resolves the puzzle of earlier believers, and says unity follows believing."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Jamieson, Fausset and Brown take the explanation as meant of the whole prayer; Ellicott presses the grammar of verse 21 to a union of essential nature; Robertson says unity with God in Christ must come first and that strife is a stumbling block; Barnes turns it to consolation for the humble Christian."
+    "prevalence": "majority",
+    "summary": "Augustine takes their word as the word of faith, says we are one in the Father and Son but not with them, and makes unity the consequence of faith; Hilary, Ambrose and Jerome distinguish the Son's oneness by substance from ours by grace; Leo says Christ prayed for the whole Church; Cyprian that he prayed as well as redeemed, and that whoever divides unity sins."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom finds comfort for the eleven and says the prayer was answered."
+    "summary": "Chrysostom says the prayer comforts the apostles as the cause of others' salvation, reads as as far as possible for men, and makes quarrels a denial of the God of peace."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril says the prayer for the Spirit reaches all believers; Athanasius says in Us marks the distance and as means an image, not identity; Origen looks to the unity in the ages to come."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes it a safe harbour and sets unity against the ruin of the race; Gill takes the world as chiefly the reprobate, Jews and Deists, who will see the saints' concord in the latter day."
+    "summary": "Calvin calls the prayer a safe harbour, grounds faith in the apostles' writings, reads the oneness as that of Mediator and Head, and takes the world's believing as conviction without the heart; Gill makes preaching the means of faith and the unity one of likeness."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry states the limit of Christ's mediation and the order of purity before peace; Poole says Christ never prayed for reprobates and that oneness is believing."
+    "summary": "Henry says Christ appointed the Scriptures and a standing ministry and applies the oneness principally to Jews and Gentiles in one body; Poole makes preaching the means of faith and hopes for a future unity of the Spirit."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley reads the comparison as similitude and says here Christ prays for the world; Clarke says the prayer was answered to the first believers and asks why not now."
+    "summary": "Wesley reads the oneness as similitude and notes that Christ here prays for the world; Clarke finds the prayer answered in the first believers."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott, Vincent and Jamieson, Fausset and Brown read which believe; Ellicott makes the Church's union flow from each believer's union with God and calls division the Church's weakness; Jamieson, Fausset and Brown make the Spirit the bond and want a visible unity that is not mere machinery; Barnes reads a union of plan and purpose; Robertson calls strife a stumbling-block."
    }
   ],
   "debates": [
    {
-    "question": "Does Christ here pray for the world?",
+    "question": "What oneness with the Father does as we are compare?",
     "sides": [
      {
-      "position": "Yes, for the world",
+      "position": "The Son's oneness of substance, which believers share only by grace",
       "holders": [
-       "John Wesley"
+       "Augustine of Hippo",
+       "Hilary of Poitiers",
+       "Ambrose of Milan",
+       "Jerome",
+       "Athanasius"
       ]
      },
      {
-      "position": "He never prayed for reprobates",
+      "position": "Christ's oneness with the Father as Mediator and Head",
       "holders": [
-       "Matthew Poole",
-       "Matthew Henry"
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "question": "What is the world that believes, and why?",
+    "question": "Is unity the means of the world's believing?",
     "sides": [
      {
-      "position": "The believing world, which sees unity because it has believed",
+      "position": "No: the believing world is itself the all who become one",
       "holders": [
        "Augustine of Hippo"
       ]
      },
      {
-      "position": "The reprobate, convinced by the saints' concord in the latter day",
+      "position": "Yes: unity is the evidence and division the stumbling-block",
       "holders": [
-       "John Gill"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Was the prayer answered?",
-    "sides": [
-     {
-      "position": "Yes: all who believe through the apostles are one",
-      "holders": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "position": "In the first believers, not now",
-      "holders": [
-       "Adam Clarke"
+       "Hilary of Poitiers",
+       "John Chrysostom",
+       "Charles Ellicott",
+       "A.T. Robertson",
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -1193,23 +1236,28 @@
   ],
   "outliers": [
    {
-    "voice": "Augustine of Hippo",
-    "note": "Alone says unity follows believing and does not cause it."
+    "voice": "Matthew Henry",
+    "note": "Applies the oneness principally to Jews and Gentiles joined in one body."
+   },
+   {
+    "voice": "Origen",
+    "note": "Looks to the fulfilment of the unity in the ages to come."
    }
   ],
   "themes": [
    "those who believe through their word",
-   "assurance and its limit",
-   "what kind of unity",
-   "unity and the world's believing"
+   "one by grace, not by nature",
+   "in Us",
+   "unity and the world's faith",
+   "visible unity"
   ],
   "range": "20-21",
   "pericope_label": "Neither pray I for these alone, but for them also which shall believe on me through their word; that they all may be one",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1233,100 +1281,123 @@
  },
  "22": {
   "voices": [
-   "John Gill",
+   "Augustine of Hippo",
    "John Chrysostom",
+   "Cyril of Alexandria",
+   "Athanasius",
+   "Hilary of Poitiers",
+   "John Gill",
    "Matthew Poole",
    "Adam Clarke",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
    "Albert Barnes",
    "A.T. Robertson",
+   "John Wesley",
    "John Calvin",
-   "John Wesley"
+   "Matthew Henry",
+   "John Cassian",
+   "Origen",
+   "Ambrose of Milan",
+   "Jerome",
+   "Clement of Alexandria"
   ],
   "schools": [
    {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill eliminates the deity's glory, the mediatorial glory and miracles, settles on the Gospel or perhaps the fulness of grace and glory, and takes perfect in one of the completed number of the elect; Calvin makes the glory the defaced image restored and the test of discipleship the likeness of Christ."
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine takes the glory as immortality, I in them as the Mediator, and as as because; Hilary argues from glory and the sacrament against a oneness of will; Ambrose and Jerome set love and sharing by grace against the Son's by nature; Cassian sees the prayer fulfilled when God is all our love."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom includes miracles, doctrines and one soul in the glory, and says peace attracts the world more than a miracle."
+    "summary": "Chrysostom makes the glory miracles, doctrines and unity, the greatest of them, says Christ welds believers together, and reads as as far as a man can be loved."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "majority",
+    "summary": "Cyril makes the glory oneness with the Father given to Christ's flesh, finds Christ in us bodily through the Eucharist and spiritually through the Spirit, and says he received the Father's love as man for us; Athanasius says he asked glory because of us and that we are in God by the Spirit; Origen looks beyond the ages; Clement reads the emphatic Thou of the one God."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin makes the glory the image of God restored, reads as as because, and says the grafted cannot fall from God's love; Gill settles on the Gospel or the fulness of grace and glory and takes perfect in one as the completed number of the elect."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole thinks the divine nature comes nearest the glory and reads perfect in one as one body under Christ the Head."
+    "prevalence": "several",
+    "summary": "Henry says spiritual honours given alike end quarrels; Poole prefers the divine nature and reads perfect in one as the Church keeping one faith."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke rejects the miraculous reading and offers adoption, or heaven's glory; Wesley says the glory of the only begotten shines in all the sons of God."
+    "summary": "Wesley sees the glory of the only begotten in all God's sons; Clarke prefers the privilege of sonship to miracles."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott takes the glory as awaiting Christ at the Father's right hand and renders perfected unto one; Jamieson, Fausset and Brown take the glory as the indwelling Spirit and the secret of present unity; Barnes takes the glory as honour of union, the oneness as feeling and purpose, and perfection as a machine in order; Robertson distinguishes the Incarnate Word's glory from the Eternal Word's and grounds the world's knowing in Christians' love."
+    "summary": "Ellicott sees the coming glory as given and reads unto one; Jamieson, Fausset and Brown make the glory the indwelling Spirit; Barnes calls it the honour of union and urges an end to contention; Robertson calls it the glory of the Incarnate Word and the perfecting a permanent state."
    }
   ],
   "debates": [
    {
-    "question": "What is the glory which thou gavest me?",
+    "question": "What is the glory given to the disciples?",
     "sides": [
      {
-      "position": "The Gospel, or the fulness of grace and glory",
+      "position": "Immortality or future glory, already counted given",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "The divine nature in which believers share",
-      "holders": [
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "Adoption, or the heavenly glory still to come",
-      "holders": [
-       "Adam Clarke",
+       "Augustine of Hippo",
        "Charles Ellicott"
       ]
      },
      {
-      "position": "The indwelling Spirit, not the future glory",
+      "position": "Miracles, doctrines and unity",
+      "holders": [
+       "John Chrysostom"
+      ]
+     },
+     {
+      "position": "Oneness with the Father, given to Christ's flesh",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "The indwelling Spirit and present unity, not future glory",
       "holders": [
        "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Miracles, doctrines and unity of soul",
+      "position": "The Gospel, the divine nature, or sonship",
       "holders": [
-       "John Chrysostom"
+       "John Gill",
+       "Matthew Poole",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "The image of God restored",
+      "holders": [
+       "John Calvin"
       ]
      }
     ]
    },
    {
-    "question": "What is the perfection in one?",
+    "question": "How is Christ in believers?",
     "sides": [
      {
-      "position": "One body with Christ as Head, keeping unity of faith",
+      "position": "Bodily through the sacrament of his flesh, and spiritually",
       "holders": [
-       "Matthew Poole"
+       "Hilary of Poitiers",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "The completed number of the elect",
+      "position": "By the Spirit given to them",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Completeness of union, as a machine in order",
-      "holders": [
-       "Albert Barnes"
+       "Athanasius"
       ]
      }
     ]
@@ -1334,23 +1405,23 @@
   ],
   "outliers": [
    {
-    "voice": "Charles Ellicott",
-    "note": "Alone lays down a rule for reading the whole discourse."
+    "voice": "John Gill",
+    "note": "Takes perfect in one as the completed number of the elect."
    }
   ],
   "themes": [
    "the glory given",
-   "the oneness and its perfection",
-   "the image restored",
-   "how the world knows"
+   "I in them, and thou in me",
+   "made perfect in one",
+   "loved as the Son is loved"
   ],
   "range": "22-23",
   "pericope_label": "And the glory which thou gavest me I have given them... that they may be made perfect in one",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1368,57 +1439,69 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.14
+    "expansion": 0.12
    }
   }
  },
  "24": {
   "voices": [
    "John Gill",
+   "Matthew Henry",
+   "John Wesley",
+   "Jamieson, Fausset and Brown",
    "Albert Barnes",
    "John Calvin",
-   "Jamieson, Fausset and Brown",
-   "Matthew Poole",
    "Charles Ellicott",
    "A.T. Robertson",
    "Augustine of Hippo",
-   "Matthew Henry",
-   "John Wesley",
+   "Hilary of Poitiers",
+   "Matthew Poole",
    "Marvin Vincent",
-   "Chrysostom",
+   "John Chrysostom",
+   "Ambrose of Milan",
+   "Cyril of Alexandria",
+   "Cyprian of Carthage",
+   "Origen",
    "Adam Clarke",
+   "Irenaeus",
+   "Bede",
    "Cyril of Jerusalem"
   ],
   "schools": [
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill takes I will as demand and the glory beheld as the Mediator's, not the deity's; Calvin takes it as a prayer and the glory as perfect happiness glimpsed now through small chinks."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes takes I will as desire, behold as participate, and the last clause as proof of pre-existence; Jamieson, Fausset and Brown call the style majestic and warn against reducing it to a request; Ellicott locates the force in identity of will and the glory in the future glory of the divine-human nature; Robertson locates the force in identity of will and keeps the present tense of beholding; Vincent takes the neuter as the body of believers collectively."
+    "summary": "Gill takes I will as a demand by right of purchase and covenant, and the glory as the Mediator's, not the deity's; Calvin takes it as a prayer, the beholding as the perfect happiness of believers now glimpsed through small chinks, and the love as the Father's love to the Mediator in whom he loves his elect."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole takes I will as a willing or rather a prayer for the whole company of the elect, and behold as partake; Henry says the language is peculiar to Christ and the order of petitions is a rule of prayer."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says there is one will even at Gethsemane, and that behold promises sight, the glory seen being his Godhead."
+    "summary": "Henry hears language fit for him who paid for what he prayed for, a prayer that crowns grace with glory, and the glory as the brightness of heaven; Poole extends those given to the election of grace and takes beholding as being glorified."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley says he prays as a Son and not a servant; Clarke takes behold as enjoying eternal felicity."
+    "summary": "Wesley says he prays as a Son, not a servant; Clarke takes beholding as enjoying eternal felicity."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown call the style majestic and the sight the beatific vision; Barnes reads desire, beholding as participating, and the last clause as proof of pre-existence; Ellicott and Robertson find the identity of his will with the Father's; Vincent and Ellicott read that which, the believers as one whole; Ellicott takes the glory as that of the divine-human nature; Robertson keeps the present tense."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says Father and Son have one will, that with me is the point, that beholding is faith's reward, and that in Christ the Father loved us before the world; Hilary makes the Son's will one in nature with the Father's; Ambrose notes be with, not sit, and see, not have; Cyprian bids Christians rejoice at their departure; Irenaeus says Christ desired the disciples to share his glory; Bede makes the glory the Father's love."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "several",
-    "summary": "Chrysostom sets the verse in sequence after the converts and the glory; Cyril of Jerusalem presses the clause creedally as the Son's being before all ages."
+    "summary": "Chrysostom says Christ turns to the crowns laid up for them, chose behold over share, and means by He gave, He begot; Cyril of Jerusalem reads the clause as glory from eternity."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria extols the blessing of being with Christ, grants the sight to the pure in heart, takes the glory as given to him as man, and sees in the love the ancient mystery of redemption; Origen pictures the pure in heart rising through the mansions after the Son."
    }
   ],
   "debates": [
@@ -1426,9 +1509,12 @@
     "question": "Is I will a demand or a request?",
     "sides": [
      {
-      "position": "A demand, claimed as of right",
+      "position": "A demand or a claim of right",
       "holders": [
-       "John Gill"
+       "John Gill",
+       "Matthew Henry",
+       "John Wesley",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
@@ -1439,39 +1525,52 @@
       ]
      },
      {
-      "position": "Majestic, not to be reduced to a request",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "Neither tone settles it; the force lies in identity of will",
+      "position": "The expression of one will with the Father",
       "holders": [
        "Charles Ellicott",
-       "A.T. Robertson"
+       "A.T. Robertson",
+       "Augustine of Hippo",
+       "Hilary of Poitiers"
       ]
      }
     ]
    },
    {
-    "question": "What glory is beheld?",
+    "question": "What glory was given him?",
     "sides": [
      {
-      "position": "The glory of his Godhead",
+      "position": "His glory as Mediator or as man, not the glory of his deity",
       "holders": [
-       "Augustine of Hippo"
+       "John Gill",
+       "Charles Ellicott",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "His glory as Mediator, not the abstract glory of the deity",
+      "position": "The glory given in begetting him",
       "holders": [
-       "John Gill"
+       "John Chrysostom"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Is beholding sight or sharing?",
+    "sides": [
+     {
+      "position": "Sight, the reward of faith",
+      "holders": [
+       "Augustine of Hippo",
+       "John Chrysostom",
+       "Ambrose of Milan"
       ]
      },
      {
-      "position": "The future glory of the divine-human nature",
+      "position": "Participation in the glory",
       "holders": [
-       "Charles Ellicott"
+       "Albert Barnes",
+       "Matthew Poole",
+       "Irenaeus"
       ]
      }
     ]
@@ -1479,23 +1578,29 @@
   ],
   "outliers": [
    {
-    "voice": "Cyril of Jerusalem",
-    "note": "Alone presses the clause as a creed."
+    "voice": "Origen",
+    "note": "Pictures the pure in heart rising through the heavenly mansions after the Son."
+   },
+   {
+    "voice": "Bede",
+    "note": "Makes the glory the Father's love before the foundation of the world."
    }
   ],
   "themes": [
    "I will",
    "those given",
+   "with me where I am",
    "behold my glory",
-   "the glory beheld and pre-existence"
+   "the glory given",
+   "loved before the foundation of the world"
   ],
   "range": "24",
   "pericope_label": "Father, I will that they also, whom thou hast given me, be with me where I am; that they may behold my glory",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1513,53 +1618,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.06
    }
   }
  },
  "25": {
   "voices": [
-   "Charles Ellicott",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
    "John Gill",
    "John Wesley",
    "Matthew Poole",
+   "Charles Ellicott",
+   "Cyril of Alexandria",
    "Augustine of Hippo",
    "John Chrysostom",
    "John Calvin",
-   "A.T. Robertson",
+   "Clement of Alexandria",
+   "Origen",
    "Adam Clarke",
-   "Albert Barnes"
+   "Albert Barnes",
+   "John Cassian"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Ellicott ties righteous to the difficulty of seeing God and takes the closing petition as the love dwelling in them as the principle of life; Robertson recovers the concessive connective and calls the declaring perpetual; Barnes takes the declaring after Easter and calls the discourse the most tender and sublime ever pronounced."
+    "summary": "Henry ties righteous to the crown of righteousness, says ignorance of God overspreads mankind, and has Christ plead his own knowing, not theirs; Poole grounds righteous in God's rendering to every man and requires Christ in any soul claiming the love."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill grounds righteous in the divine nature and takes the love as a sense of the Father's love to the Mediator; Calvin turns the epithet into defiance and puts the closing petition as union with Christ."
+    "summary": "Gill makes righteous a ground to expect a hearing and the love a sense of the Father's love to the Mediator; Calvin hears defiance of the world, marks the order of faith and the secret revelation of the Spirit, and says God loves us as united to his Son."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley says admission of believers flows from God's justice and reads the closing petition reciprocally; Clarke names the forty days and Pentecost and sets the discourse beside the Sermon on the Mount."
+    "summary": "Wesley says the admission of believers flows from God's justice and hears the name of love; Clarke names the forty days and Pentecost and sets the discourse beside the Sermon on the Mount."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole takes righteous as matching the plea and makes the love a test of Christ being in the soul."
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Jamieson, Fausset and Brown and Robertson set righteous beside holy; Robertson takes the and as concessive and the declaring as the perpetual mission through the Spirit; Ellicott links righteous to seeing God and the love to the principle of life; Barnes dates the declaring after the resurrection and calls the discourse the most tender ever pronounced."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads righteous as the cause of the world's deserved ignorance and the declaring as a promise of sight."
+    "prevalence": "several",
+    "summary": "Augustine reads righteous as the cause of the world's deserved ignorance, the declaring as by faith now and by sight later, and the love as given to us as Christ's members; Cassian awaits the day when God is all our love."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom reads righteous as the world having no complaint against the Father."
+    "summary": "Chrysostom reads righteous as the world having no complaint against the Father, says the things of the Spirit are Christ's, and ends on love as the mother of all blessings."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says the righteous Father raised the fallen nature, takes the world as those who oppose the Gospel, and has the Son ever revealing the Father and abiding in believers through the Spirit; Clement of Alexandria and Origen cite the verse to show that the one God is righteous."
    }
   ],
   "debates": [
@@ -1567,53 +1683,56 @@
     "question": "Why righteous Father here?",
     "sides": [
      {
-      "position": "Because it grounds the appeal, whether in the difficulty of seeing God or in his justice",
+      "position": "It grounds the plea for their glory or a hearing",
       "holders": [
-       "Charles Ellicott",
+       "Matthew Henry",
        "John Gill",
        "John Wesley",
-       "Matthew Poole"
+       "Matthew Poole",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "Because the world's ignorance is deserved, being ignorance of the just",
+      "position": "The world's ignorance is deserved",
       "holders": [
        "Augustine of Hippo"
       ]
      },
      {
-      "position": "Because the world had no complaint against him",
+      "position": "The world had no complaint against him",
       "holders": [
        "John Chrysostom"
       ]
      },
      {
-      "position": "As defiance of the world",
+      "position": "It suits restoring the fallen nature",
       "holders": [
-       "John Calvin"
+       "Cyril of Alexandria"
       ]
      }
     ]
    },
    {
-    "question": "What is the future declaring?",
+    "question": "When will he declare the name?",
     "sides": [
      {
-      "position": "The forty days and Pentecost",
+      "position": "After the resurrection and at Pentecost",
       "holders": [
-       "Albert Barnes",
-       "Adam Clarke"
+       "Adam Clarke",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "A perpetual mission through the Spirit",
+      "position": "Continually, through the Spirit",
       "holders": [
        "A.T. Robertson",
-       "Charles Ellicott"
+       "Cyril of Alexandria",
+       "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "A knowing by sight to come",
+      "position": "By sight hereafter",
       "holders": [
        "Augustine of Hippo"
       ]
@@ -1624,22 +1743,28 @@
   "outliers": [
    {
     "voice": "Adam Clarke",
-    "note": "Alone sets the discourse against the Sermon on the Mount."
+    "note": "Sets the discourse beside the Sermon on the Mount."
+   },
+   {
+    "voice": "John Cassian",
+    "note": "Looks for the love's fulfilment when God shall be all our love."
    }
   ],
   "themes": [
    "righteous Father",
    "the world has not known thee",
+   "I have known thee",
    "I will declare it",
-   "the love in them"
+   "the love in them",
+   "I in them"
   ],
   "range": "25-26",
   "pericope_label": "O righteous Father, the world hath not known thee... that the love wherewith thou hast loved me may be in them, and I in them",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",

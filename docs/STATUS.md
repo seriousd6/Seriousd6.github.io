@@ -43,6 +43,8 @@
 
 > 2026-12-27 (John rewrite, full-source check: John 8 and 15 touch-up live (26 short main-commentator notes in John 8 and Scofield at 15:4 and 15:7, after N - Bible Study's coverage check); every key read against every source and graded one by one; N - theology's review applied.)
 
+> 2026-12-27 (John rewrite, full-source check: John 17 live (12 keys); every key read against every source and graded one by one; N - theology's review applied.)
+
 > 2026-12-27 (Synthesis checks: a Father found only in data/commentary/fathers (such as Ambrose, or Cyril of Alexandria on John) now counts as sourced, so he is no longer flagged UNSOURCED or refused as ungrounded at stamping.)
 
 > 2026-12-25 (Church-jab sweep of the syntheses: Joshua to Esther live (158 chapters); N - theology's review applied.)
