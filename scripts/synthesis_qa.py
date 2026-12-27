@@ -352,6 +352,15 @@ class SourceIndex:
                     parts.append(visible(json.load(open(by_ch, encoding='utf-8'))))
                 except Exception:
                     pass
+        # The Fathers in human translation (data/commentary/fathers/<book>/<ch>.json):
+        # {"n": [[name, text, ...], ...]}. A Father found only here is still sourced.
+        fathers = os.path.join(self.root, 'data/commentary/fathers', book, f'{ch}.json')
+        if os.path.exists(fathers):
+            try:
+                for row in json.load(open(fathers, encoding='utf-8')).get('n') or []:
+                    parts.append(visible(' '.join(str(x) for x in row[:2])))
+            except Exception:
+                pass
         self._cache[key] = ' '.join(parts).lower()
         return self._cache[key]
 
