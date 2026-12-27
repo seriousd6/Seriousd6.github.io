@@ -1,80 +1,103 @@
 {
  "1": {
   "voices": [
-   "Chrysostom",
    "John Chrysostom",
    "Matthew Henry",
+   "Bede",
+   "Augustine of Hippo",
    "John Gill",
-   "Jamieson, Fausset and Brown",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
+   "Cyril of Alexandria",
    "John Calvin",
-   "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
+   "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "Marvin Vincent",
-   "Matthew Poole"
+   "John Wesley",
+   "Matthew Poole",
+   "Jerome",
+   "Irenaeus",
+   "Apostolic Constitutions",
+   "Ambrose of Milan",
+   "A.T. Robertson",
+   "Hilary of Poitiers",
+   "Tertullian"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom makes the exit from the temple deliberate, calls the blindness a benefit, and holds that it is still day after the Crucifixion."
+    "summary": "Chrysostom makes the exit from the temple deliberate, calls the question mistaken, limits Deuteronomy 5:9 to certain who came out of Egypt, holds that blindness is no evil, and reads the night as the time with no faith or repentance."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria refutes both the soul's sin before birth and the punishment of innocent children, reads Exodus 34:7 as wrath held back to a fourth wicked generation, and finds Christ not dogmatizing on the works of God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine makes the man the human race born blind and insists he had contracted original sin; Bede reads the passing by as the descent from heaven; Jerome, Irenaeus, Ambrose, Hilary and Tertullian use the verses on affliction, the fashioning of man and the Son's works."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin names three errors in judging the afflicted and answers the objection that God's power shone brighter after Christ's death; Gill narrows the blind man to an emblem of God's elect."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke surveys transmigration; Wesley presses that no man can work toward his salvation once this life is ended."
+    "summary": "Calvin traces the question to transmigration, allows that God visits parents' crimes on children, and warns from Job against condemning the afflicted; Gill denies that original sin is meant and cites rabbis on sin in the womb."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry finds it Christ-like to serve those who slighted us; Poole grants that parents' sins may bring affliction on children and that some afflictions are trials, not punishments."
+    "summary": "Henry marks Christ halting in his flight to show mercy and calls others' afflictions trials; Poole holds the parental case true and the personal one not universal."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke traces the question to transmigration and infant sin in the womb; Wesley calls the supposition groundless and the night the end of working out salvation."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott reads the disciples' question as a mystery of life and the sin and woe of mankind as a chain whose links the eye cannot trace; Vincent and Jamieson, Fausset and Brown offer Jewish backgrounds other than transmigration and read as long as as whensoever, no limit on the light; Lightfoot dismantles transmigration from Josephus."
+    "summary": "Robertson, Vincent and Ellicott read we must work, and Robertson and Vincent render the light's time as whensoever; Lightfoot answers transmigration from Josephus; Ellicott sees a chain of sin and woe the eye cannot trace."
    }
   ],
   "debates": [
    {
-    "question": "Can children suffer for their parents' sins?",
+    "question": "Where did the disciples get the idea of sin before birth?",
     "sides": [
      {
-      "position": "The saying in Deuteronomy is not universal but concerns those who came out of Egypt",
+      "position": "From belief in the transmigration of souls",
       "holders": [
-       "John Chrysostom"
+       "John Calvin",
+       "Adam Clarke",
+       "Albert Barnes"
       ]
      },
      {
-      "position": "The parental case is unquestionably true, though some afflictions are trials",
+      "position": "Not from a former existence; from other Jewish notions or loose speech",
       "holders": [
-       "Matthew Poole"
+       "John Lightfoot",
+       "Jamieson, Fausset and Brown",
+       "Marvin Vincent"
       ]
      }
     ]
    },
    {
-    "question": "Does as long as I am in the world limit the light?",
+    "question": "Can children suffer for their parents’ sins?",
     "sides": [
      {
-      "position": "It is a limit, but his presence or his ministers carry the light on",
+      "position": "Yes, God visits parents’ sins on children, though not every affliction is punishment",
       "holders": [
+       "Matthew Poole",
        "John Calvin"
       ]
      },
      {
-      "position": "It is no limit: whensoever, or fidelity during his earthly career",
+      "position": "No; the threat is limited or describes delayed wrath on wicked descendants",
       "holders": [
-       "Marvin Vincent",
-       "Jamieson, Fausset and Brown"
+       "John Chrysostom",
+       "Cyril of Alexandria"
       ]
      }
     ]
@@ -82,14 +105,16 @@
   ],
   "outliers": [
    {
-    "voice": "John Gill",
-    "note": "Alone in making the blind man an emblem of God's elect, not of the whole race."
+    "voice": "Cyril of Alexandria",
+    "note": "Holds that Christ is not teaching a doctrine in naming the works of God, but turning the disciples from a question God alone can answer."
    }
   ],
   "themes": [
-   "Why the disciples asked",
-   "Affliction, sin and trial",
-   "Working while it is day",
+   "sin and suffering",
+   "transmigration and sin before birth",
+   "original sin",
+   "affliction as trial",
+   "working while it is day",
    "Christ the light of the world"
   ],
   "range": "1-5",
@@ -97,7 +122,7 @@
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -123,89 +148,102 @@
  "6": {
   "voices": [
    "John Chrysostom",
+   "Irenaeus",
+   "Charles Ellicott",
+   "John Calvin",
    "Augustine of Hippo",
+   "Ephrem the Syrian",
+   "Cyril of Alexandria",
+   "Leo the Great",
+   "Marvin Vincent",
    "John Lightfoot",
    "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
    "A.T. Robertson",
-   "John Calvin",
+   "Adam Clarke",
    "John Wesley",
+   "John Cassian",
    "Matthew Poole",
-   "Marvin Vincent",
    "John Gill",
-   "Jamieson, Fausset and Brown"
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "Ambrose of Milan"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the anointing and washing as a catechumen made ready and then enlightened."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom gives the spittle, the delay before washing, and the lack of any explanation of how sight came."
+    "summary": "Chrysostom has Christ confirm his words by deeds, use spittle so nothing is ascribed to the fountain, and send the man to Siloam to test faith, gather witnesses and honour the Law; he calls Christ the spiritual Siloam and confesses we know not the manner of the cure."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria makes Christ's body a patron of light and the washing an image of Holy Baptism."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Irenaeus sees the hand that moulded Adam; Augustine reads spittle and clay as the Word made flesh and the anointed man as a catechumen baptized in Christ; Ambrose sees the figure of Baptism; Leo divides the manhood's and the Godhead's parts; Cassian and Ephrem stress divine power supplying what was lacking."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin makes the sending to Siloam a trial of faith; Gill thinks the clay may have been chosen, not forced, and may be an emblem of the Gospel's eye salve, and doubts that Christ himself gave the gloss on the name."
+    "summary": "Calvin sets aside the allegory of dust and spittle and praises faith on a bare word; Gill makes the clay an emblem of the Gospel and the interpretation of Siloam the Evangelist's."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the man was tried in obedience and in his regard to tradition; Poole calls the allegories uncertain and thinks spittle was used for want of water."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke doubts any medical tendency and holds that God works in his own way; Wesley presses that the treatment might almost have blinded a man who could see."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole calls the allegories uncertain, thinks spittle was used because there was no water, and takes Siloam for an old name given in thanks for God's mercy."
+    "summary": "Clarke finds no medical tendency and doubts a Shiloh allusion; Wesley says the clay might almost blind a seeing man and takes Siloam as a type of the Sent."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson cites Dods against any virtue in the clay while Ellicott lets the means be means; Jamieson, Fausset and Brown call the actions not incongruous yet useless to the cure; Vincent adds the magical use of spittle and reports Milligan and Moulton on the Messiah in the name; Barnes withdraws his own identification of Siloam with Shiloh."
+    "summary": "Ellicott and Vincent document saliva as remedy and charm; Lightfoot distinguishes Siloah from Shelah and notes the sabbath ban; Barnes withdraws the Shiloh link and sees a deliberate breach of the rabbinic sabbath; Robertson adds the kneading."
    }
   ],
   "debates": [
    {
-    "question": "Why was spittle used?",
+    "question": "Did the clay and spittle have any part in the cure?",
     "sides": [
      {
-      "position": "Because he had no water at hand",
-      "holders": [
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "By Christ's choice, perhaps, or for want of water",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "So that nothing be ascribed to a fountain",
-      "holders": [
-       "John Chrysostom"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Did the clay and spittle contribute to the cure?",
-    "sides": [
-     {
-      "position": "Yes, as an ordinary prescription through which the Divine was manifested",
+      "position": "An ordinary remedy blessed beyond its power",
       "holders": [
        "Charles Ellicott"
       ]
      },
      {
-      "position": "No, it would be absurd to think so",
+      "position": "No part; the means were contrary to the end",
       "holders": [
+       "Adam Clarke",
+       "John Wesley",
+       "John Cassian"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Does the name Sent point to the Messiah?",
+    "sides": [
+     {
+      "position": "Yes, the name bears witness to the Sent One",
+      "holders": [
+       "Marvin Vincent",
        "Jamieson, Fausset and Brown",
-       "A.T. Robertson"
+       "John Wesley",
+       "John Chrysostom"
+      ]
+     },
+     {
+      "position": "It marks the pool or the brook; the Shiloh link is unsound",
+      "holders": [
+       "John Lightfoot",
+       "Adam Clarke",
+       "Albert Barnes",
+       "Matthew Poole"
       ]
      }
     ]
@@ -214,21 +252,23 @@
   "outliers": [
    {
     "voice": "Albert Barnes",
-    "note": "Withdraws in print the identification of Siloam with Shiloh that he had published in his own first edition."
+    "note": "Withdraws the Shiloh connection he had printed in his own first edition."
    }
   ],
   "themes": [
-   "Clay and spittle",
-   "Healing on the sabbath",
-   "A trial of faith",
-   "The meaning of Siloam"
+   "clay and creation",
+   "spittle as remedy and charm",
+   "the sabbath rules",
+   "faith on a bare word",
+   "Siloam, Sent",
+   "washing and baptism"
   ],
   "range": "6-7",
   "pericope_label": "He made clay of the spittle: go, wash in the pool of Siloam",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -247,98 +287,81 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.08
+    "expansion": 0.07
    }
   }
  },
  "8": {
   "voices": [
-   "Chrysostom",
-   "John Chrysostom",
-   "Augustine",
-   "John Lightfoot",
-   "Matthew Henry",
-   "Adam Clarke",
    "Charles Ellicott",
+   "Adam Clarke",
+   "John Gill",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "John Lightfoot",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Chrysostom",
    "John Calvin",
-   "John Gill"
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
+   "Matthew Poole",
+   "John Wesley",
+   "Bede"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says the opened eyes had altered his look and hears gratitude in I am he; he makes the man one anointed but not yet seeing."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom turns the poverty into an argument, marks the exactness of the man's account, explains how he knew Christ's voice, and gives the withdrawal one reason."
+    "summary": "Chrysostom marvels that Christ healed a man of no mark, praises the man's courage and exactness in telling only what he felt and heard, and explains Christ's withdrawal as avoiding glory and suspicion."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria explains the neighbours' doubt by the greatness of the wonder, and thinks the man took Jesus for a holy man."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine hears gratitude in I am he, calls the man a herald of grace, and likens him to one anointed but not yet seeing; Bede makes him the catechumen not yet washed."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin observes that impiety obscures God's works, yet the doubting drew a fuller testimony from the man; Gill compares the neighbours' doubts to relatives' remarks on a convert and the man's frankness to the open confession of the called, and thinks Christ's withdrawal may have had two causes."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke calls the man's account simple and artless, noting he says clay was made and not that it was made of spittle."
+    "summary": "Calvin says impiety obscures God's works yet the doubts strengthened the testimony; Gill compares the neighbours' talk to talk about a convert."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Henry reads the beggar's fame as providence, finds a lesson in his posture, makes reporting mercies a duty, and sets out three motives behind the question where is he."
+    "prevalence": "several",
+    "summary": "Henry sees Providence in healing a known beggar, a duty to tell God's favours, and grace whose hand is unseen; Poole notes the curiosity natural to men."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke calls the account simple and artless and the questioners minded to deliver Jesus to the Sanhedrin; Wesley thinks the man knew nothing of Jesus before."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott corrects the text to he was a beggar and finds in the scene the form of an eyewitness narrative; Robertson notes his regular pitch; Lightfoot gives the beggars' formulas, which were offers rather than requests."
+    "summary": "Ellicott, Vincent and Robertson prefer the reading beggar and note the customary tenses, Robertson adding that the man had never seen before; Lightfoot gives the beggars' formulas; Barnes thinks imposture impossible."
    }
   ],
-  "debates": [
-   {
-    "question": "Why did Christ withdraw immediately after the cure?",
-    "sides": [
-     {
-      "position": "So that no suspicion might attach to the miracle",
-      "holders": [
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "Perhaps because of the Jews, perhaps to avoid applause, perhaps both",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "So that in the work of grace we see the change and not the hand",
-      "holders": [
-       "Matthew Henry"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [
-   {
-    "voice": "John Lightfoot",
-    "note": "Records the beggars' own formulas, which were offers of merit rather than requests."
-   }
-  ],
+  "debates": [],
+  "outliers": [],
   "themes": [
-   "A beggar known to all",
-   "The neighbours' doubts",
-   "An eyewitness account",
-   "Where is he"
+   "a known beggar",
+   "the neighbours divided",
+   "I am he",
+   "an exact and artless account",
+   "where is he?",
+   "anointed but not yet seeing"
   ],
   "range": "8-12",
   "pericope_label": "Is not this he that sat and begged? A man that is called Jesus made clay",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -357,107 +380,134 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.09
    }
   }
  },
  "13": {
   "voices": [
-   "John Chrysostom",
-   "Matthew Henry",
    "John Lightfoot",
+   "John Gill",
+   "Matthew Henry",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "Albert Barnes",
    "John Calvin",
-   "Adam Clarke",
+   "Albert Barnes",
+   "Cyril of Alexandria",
+   "A.T. Robertson",
    "Matthew Poole",
-   "John Gill"
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Adam Clarke"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom notes that they pass over the miracle, that division may be good, and that the defenders argued weakly and the rulers divided later than the people."
+    "summary": "Chrysostom marks the man's firmness, finds the defenders weak because they thought Christ a man, calls their split a good disagreement, and assigns the question of verse 17 to the seceding party."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the man was brought to seal the charge with his own voice, hears him refuse to hide the truth, and sees him honour his healer above the cavil."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the Lord broke the sabbath without guilt, the sabbath being a shadow, and that his accusers kept it carnally and profaned it spiritually."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says they argue only the law and that miracles alone do not prove a mission, since Satan counterfeits them, as the Vespasian story shows; Gill doubts the man yet took Jesus for the expected prophet or the Messiah."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke holds that magicians might do apparent wonders but nothing really good."
+    "summary": "Calvin holds that Christ chose the day on purpose, will not call the argument from miracles conclusive, and calls the man's boldness another miracle; Gill takes the Pharisees as the Sanhedrin and the defenders as Nicodemus and Joseph."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry gives three reasons for healing on the sabbath, and Poole a fourth; Poole sees God's wisdom in the division among the rulers and reads he is a prophet as a plea against the sabbath charge."
+    "summary": "Henry gives three reasons for healing on the sabbath, including a weekly sabbath kept but not ceremonially, and judges the principle true but misapplied; Poole calls the principle true but misapplied and sees God divide Christ's enemies."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke holds that impostors can do nothing really good and that a prophet might dispense with the sabbath."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott names the two offences against the sabbath and identifies the better party with Nicodemus, Joseph and perhaps Gamaliel; Robertson recognises Nicodemus's old argument; Barnes calls the man's answer a noble confession and cites the silence of Celsus, Porphyry and Julian; Lightfoot explains that John's Pharisees generally mean the Sanhedrin."
+    "summary": "Lightfoot reads the Pharisees as the Sanhedrin and Ellicott as a standing body of leading Pharisees; Ellicott lists the sabbath offences and hears an unwilling witness; Robertson recognises Nicodemus's argument; Barnes cites Celsus, Porphyry and Julian."
    }
   ],
   "debates": [
    {
-    "question": "What does He is a prophet mean as the man's answer?",
+    "question": "Who are the Pharisees before whom he is brought?",
     "sides": [
      {
-      "position": "A noble confession of faith, however partial",
+      "position": "The Sanhedrin",
       "holders": [
-       "Albert Barnes",
-       "John Chrysostom"
+       "John Lightfoot",
+       "John Gill",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "A plea that a prophet's command warrants breaking the sabbath, with no sign yet that he took Jesus for the expected prophet",
+      "position": "Not the Sanhedrin, which did not sit on the sabbath, but a body of leading Pharisees",
       "holders": [
-       "Matthew Poole",
-       "John Gill"
+       "Charles Ellicott"
       ]
      }
     ]
    },
    {
-    "question": "Was the better party among the rulers truly better?",
+    "question": "Does a miracle prove the worker is from God?",
     "sides": [
      {
-      "position": "It included Nicodemus, Joseph and perhaps Gamaliel",
+      "position": "Not conclusively, since God lets Satan deceive unbelievers by false miracles",
       "holders": [
-       "Charles Ellicott",
-       "A.T. Robertson"
+       "John Calvin"
       ]
      },
      {
-      "position": "Its defenders argued weakly, resting on miracles alone, and divided later than the people",
+      "position": "Yes for works of real good, which no impostor can do",
       "holders": [
-       "John Chrysostom"
+       "Adam Clarke",
+       "Albert Barnes"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Did Christ break the sabbath?",
+    "sides": [
+     {
+      "position": "He broke it without guilt, the sabbath being a shadow",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "He kept it according to God’s command, not their traditions",
+      "holders": [
+       "Matthew Henry",
+       "Matthew Poole"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "John Calvin",
-    "note": "Alone cites Suetonius on Vespasian and the blind man at Alexandria to show that miracles do not prove a mission by themselves."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Why the sabbath was chosen",
-   "A divided council",
-   "Do miracles prove a mission",
-   "He is a prophet"
+   "the Pharisees and the Sanhedrin",
+   "the sabbath charge",
+   "a firm witness",
+   "the council divided",
+   "miracles and true prophets",
+   "he is a prophet"
   ],
   "range": "13-17",
   "pericope_label": "It was the sabbath day when Jesus made the clay: he is a prophet",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -482,108 +532,117 @@
  },
  "18": {
   "voices": [
-   "Chrysostom",
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
    "John Calvin",
+   "Charles Ellicott",
    "Marvin Vincent",
-   "John Gill",
+   "A.T. Robertson",
    "Matthew Poole",
-   "Jamieson, Fausset and Brown"
+   "John Gill",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Adam Clarke",
+   "Albert Barnes",
+   "Theophylact",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "Alcuin",
+   "Jamieson, Fausset and Brown",
+   "John Lightfoot",
+   "Ambrose of Milan"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine glosses the referral wittily and says those cast out of the synagogue were taken in by Christ."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom sees truth strengthened by the snares laid for it, protests the insinuation against the parents, and asks what gratitude conceals through fear; Theophylact gives the intended dilemma and contrasts the parents with their son."
    },
    {
-    "school": "eastern-antiochene",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Chrysostom says truth is strengthened by the snares laid against it and condemns the parents' concealment from fear."
+    "summary": "Cyril of Alexandria says the rulers set aside many witnesses against the law, that he is of age exposes their incredulity, and that poverty made the parents timid."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine paraphrases the parents' reply and answers the ban, they cast out but Christ received; Alcuin says the parents spoke from fear; Ambrose notes the parents were at least asked."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin holds their unbelief voluntary; Gill ascribes to the Jews a suspicion of collusion and says the Cherem struck terror into the parents, though it did not bar them from worship."
+    "summary": "Calvin takes the Jews as the rulers, calls their blindness voluntary and the parents' caution cowardice, and calls excommunication an ancient discipline to be restored; Gill sees suspected collusion, a Sanhedrin decree, and the cherem without exclusion from worship."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry reproves the parents' cowardice and the fear of man, while Poole defends their answer as prudent."
+    "summary": "Henry holds the parents bound in gratitude and warns that the fear of man brings a snare; Poole defends their answer as prudential, since they did not see the miracle."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke gives thirty as mature age, and holds that only the lesser excommunication was meant."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott says fear was meant to draw a denial; Robertson calls the questions shrewd and the parents' two admissions fatal to the denial; Barnes takes the heavier excommunication to be what silenced them, while Vincent thinks the lighter, thirty-day penalty more likely; Jamieson, Fausset and Brown say the parents prevaricated."
+    "summary": "Robertson calls the questions shrewd and the parents within their rights; Ellicott and Vincent identify the hostile leaders and date the severer bans later; Barnes describes two grades of excommunication; Lightfoot inclines to a cutting off from the whole congregation."
    }
   ],
   "debates": [
    {
-    "question": "Were the parents to blame for their caution?",
+    "question": "Were the parents to blame?",
     "sides": [
      {
-      "position": "Yes: gratitude should have made them speak",
+      "position": "Yes: they concealed through fear what gratitude should have told",
       "holders": [
-       "Chrysostom",
-       "Matthew Henry"
-      ]
-     },
-     {
-      "position": "Partly: they escaped two questions ingeniously but prevaricated on the third",
-      "holders": [
+       "John Chrysostom",
+       "John Calvin",
+       "Matthew Henry",
        "Jamieson, Fausset and Brown"
       ]
      },
      {
-      "position": "No: it was prudence, and they were not witnesses of the miracle",
+      "position": "No: they were not eyewitnesses and answered prudently",
       "holders": [
-       "Matthew Poole"
+       "Matthew Poole",
+       "A.T. Robertson"
       ]
      }
     ]
    },
    {
-    "question": "What penalty did the parents fear?",
+    "question": "Which excommunication did the parents fear?",
     "sides": [
      {
-      "position": "The heavy and perpetual Cherem",
+      "position": "The greater, perpetual and with curses",
       "holders": [
        "Albert Barnes",
        "John Gill"
       ]
      },
      {
-      "position": "Probably thirty days' separation, the severer forms being later",
+      "position": "The lesser, or a separation for about thirty days",
       "holders": [
+       "Adam Clarke",
        "Marvin Vincent"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Albert Barnes",
-    "note": "Alone sets out the two grades of excommunication with their particular penalties and names the second as the cause of the parents' silence."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "A self-defeating inquiry",
-   "The parents' answer",
-   "Prudence or cowardice",
-   "Fear of excommunication"
+   "the rulers’ unbelief",
+   "three questions in one",
+   "he is of age",
+   "fear and gratitude",
+   "put out of the synagogue"
   ],
   "range": "18-23",
   "pericope_label": "They called the parents: he is of age, ask him, for they feared the Jews",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -608,133 +667,129 @@
  },
  "24": {
   "voices": [
-   "Chrysostom",
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "Alcuin",
-   "Matthew Henry",
    "Albert Barnes",
    "Adam Clarke",
    "Charles Ellicott",
    "A.T. Robertson",
    "John Calvin",
-   "John Gill",
    "Marvin Vincent",
+   "John Gill",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Matthew Poole",
+   "Alcuin",
    "Jamieson, Fausset and Brown",
-   "Matthew Poole"
+   "John Lightfoot",
+   "Ambrose of Milan",
+   "John Wesley"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine says denying the benefit is blasphemy and refuses to hear the abuse as a curse; Alcuin says he answered so as neither to invite calumny nor to conceal the truth."
-   },
-   {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom takes the formula as a ploy meaning confess that this man has wrought nothing, calls the reply judgment not fear, and says truth ennobles whom it takes up."
+    "summary": "Chrysostom calls the formula a pretence of piety meaning that Christ wrought nothing, says the man was not afraid but let the fact speak, and hears in his question a man who counts himself a disciple."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria finds arrogance in their We know, hears the man refuse to slander his Benefactor, and says Moses had foretold the Prophet they disown."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says denying the benefit is blasphemy and wishes the curse on himself; Alcuin says the man would neither invite calumny nor hide the truth; Ambrose calls their curse a blessing."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin exposes the double move and the perjuries that follow; Gill reports the oath view but prefers a demand to ascribe the glory to God alone, and thinks the disciple retort a snare."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke joins the adjuration reading."
+    "summary": "Calvin reads an oath demanding servile obedience and calls the Law without Christ a dead body; Gill gives both senses of the formula and says they knew Christ's parents but not his divine sonship."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry makes the man's one certainty the pattern of testimony; Poole thinks the man's question ironical and that the Pharisees did know Jesus' human origin."
+    "summary": "Henry finds no disputing against experience and a harmony between Christ and Moses; Poole judges their good words by their bad end and their reviling by its design."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads an oath with their own words put in the man's mouth and Moses' disciples as the Pharisees' title; Wesley takes whence of Christ's power and authority."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson take the formula as an adjuration, Ellicott adding that the common reading is impossible; Vincent and Jamieson, Fausset and Brown read in it a demand to deny the cure to Jesus and keen irony in the man's reply."
+    "summary": "Barnes, Ellicott and Robertson read an adjuration and Vincent also an appeal to credit God; Jamieson, Fausset and Brown and Robertson hear irony; Lightfoot hears an earnest wish and with Clarke ties Moses' disciples to the Pharisees."
    }
   ],
   "debates": [
    {
-    "question": "Is give God the glory only an adjuration?",
+    "question": "What does Give God the praise mean?",
     "sides": [
      {
-      "position": "Yes, the words Joshua used to Achan",
+      "position": "An adjuration to confess the truth, as Joshua to Achan",
       "holders": [
        "Albert Barnes",
+       "Adam Clarke",
        "Charles Ellicott",
        "A.T. Robertson",
-       "John Calvin",
-       "Adam Clarke"
+       "John Calvin"
       ]
      },
      {
-      "position": "No: it also asks him to ascribe the cure to God and not to Jesus",
+      "position": "Also or instead a demand to credit God and not Jesus",
       "holders": [
        "Marvin Vincent",
        "John Gill",
-       "Jamieson, Fausset and Brown",
+       "Matthew Henry",
        "John Chrysostom"
       ]
      }
     ]
    },
    {
-    "question": "Does the man suspend judgment on whether Jesus is a sinner?",
+    "question": "Was Will ye also be his disciples ironical?",
     "sides": [
      {
-      "position": "He does, ironically or by judgment, to press the fact harder",
+      "position": "Ironical",
       "holders": [
-       "John Calvin",
-       "Albert Barnes",
-       "Chrysostom"
-      ]
-     },
-     {
-      "position": "He insinuates no doubt, only speaks to what he knows",
-      "holders": [
+       "Charles Ellicott",
+       "A.T. Robertson",
+       "Matthew Poole",
        "Jamieson, Fausset and Brown"
       ]
-     }
-    ]
-   },
-   {
-    "question": "Did the Pharisees know whence Jesus was?",
-    "sides": [
+     },
      {
-      "position": "They knew his human origin but not his divine mission",
+      "position": "Spoken by one who counts himself a disciple already",
       "holders": [
-       "Matthew Poole"
+       "Augustine of Hippo",
+       "John Chrysostom",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "They were wrong even about his country and birthplace",
+      "position": "An earnest wish that they would be his disciples",
       "holders": [
-       "John Gill"
+       "John Lightfoot"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Alcuin",
-    "note": "Alone compares the repeated questioning to hounds following the scent and notes they ask how his eyes were opened, not how he came to see."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Give God the praise",
-   "One thing I know",
-   "Will ye also be his disciples",
-   "We know not whence he is"
+   "give God the praise",
+   "one thing I know",
+   "will ye also be his disciples",
+   "Moses' disciples",
+   "whence he is"
   ],
   "range": "24-29",
   "pericope_label": "Give God the praise: one thing I know, that, whereas I was blind, now I see",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -759,78 +814,88 @@
  },
  "30": {
   "voices": [
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "Albert Barnes",
-   "Adam Clarke",
    "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
+   "Adam Clarke",
    "John Wesley",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "John Calvin",
+   "Augustine of Hippo",
    "Matthew Poole",
+   "Theophylact",
    "John Gill",
+   "Albert Barnes",
+   "Cyprian of Carthage",
+   "Athanasius",
+   "Jamieson, Fausset and Brown",
+   "Bede",
    "Marvin Vincent",
-   "Jamieson, Fausset and Brown"
+   "A.T. Robertson",
+   "John Lightfoot"
   ],
   "schools": [
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says the man speaks as one only anointed, since God hears even sinners, and notes the ingratitude of expelling the man they had made their teacher."
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says the miracle shows Christ to be God, has the man hold the Pharisees to their own maxim, and calls their reproach contrary to reason; Theophylact reads the maxim of miracles, not of prayer."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says they believed him only while they hoped for a denial and turns the expulsion into a promise."
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria finds two signs of the Christ in the retort, says the man still thought Christ only a prophet, and that he ranked him above Moses without saying so; Athanasius says none born blind had ever regained sight before."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says God hears even sinners, as the publican shows, and that the man had not yet washed the face of his heart; against the Donatists he holds sacraments valid from wicked ministers, where Cyprian had cited the verse against lapsed priests; Bede says the great disdain to learn from inferiors."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says it is the uniform doctrine of Scripture that God hears none but those who call on him in truth; Gill says God hears every penitent and that the man meant notorious sinners and impostors, and holds the casting out to be the Cherem."
+    "summary": "Calvin calls the maxim the uniform doctrine of Scripture and the casting out an excommunication; Gill says every penitent is heard, Christ is greater than Moses, and the ban was the cherem."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls unbelief amid the means of knowledge a marvel; Poole limits the maxim to the power of miracles, notes the man thought Christ worked by prayer as a man, and reads a judicial excommunication."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke takes sinners to mean heathen, and with Barnes reports Cheselden; Wesley limits the saying to the impenitent and calls the man a confessor."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole holds that God is under no covenant to hear sinners but may out of goodness, restricts the axiom to the power of working miracles, and notes the man still thought Christ only a prophet."
+    "summary": "Clarke takes sinners as heathens and reports Cheselden; Wesley limits the maxim to the impenitent and calls the man a confessor."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott lays the man's argument out as a syllogism and warns that the premise has been lifted from its context; Robertson finds the conclusion inevitable; Barnes hedges the premise; Vincent says cast out means only from the room, while Jamieson, Fausset and Brown say judicially as well."
+    "summary": "Ellicott sets out the syllogism and with Vincent and Robertson holds the man was driven from their presence, not formally banned; Barnes reads impostors and an uninspired opinion; Lightfoot calls him the first confessor; Jamieson, Fausset and Brown see a tacit admission of his birth blindness."
    }
   ],
   "debates": [
    {
-    "question": "In what sense does God not hear sinners?",
+    "question": "Is it true that God hears not sinners?",
     "sides": [
      {
-      "position": "As Scripture uniformly teaches, God hears none but those who call upon him in truth",
+      "position": "Yes, the uniform doctrine of Scripture, of those who do not call on him in truth",
       "holders": [
        "John Calvin"
       ]
      },
      {
-      "position": "God does hear sinners, as the publican shows; the man spoke as one only anointed",
+      "position": "True only of impostors, the impenitent, or the power of miracles",
+      "holders": [
+       "John Gill",
+       "Albert Barnes",
+       "John Wesley",
+       "Matthew Poole",
+       "Theophylact",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "Not true: God hears even sinners, as the publican shows",
       "holders": [
        "Augustine of Hippo"
-      ]
-     },
-     {
-      "position": "He hears penitents; the saying concerns notorious sinners and miracles in confirmation of their words",
-      "holders": [
-       "Matthew Poole",
-       "John Gill"
-      ]
-     },
-     {
-      "position": "It is the opinion of an uninspired man, with no bearing on prayers for salvation",
-      "holders": [
-       "Albert Barnes"
       ]
      }
     ]
@@ -839,40 +904,41 @@
     "question": "What was the casting out?",
     "sides": [
      {
-      "position": "Only a putting out of the room",
+      "position": "Driving him from their presence, not a formal ban",
       "holders": [
-       "Marvin Vincent"
+       "Marvin Vincent",
+       "A.T. Robertson",
+       "Charles Ellicott"
       ]
      },
      {
-      "position": "A judicial excommunication",
+      "position": "Excommunication",
       "holders": [
+       "John Calvin",
        "Matthew Poole",
-       "John Gill",
-       "Jamieson, Fausset and Brown"
+       "Albert Barnes",
+       "John Wesley",
+       "John Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Charles Ellicott",
-    "note": "Answers the modern objection in advance: surgery's present skill is beside the question unless human skill could do it under the same conditions and by the same means."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "A formal argument from the miracle",
-   "Does God hear sinners",
-   "Never heard since the world began",
-   "Born in sins and cast out"
+   "a marvellous thing",
+   "God heareth not sinners",
+   "never heard since the world began",
+   "born in sins",
+   "cast out",
+   "the first confessor"
   ],
   "range": "30-34",
   "pericope_label": "Since the world began was it not heard that any man opened the eyes of one born blind",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -898,100 +964,117 @@
  "35": {
   "voices": [
    "John Chrysostom",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "Matthew Poole",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
    "John Gill",
+   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "Hilary of Poitiers",
+   "Albert Barnes",
+   "Adam Clarke",
    "Marvin Vincent",
-   "Jamieson, Fausset and Brown"
+   "Charles Ellicott",
+   "John Wesley",
+   "Theophylact",
+   "Bede"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says the Lord of the Temple found him on purpose, hears a longing soul in the reply, notes the reserved self-disclosure and the deed added to the word; Theophylact warns against dividing the one Person."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Chrysostom makes the finding deliberate and the counter-question the speech of a longing mind; Theophylact hears a reminder of the cure and warns against Nestorius."
+    "summary": "Cyril of Alexandria says Christ heard without report, that faith is on God Incarnate, that the double answer guards the one Son, and that the man worshipped him as God."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the Lord receives whom they expel and the man now owns the Son of God; Hilary presses Son of God against those who confess Christ and deny the Son; Bede makes the prostration an example of prayer."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin calls the man's faith a very small and cold portion, a beginning; Gill holds that he believed in a Messiah to come, and that readiness to believe was no natural disposition but implanted by grace."
+    "summary": "Calvin takes Son of God as the Messiah and calls the faith reached small and cold, a beginning, the worship more than to a prophet; Gill says Christ sought him and the readiness to believe was implanted grace, the worship due to God only."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry makes it a rule that Christ observes every faithful testimony and sees in the man's question a picture of doubting believers; Poole holds that miracles confirm faith and do not work it, and that the worship was divine adoration."
+    "summary": "Henry says persecutors cannot exclude good men from communion with Christ and that worshipping Jesus owned him God; Poole holds that miracles confirm faith and do not work it, and the worship divine adoration."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke takes Son of God as the Messiah and the worship as owning Christ's divinity; Wesley finds some faith already in the question and admires a teachable temper."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes, Ellicott and Robertson hold that Lord here means no more than Sir; Vincent notes the critical texts read Son of man and finds a confident yes expected by the form of the question; Jamieson, Fausset and Brown think the faith and worship were probably supreme but not fully understood."
+    "summary": "Vincent reports and Robertson favours the reading Son of man and Ellicott defends Son of God; Barnes, Ellicott and Robertson take Lord as Sir; Ellicott and Robertson say John uses the verb only of divine worship; Jamieson, Fausset and Brown think the faith probably supreme though not fully understood."
    }
   ],
   "debates": [
    {
-    "question": "How much did the man believe when he worshipped?",
+    "question": "How much did the man understand when he worshipped?",
     "sides": [
      {
-      "position": "Divine adoration, as the preceding confession shows",
+      "position": "He worshipped Christ as God",
       "holders": [
+       "Matthew Henry",
        "Matthew Poole",
-       "Matthew Henry"
+       "John Gill",
+       "Cyril of Alexandria",
+       "Adam Clarke",
+       "Augustine of Hippo"
       ]
      },
      {
-      "position": "Probably supreme faith, though without full understanding",
+      "position": "More than to a prophet, but not yet knowing Christ as God in the flesh",
       "holders": [
+       "John Calvin",
        "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "Only a very small and cold beginning of faith",
-      "holders": [
-       "John Calvin"
       ]
      }
     ]
    },
    {
-    "question": "Was he an unbeliever before Christ found him?",
+    "question": "Son of God or Son of man in verse 35?",
     "sides": [
      {
-      "position": "An unbeliever, miracles confirming faith but not working it",
+      "position": "Son of man",
       "holders": [
-       "Matthew Poole"
+       "A.T. Robertson"
       ]
      },
      {
-      "position": "He believed in a Messiah to come, but knew not that he had come",
+      "position": "Son of God",
       "holders": [
-       "John Gill"
+       "Charles Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [
-   {
-    "voice": "Marvin Vincent",
-    "note": "Alone reports that the best critical texts read Son of man, not Son of God, in this verse."
-   }
-  ],
+  "outliers": [],
   "themes": [
-   "Christ seeks out the man",
-   "Who is he, Lord",
-   "Where faith comes from",
-   "Thou hast both seen him",
-   "I believe, and worshipped"
+   "found by Christ",
+   "the Son of God",
+   "who is he, Lord",
+   "thou hast seen him",
+   "Lord, I believe",
+   "worship"
   ],
   "range": "35-38",
   "pericope_label": "Dost thou believe on the Son of God? Lord, I believe. And he worshipped him",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1016,73 +1099,101 @@
  },
  "39": {
   "voices": [
-   "John Chrysostom",
-   "Matthew Henry",
    "Albert Barnes",
-   "Charles Ellicott",
    "Matthew Poole",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Calvin",
+   "John Chrysostom",
+   "Origen",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
+   "John Wesley",
    "John Gill",
-   "Jamieson, Fausset and Brown"
+   "Theophylact"
   ],
   "schools": [
    {
     "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says those who condemned Christ were condemned, finds two sights and two blindnesses, and says the Pharisees were ashamed only of bodily blindness; Theophylact makes ignorance a lighter offence."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says Christ came to illumine all and obstinacy turned his coming into judgment, that the Pharisees hoped to charge him with reviling a ruler, and that he says ye say, not ye see; Origen distinguishes the eye of the mind from the eye of sense."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Chrysostom distinguishes twofold sight and blindness, calls the judgment a greater punishment on those who condemned Christ, and says the Pharisees followed him superficially."
+    "summary": "Augustine calls the judgment a present discerning, not the last judgment, and reads the answer as a call to own blindness and seek the physician."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill makes judgment the fulfilment of God's purpose or a judicial blinding, compares it to the sun's different effects, and says the Pharisees' sin was the unpardonable sin against the Holy Ghost."
+    "prevalence": "several",
+    "summary": "Calvin calls it a secret judgment that includes illumination, the blindness the fault of men yet a righteous vengeance of God, and the disease curable once felt; Gill gives God's purpose and decree or judicial blindness and calls their sin the sin against the Holy Ghost."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole reads judgment as Christ's spiritual government and puts the blinding in the Pharisees' own sore eyes; Henry applies the saying to nations and persons and calls self-sufficiency the greatest hindrance to salvation."
+    "summary": "Poole reads Christ's spiritual government and places the blinding in their own sore eyes and God's judgment; Henry hears a libel on the great and calls self-sufficiency the chief hindrance to salvation."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads the just judgment of God and sin remaining as unpardoned; Wesley speaks of a just judicial blindness and of invincible ignorance."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes reads judgment as an effect and not a design; Ellicott takes it for the sentence that follows the act and both phrases from the speakers' viewpoint; Jamieson, Fausset and Brown say the Pharisees have wilfully shut their eyes and so are judicially incapable of the truth."
+    "summary": "Barnes reads an effect, not a design; Vincent, Ellicott and Robertson take the word as the result of judging; Ellicott reads both clauses from the speakers' viewpoint; Jamieson, Fausset and Brown speak of judicial blindness; Robertson calls their sin hopeless."
    }
   ],
   "debates": [
    {
-    "question": "Who is responsible for the blindness?",
+    "question": "Is the blinding Christ's purpose or only the effect of his coming?",
     "sides": [
      {
-      "position": "Their own sore eyes, and God's judicial giving up",
+      "position": "An effect, not a design, from the fault of men",
       "holders": [
+       "Albert Barnes",
+       "John Calvin",
+       "Cyril of Alexandria",
        "Matthew Poole"
       ]
      },
      {
-      "position": "God's decree or judicial blindness, as the sun hardens clay",
+      "position": "Part of God's purpose, or a judicial blindness",
       "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "Their wilful shutting of their eyes first",
-      "holders": [
-       "Jamieson, Fausset and Brown"
+       "John Gill",
+       "A.T. Robertson",
+       "Jamieson, Fausset and Brown",
+       "John Wesley"
       ]
      }
     ]
    },
    {
-    "question": "Would ignorance have excused them?",
+    "question": "Would their ignorance have been no sin?",
     "sides": [
      {
-      "position": "Invincible ignorance would have excused though not justified",
+      "position": "Owned blindness would be curable and pardoned",
       "holders": [
-       "Matthew Henry"
+       "Augustine of Hippo",
+       "John Calvin"
       ]
      },
      {
-      "position": "Ignorance would still be sin, though less than wilful blindness",
+      "position": "Ignorance would still be sin, but lighter",
       "holders": [
-       "Matthew Poole"
+       "Matthew Poole",
+       "John Chrysostom",
+       "Theophylact",
+       "Matthew Henry"
       ]
      }
     ]
@@ -1091,21 +1202,22 @@
   "outliers": [
    {
     "voice": "John Gill",
-    "note": "Alone calls the Pharisees' sin the unpardonable sin against the Holy Ghost."
+    "note": "holds that the Pharisees' sin was the sin against the Holy Ghost, never forgiven."
    }
   ],
   "themes": [
-   "Judgment and its meaning",
-   "Seeing and blindness",
-   "Wounded rank",
-   "Self-sufficiency and sin"
+   "for judgment I am come",
+   "they which see not might see",
+   "judicial blindness",
+   "are we blind also",
+   "your sin remaineth"
   ],
   "range": "39-41",
   "pericope_label": "For judgment I am come into this world: if ye were blind, ye should have no sin",
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
