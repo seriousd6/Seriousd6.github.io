@@ -16,7 +16,8 @@ What it reads as a reference (book, then chapter and verse):
     from it ("Rom. 8:28, 30; 9:1").
 Short book tokens that are also English words (So, Is, Am, De, Re, Ob, Mi, He, Ac ...) link only when
 capitalised and followed straight by an Arabic chapter:verse, so "so 2:3" and "Is iii. 4" never link.
-With --latin (the Church Fathers), "1 Kings".."4 Kings" are read as 1 Samuel..2 Kings (Vulgate naming).
+With --latin (the Church Fathers), "3/4 Kings" and "1-4 Reg." are read the Vulgate way (1 Samuel..2 Kings),
+and Psalms 9-147 are left unlinked (Greek/Latin numbering runs one behind).
 
 Every link it makes is checked: the chapter and verse must exist in the BSB ("Ps. 151:1" is refused).
 It never writes inside an existing link or inside a tag, so running it twice changes nothing.
@@ -101,7 +102,9 @@ for base, forms in NUMBERED.items():
 LATIN = {}
 for num, target in (('1', '1 Samuel'), ('2', '2 Samuel'), ('3', '1 Kings'), ('4', '2 Kings')):
     for w in NUMWORD[num]:
-        for f in ('Kings', 'Kgs', 'Ki', 'Kin', 'Reg', 'Regum'):
+        # English translators of the Fathers mostly write "1 Kings" for our 1 Kings: only "3/4 Kings"
+        # and the Latin "Reg." forms are read the Vulgate way.
+        for f in (('Kings', 'Kgs', 'Ki', 'Kin', 'Reg', 'Regum') if num in ('3', '4') else ('Reg', 'Regum')):
             LATIN[f'{w} {f}'] = target
             if w.isdigit():
                 LATIN[f'{w}{f}'] = target
@@ -184,6 +187,8 @@ def link_text(text, latin=False, stats=None):
         ch, chkind = _chapter(m.group('ch'))
         if ch is None:
             continue
+        if latin and name == 'Psalms' and 9 <= ch <= 147:
+            continue                                      # Fathers often number Psalms 9-147 as the Greek/Latin do (one behind): leave them
         sep = m.group('sep')[0]
         if chkind == 'roman':
             if m.group('ch').isupper() and not m.group('dot') and kind != 'name':
@@ -315,7 +320,10 @@ CASES = [
 ]
 LATIN_CASES = [
     ('3 Kings 8:27', '<a class="ref" data-ref="1 Kings 8:27">3 Kings 8:27</a>'),
-    ('1 Kings 16:7', '<a class="ref" data-ref="1 Samuel 16:7">1 Kings 16:7</a>'),
+    ('1 Kings 19:10', '<a class="ref" data-ref="1 Kings 19:10">1 Kings 19:10</a>'),
+    ('1 Reg. 16:7', '<a class="ref" data-ref="1 Samuel 16:7">1 Reg. 16:7</a>'),
+    ('Ps. xiii. 1', 'Ps. xiii. 1'),
+    ('Ps. ii. 7', '<a class="ref" data-ref="Psalms 2:7">Ps. ii. 7</a>'),
 ]
 
 def selftest():
