@@ -38,7 +38,7 @@
 | 7 | Judges | OT | 21 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 21 chapters |
 | 8 | Ruth | OT | 4 | ✅ 2026-12-27 N - Bible Study, Sonnet helper; N - theology read all 4 chapters |
 | 9 | 1 Samuel | OT | 31 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 31 chapters |
-| 10 | 2 Samuel | OT | 24 | ⬜ |
+| 10 | 2 Samuel | OT | 24 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 24 chapters |
 | 11 | 1 Kings | OT | 22 | ⬜ |
 | 12 | 2 Kings | OT | 25 | ⬜ |
 | 13 | 1 Chronicles | OT | 29 | ⬜ |
