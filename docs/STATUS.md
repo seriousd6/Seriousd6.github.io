@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-27 (Refs and concepts, A3 rc-11 and rc-12 (B - Reader): last 27 Tier 3 Biblepedia articles and 27 aliases; A3 finished (221 new articles, all three tiers). Next: B3 datasets, then B4, B5 and A4.)
 > 2026-12-27 (Refs and concepts, A3 rc-10 (B - Reader): 20 Tier 3 Biblepedia articles (creeds, confessions, councils, texts) and 22 aliases (194 new articles in all). Next: Tier 3 doctrines, churches and Fathers.)
 > 2026-12-27 (Refs and concepts, A3 rc-09 (B - Reader): 14 more Biblepedia articles and 13 aliases; Tier 2 finished (174 new articles in all). Next: Tier 3.)
 > 2026-12-27 (Refs and concepts, A3 rc-08 (B - Reader): 20 more Biblepedia articles (Four Horsemen to Song of Moses; N - theology read) and 27 aliases; 160 new articles so far)

@@ -214,7 +214,7 @@ Add a check to `scripts/validate-data.py`. It counts the plain references in eac
 2. **B2 (linker and tests) and B4 (runtime aliases).** One or two sessions. Script work; model use is light.
 3. **A2, the cleaned list.** One session, then David picks the tiers.
 4. **B3, dataset by dataset.** The lexicons and dictionaries can go first, because they don't wait on B - Reader. The catena goes once B - Reader's refresh is complete. One commit per dataset.
-5. **A3, new articles.** In batches, when the usage limits allow.
+5. **A3, new articles.** In batches, when the usage limits allow. Done 2026-12-27: 221 articles in rc-01..rc-12, all three tiers, each read by N - theology.
 6. **B5 and A4.** Once B3 and A3 are done.
 
 ## Decisions for David
