@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-27 (Refs and concepts, A3 rc-07 (B - Reader): 20 more Biblepedia articles (I Am Sayings to Respect of Persons; doctrine list finished; N - theology read) and 23 aliases; 140 new articles so far)
 > 2026-12-27 (Refs and concepts, A3 rc-06 (B - Reader): 20 more Biblepedia articles (Suffering Servant to Farewell Discourse; N - theology read) and 25 aliases; 120 new articles so far)
 > 2026-12-27 (Refs and concepts, A3 rc-05 (B - Reader): 20 more Biblepedia articles (Day of Pentecost to Author and Finisher; N - theology read) and 30 aliases; 100 new articles so far)
 > 2026-12-27 (Refs and concepts, A3 rc-04 (B - Reader): 20 more Biblepedia articles (Little Horn to Fullness of the Gentiles; N - theology read) and 37 aliases; 80 new articles so far)
