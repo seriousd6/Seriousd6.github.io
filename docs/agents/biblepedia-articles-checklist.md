@@ -19,8 +19,8 @@ Guide: [biblepedia-articles.md](biblepedia-articles.md). One line per piece: pic
       site search has a Biblepedia section and follows other names, 3,732 encyclopedia entries link back, source sections
       repaired (`scripts/repair-biblepedia-source-ids.py`), Nave's and Torrey's topic views
 - [x] The first 23 article diagrams (2026-12-20/21); the work moved to B - Visuals on 2026-12-21
-- [x] Refs and concepts, A3 (B - Reader, 2026-12-27): 160 new articles in `rc-01`..`rc-08` (Tier 1 complete, Tier 2 under way),
-      each read by N - theology; ~305 aliases from the sorted list and the new articles; the list and tiers are in
+- [x] Refs and concepts, A3 (B - Reader, 2026-12-27): 174 new articles in `rc-01`..`rc-09` (Tiers 1 and 2 complete),
+      each read by N - theology; ~318 aliases from the sorted list and the new articles; the list and tiers are in
       [../plans/refs-and-concepts-tiers.md](../plans/refs-and-concepts-tiers.md)
 
 ## Next (nothing scheduled; each waits on David or B - Mgr)
