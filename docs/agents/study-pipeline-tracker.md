@@ -35,7 +35,7 @@
 | 4 | Numbers | OT | 36 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 36 chapters |
 | 5 | Deuteronomy | OT | 34 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 34 chapters |
 | 6 | Joshua | OT | 24 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 24 chapters |
-| 7 | Judges | OT | 21 | ⬜ |
+| 7 | Judges | OT | 21 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 21 chapters |
 | 8 | Ruth | OT | 4 | ⬜ |
 | 9 | 1 Samuel | OT | 31 | ⬜ |
 | 10 | 2 Samuel | OT | 24 | ⬜ |
