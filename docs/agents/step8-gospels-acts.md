@@ -100,7 +100,8 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   text never takes a side. Most voices are Protestant, so the Fathers' and the older churches' readings
   need fair room where the voices give them.
 - When a voice attacks another church ("popish", "Romish", "the Papists"), cut the jab; never answer it
-  (N - theology, 2026-12-23). If a reply was added only to answer a jab, cut both. A seat sets out the
+  (N - theology, 2026-12-23). Refined by the church-jab sweep terms (2026-12-25), below: an argued case
+  against a church's actual teaching may stay, named neutrally, with an accurate answer. If a reply was added only to answer a jab, cut both. A seat sets out the
   churches' views; it does not stage "X answers Y". A voice's argued reading stays, in its own words,
   without naming a church. Where a seat's only church sentence answered a jab, recast it as the seat with
   every side set out (as at Galatians 1:6, 2026-12-24). Synthesis written before this rule still has about
@@ -138,6 +139,53 @@ of your own about what the churches hold; doctrinal doubts with the passage and 
   rapture, 1 Thessalonians 4:17; Antichrist, 2 Thessalonians 2:3 (the Pope as Peter's successor is
   Catechism 882; the Antichrist 675-676); punishment of the impenitent, 2 Thessalonians 1:9; sharing in
   the divine nature, 2 Peter 1:4.
+- Church-jab sweep terms (N - theology, 2026-12-25; applied to every synthesis book):
+  1. An argued identification of the papacy as the man of sin, Antichrist or Babylon stays, attributed, in
+     plain words, with the Catholic answer (Catechism 675-676) and the seat pointer. A bare aside is a jab:
+     cut it. Never recast a voice's identification into a softer reading he did not hold.
+  2. Plain history naming a pope stays, in neutral words. "Papist", "Popish", "Romish", "Romanist" and
+     "Popery" never appear in our text ("Romish" becomes "Catholic" inside a kept claim).
+  3. A voice arguing against a church's actual official teaching may name it neutrally, with an accurate
+     answer. Use the unnamed form when the account is a caricature, the name only mocks, or the clause is
+     an aside. When in doubt, unnamed.
+  4. Remove `<strong>` tags, ",." and "v.N" (write "verse N").
+  5. Contempt for any party (Socinian, Arminian, Anabaptist, Jesuit, "fanatics", and so on) is cut. Neutral
+     heresy names for doctrines argued against ("Arians", "Pelagius") are fine.
+- When a named Catholic answer is added (N - theology, 2026-12-27, John 19-21; matches the John rulings
+  at 1:42, 4:22, 6:52, 10:16, 11:41): add "Catholic teaching holds/answers ... (Catechism N)" only when
+  BOTH (a) a voice argues against a specific Catholic doctrine and (b) no voice in the key already states
+  the Catholic side. If Fathers in the key carry that side, the seat pointer is enough. Do not reopen
+  earlier uses on this ground; they were ruled book by book.
+- Pointers follow argument, not mention (N - theology, John rewrite, 2026-12-27):
+  - A pointer needs a named voice who argues the point. A bare statement, an assumption (Calvin assuming
+    election), an exhortation, a passing remark, one remark from one voice, or a figure or typology (the
+    Fathers reading a washing as baptism) earns none; the readings themselves stay.
+  - Two topics argued in one key may share one sentence: "The historic churches' teaching on election is
+    set out at Ephesians 1:4, and on the extent of the atonement at 1 Timothy 2:5." Use each seat's
+    established wording (Israel: "Israel and the Church", Jeremiah 31:31).
+  - A voice's own words stay even on a disputed doctrine (Augustine arguing the Spirit proceeds from the
+    Son). What is out is a one-sided sentence in our voice. The procession is stated once in our voice per
+    book, with both sides (John 1:32, repeated at 15:26 as the seat verse itself):
+    "Orthodox teaching holds that the Spirit proceeds from the Father alone, confessing the Creed of
+    Constantinople without the later addition 'and the Son'; Catholic teaching and most Protestants
+    confess that he proceeds from the Father and the Son, and Catholic teaching receives the Greek 'from
+    the Father through the Son' as the same faith (Catechism 246-248)."
+- Agreed claims in our voice: "All agree / All read X" only when every voice in the key does; otherwise
+  "The churches confess ... (NT ground)" for doctrine, or name the voices. An uncited "the churches agree"
+  sentence gets (a) a New Testament ground, (b) is exempt as a seat closer after named positions, or
+  (c) is attributed or cut. Lead-in lists name only the voices the paragraph shows doing the thing; never
+  "the commentators" as a collective subject.
+- Labels are ours, not the voices': never mark a voice "outlier". Attribute it; where a reading was later
+  condemned, add plain history (Origen's pre-existent human nature: "a view ... the Second Council of
+  Constantinople (553) rejected").
+- A line filed at a verse must be tied to that verse in the source; if the source does not tie it there,
+  drop it (Hippolytus at John 10:34, 17:22).
+- Rule E (later additions in the text): an inspired editorial note (Moses' successor, Ezra, the closing
+  note of John 21) is reported positively and attributed, with the Pentateuch pointer (Exodus 24:4) where
+  it concerns authorship. A claim that words were added by a scribe or editor ("added to explain", "came
+  from Luke 4:30", "copyist's slip", doubting a psalm's title) is conjecture against the received text:
+  cut it. Variant readings reported positively (which manuscripts lack the words) stay; Qere/Ketiv
+  readings are the received text.
 - Groups that approve what Scripture calls sin are never shown as a Christian option.
 - Never present a voice's private speculation as the church's teaching. Never suggest a Gospel is in
   error or that Jesus was mistaken; give the voices' harmonies.
