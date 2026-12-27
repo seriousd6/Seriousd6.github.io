@@ -1,56 +1,75 @@
 {
  "1": {
   "voices": [
-   "Augustine",
-   "Augustine of Hippo",
-   "John Chrysostom",
-   "Chrysostom",
-   "John Calvin",
-   "Matthew Henry",
-   "Albert Barnes",
-   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
-   "Matthew Poole"
+   "Adam Clarke",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine argues that Christ's example could not hold Peter without the strength the Spirit gives, and that the love of God shed in the heart keeps a man from stumbling."
+    "summary": "Augustine argues that example and warning could not hold Peter without the strength the Spirit gives, and that love shed abroad by the Spirit keeps a man from stumbling."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom finds the offence in seeing many disbelieve and in being ill-treated, and recalls the Jews' agreement to expel confessors."
+    "summary": "Chrysostom finds the stumbling in seeing many disbelieve and in being ill-treated."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria thinks Christ withheld a harder word lest they despair, and urged readiness, since the unexpected shakes even a stable mind."
    },
    {
     "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin holds that forewarning supplies arms beforehand, and that the word is spoken to us as well."
+    "prevalence": "several",
+    "summary": "Calvin says Christ arms his followers beforehand, so that failure is their own indolence; Gill sees his tender care to remove every occasion of stumbling."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Henry says Christ told the worst so that they might count the cost; Poole widens offence to affliction, apostasy and slackness of duty."
+    "summary": "Henry says Christ told them the worst that they might count the cost; Poole widens offence to affliction, apostasy and slackness of duty."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke reads stumbling as falling away from the faith over an unseen obstacle."
    },
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Robertson read offence as stumbling or apostasy; Ellicott ties it to the world's hatred just described."
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson and Barnes read the word as made to stumble or to apostatize; Ellicott and Jamieson, Fausset and Brown refer these things to the warnings and the Spirit's witness just given; Barnes adds that God gives helps beforehand to keep his people."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Thinks Christ held back a harder prediction, that even the Comforter's marvels would be refused, to spare them despair."
+   }
+  ],
   "themes": [
-   "forewarning against stumbling",
-   "how wide offence goes",
+   "made to stumble",
+   "forewarned is forearmed",
+   "counting the cost",
    "example is not enough without the Spirit",
-   "persecution foretold"
+   "means and helps given beforehand"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -69,75 +88,105 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.06
+    "expansion": 0.08
    }
   }
  },
  "2": {
   "voices": [
+   "A.T. Robertson",
+   "John Chrysostom",
    "John Gill",
    "John Lightfoot",
-   "A.T. Robertson",
-   "John Calvin",
-   "Adam Clarke",
-   "Marvin Vincent",
-   "Albert Barnes",
    "Matthew Poole",
+   "Matthew Henry",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Marvin Vincent",
+   "Adam Clarke",
+   "Cyril of Alexandria",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Charles Ellicott"
+   "Cyprian of Carthage"
   ],
   "schools": [
    {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine finds comfort in the threat, since the expelled would gather so many that expulsion would not suffice, and calls the killers' zeal not according to knowledge; Cyprian counts the verse among the testimonies to martyrdom and a warning not to wonder at persecution."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom recalls the agreement already made to expel confessors and paraphrases the killing as sought like an act pious and pleasing to God."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria finds the prophecy fulfilled in Stephen, slain under a show of zeal, and in the vow against Paul."
+   },
+   {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill measures the expulsion as the greater ban and limits the killing to zealots acting like Phinehas; Calvin finds it a heavy trial to be banished as wicked from the assembly of the godly."
+    "summary": "Calvin says the banished remain within the kingdom of God and that persecutors cloak cruelty with zeal; Gill measures the expulsion as the greater ban and takes the killing of zealots imitating Phinehas."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry sees the swords of censure and of civil power and says pretended zeal never consecrates villany; Poole extends the latter clause to all who do the same to the world's end; Lightfoot reads a casting out from the whole congregation."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says excommunication stripped them of goods and fellowship; Wesley is thankful that killing for opinion is now generally past."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole tentatively widens the prophecy to later persecutions and to all who kill the godly thinking it service."
+    "summary": "Clarke cites the vow against Paul; Wesley gives thanks that killing for opinion is no longer generally counted service."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Lightfoot read the expulsion as outcasting from the whole congregation; Ellicott hears the technical word for sacrifice; Vincent reads the hour as ordained for a divine purpose."
+    "summary": "Robertson and Vincent read the hour as coming for a divine purpose; Ellicott and Jamieson, Fausset and Brown hear the language of sacrificial worship, with Saul of Tarsus as the example; Barnes says zeal against supposed heretics is no evidence of piety."
    }
   ],
   "debates": [
    {
-    "question": "Is the killing confined to Jewish zealots?",
+    "question": "Who were the killers?",
     "sides": [
      {
-      "position": "Gill takes it of murders by zealots like Phinehas's followers, not of judicial execution",
+      "position": "Self-appointed zealots acting without judicial authority, as with Stephen",
       "holders": [
        "John Gill"
       ]
      },
      {
-      "position": "Poole tentatively extends it to later persecutions and to all who kill the godly",
+      "position": "Persecutors who took the apostles for blasphemers, as with Stephen and the vow against Paul",
       "holders": [
-       "Matthew Poole"
+       "Albert Barnes",
+       "Adam Clarke",
+       "Cyril of Alexandria",
+       "Augustine of Hippo"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the 'but' as hiding comfort: the expelled would gather so many in Christ's name that expulsion would not suffice."
+   }
+  ],
   "themes": [
    "put out of the synagogue",
-   "killing taken for worship",
-   "persecution dressed as piety",
-   "who the killers are"
+   "the hour ordained",
+   "murder mistaken for worship",
+   "zeal not according to knowledge",
+   "martyrdom foretold"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -156,26 +205,52 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.21
    }
   }
  },
  "3": {
   "voices": [
    "A.T. Robertson",
+   "Albert Barnes",
+   "Marvin Vincent",
    "Charles Ellicott",
    "Adam Clarke",
    "John Wesley",
+   "Matthew Henry",
    "Matthew Poole",
    "John Gill",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
    "John Calvin",
-   "John Chrysostom"
+   "John Chrysostom",
+   "Cyprian of Carthage"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott name ignorance of God revealed in Christ as the cause, so that men think exclusion of the saints is service."
+    "summary": "Augustine says they know neither the Father nor the Son they think they serve, and that the words were added as consolation; Cyprian quotes the verse to steady believers under persecution."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom reads the verse as consolation: suffering for Christ and the Father is comfort enough."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria makes the ignorance an ignorance of the consubstantial Trinity, since an attack on the Son and his messengers mounts up to the Father."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin and Gill hold that the ignorance does not lessen guilt; Calvin makes the verse a ground for despising blind fury, and Gill calls the ignorance wilful yet within reach of mercy."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Christ rules by truth and love, not fire and sword, and that only the worst of men will be their enemies; Poole warns that the baptized who stay ignorant of God are tempted to persecute."
    },
    {
     "school": "wesleyan-arminian",
@@ -183,33 +258,28 @@
     "summary": "Clarke and Wesley call ignorance of God's goodness the root of all religious persecution."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says the principle applies to baptized professors who remain ignorant of God."
-   },
-   {
-    "school": "reformed",
+    "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Calvin and Gill hold the ignorance does not lessen guilt, yet Gill says it leaves them within the reach of mercy."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom reads the verse as consolation: suffering for Christ and the Father is comfort enough."
+    "summary": "Robertson and Barnes refer back to John 15:21; Ellicott says the ignorance is of God revealed in Christ, the Father who wills not the death of a sinner; Vincent omits unto you."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Cyril of Alexandria",
+    "note": "Reads the ignorance as ignorance of the consubstantial Trinity."
+   }
+  ],
   "themes": [
    "root of persecution",
-   "ignorance of the Father and Son",
+   "ignorance of the Father and the Son",
    "wilful yet within reach of mercy",
-   "knowing God in Christ"
+   "consolation for the persecuted"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -228,48 +298,63 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.43
+    "expansion": 0.66
    }
   }
  },
  "4": {
   "voices": [
-   "John Chrysostom",
-   "Augustine of Hippo",
-   "John Gill",
-   "Jamieson, Fausset and Brown",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
+   "Marvin Vincent",
    "A.T. Robertson",
+   "John Gill",
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Matthew Henry",
    "John Calvin",
+   "Cyprian of Carthage",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
    "John Wesley"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
+    "school": "latin-fathers",
     "prevalence": "several",
-    "summary": "Barnes, Robertson and Ellicott say the forewarning is for remembrance, proof of his foreknowledge and support for faith; Jamieson, Fausset and Brown note an earlier saying in Luke 6:22."
+    "summary": "Augustine calls their hour a midnight that could not darken faith, and takes the thing unsaid at the beginning to be the Spirit's coming, needless while Christ's presence comforted them; Cyprian cites the verse as the Lord's training for the warfare of persecution."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says Christ had foretold trials in Matthew 10 but not that killing them would be counted service to God, and withheld it out of regard for their despondency."
+    "summary": "Chrysostom says no deceiver foretells what would repel, that the storm blew on Christ while he was with them, and that he had not before said their death would be counted service to God."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Augustine says what was withheld was the coming of the Spirit, because Christ's presence was then their comfort."
+    "summary": "Cyril of Alexandria argues that foreknowledge proves Christ God and blunts suffering, and that silence suited the beginning while speech suited his going."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin treats the teaching as doctrine for use; Gill says Christ had spoken earlier but not so fully."
+    "summary": "Calvin calls the teaching doctrine for practice and says the Master spared the weak disciples; Gill says Christ had spoken of troubles but not so fully, nor so largely of the Comforter."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the warning lightens trouble and refers the thing unsaid to the promise of another comforter; Poole says the fulfilment proves him God and that he taught as they could bear."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley say he spared them the pointed warning while he was present to bear the shock."
+    "summary": "Clarke and Wesley say he spared them a pointed warning while he was present to bear the shock."
+   },
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Vincent, Robertson, Ellicott, Barnes and Jamieson, Fausset and Brown read the forewarning as support for faith, grant earlier warnings, and say they were not so full or plain; Ellicott says the disciples must now stand in the foreground."
    }
   ],
   "debates": [
@@ -277,17 +362,22 @@
     "question": "What had Christ not said at the beginning?",
     "sides": [
      {
-      "position": "The persecutions, or their full severity, spoken of only now",
+      "position": "The persecutions in their full extent, or that killing them would be counted service to God",
       "holders": [
        "John Chrysostom",
+       "John Gill",
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown",
        "Adam Clarke",
-       "John Wesley"
+       "Charles Ellicott",
+       "Matthew Poole"
       ]
      },
      {
-      "position": "The coming of the Spirit, since his presence was their comfort",
+      "position": "The coming of the Spirit as Comforter and witness",
       "holders": [
-       "Augustine of Hippo"
+       "Augustine of Hippo",
+       "Matthew Henry"
       ]
      }
     ]
@@ -295,15 +385,15 @@
   ],
   "outliers": [],
   "themes": [
-   "that ye may remember",
-   "forewarning fortifies",
+   "forewarned is forearmed",
+   "foreknowledge as proof of deity",
    "what was withheld at the beginning",
-   "doctrine for use"
+   "Christ bore the brunt while present"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -322,38 +412,51 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.09
+    "expansion": 0.12
    }
   }
  },
  "5": {
   "voices": [
-   "Chrysostom",
-   "Augustine",
-   "John Gill",
+   "Charles Ellicott",
+   "John Calvin",
+   "Matthew Henry",
+   "Matthew Poole",
    "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Gill",
    "Adam Clarke",
    "A.T. Robertson",
-   "John Calvin",
    "John Wesley",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown"
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says the disciples, overcome by sorrow, are blamed and corrected."
-   },
-   {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine says the Spirit would reprove the whole world, and reads the complaint as a departure that answers their question for good."
+    "summary": "Augustine reads the words as a promise that Christ would go in such a way, seen ascending in a cloud, that none would need to ask."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom calls despondency a tyranny that struck the questioning disciples dumb, and says it comforted them that Christ knew their grief."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says Christ sympathises with a grief born of love and with their ill-timed silence about the reason for his going."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin finds consolation behind the reproof, since Christ in heaven guards their salvation; Gill says Peter had asked only about a place, and that the clause seems to belong to the previous verse."
+    "summary": "Calvin finds consolation in Christ's going to the Father's right hand and reproves attachment to his visible presence; Gill says Peter had asked only about a place and joins the first clause to the previous verse."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Christ departed voluntarily and bears with slow learners; Poole says some asked cursorily but none seriously."
    },
    {
     "school": "wesleyan-arminian",
@@ -361,14 +464,9 @@
     "summary": "Clarke reconciles the earlier questions with this verse by their sorrow; Wesley says none asks at the most seasonable moment."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says some asked cursorily but none seriously."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Barnes say grief turned their thoughts on themselves; Jamieson, Fausset and Brown say his going would bring the world's hatred upon them."
+    "prevalence": "majority",
+    "summary": "Ellicott says love would have made his return their joy; Robertson and Barnes say grief turned their thoughts on themselves; Jamieson, Fausset and Brown say his going would bring the world's hatred on them as his representatives."
    }
   ],
   "debates": [
@@ -376,34 +474,43 @@
     "question": "Had the disciples really asked where he was going?",
     "sides": [
      {
-      "position": "Peter and Thomas had asked and been answered, but now grief stops them",
+      "position": "They had asked and been answered, but sorrow now silenced them",
       "holders": [
        "Adam Clarke",
-       "A.T. Robertson"
+       "A.T. Robertson",
+       "John Wesley",
+       "John Chrysostom"
       ]
      },
      {
-      "position": "The earlier questions were cursory or mistaken about a mere place, so none had asked in earnest",
+      "position": "They had asked only cursorily or about a place, never seriously about his going to the Father",
       "holders": [
        "John Gill",
        "Matthew Poole",
-       "Jamieson, Fausset and Brown"
+       "Jamieson, Fausset and Brown",
+       "John Calvin",
+       "Charles Ellicott"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the words as a promise that the ascension would leave no need to ask."
+   }
+  ],
   "themes": [
-   "none asketh whither goest thou",
-   "gentle reproof",
-   "grief stifling inquiry",
-   "comfort in his going"
+   "going to the Father",
+   "sorrow silencing inquiry",
+   "attachment to his visible presence",
+   "the ascension seen"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -422,7 +529,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.16
+    "expansion": 0.2
    }
   }
  },
@@ -430,39 +537,64 @@
   "voices": [
    "A.T. Robertson",
    "Charles Ellicott",
+   "Matthew Poole",
    "Jamieson, Fausset and Brown",
    "John Gill",
-   "Augustine of Hippo"
+   "Matthew Henry",
+   "John Calvin",
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott read the perfect tense as a grief that leaves no room for thought of Christ's glory; Jamieson, Fausset and Brown see paralysis to be roused."
+    "summary": "Robertson reads the perfect tense as a grief that cannot see its way on without Jesus; Ellicott says it left no room for thoughts of him or his glory; Jamieson, Fausset and Brown say it paralyzed them."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says their thoughts were taken up with themselves; Henry blames dwelling on the dark side of the cloud and too great an affection to this present life."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill says sorrow for his absence engrossed their thoughts so that none asked where he was going; Calvin faults a grief that did not lift their eyes higher."
    },
    {
     "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Augustine traces the grief to their lack of the inward comfort the Spirit would give."
+    "summary": "Augustine says they feared losing their outward sight of Christ, though the inward sight the Spirit would give was superior."
    },
    {
-    "school": "reformed",
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Gill lists the causes, chiefly the loss of Christ's bodily presence."
+    "summary": "Chrysostom says their staying, before the Spirit was given, proved their love for Christ."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says they longed to be ever with him, though he left them only in bodily presence."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Chrysostom",
+    "note": "Sees in their sorrow without the Spirit a touchstone that proved their love."
+   }
+  ],
   "themes": [
    "sorrow filled your heart",
    "grief that paralyses",
-   "loss of his presence",
-   "grief to be lifted"
+   "the outward and the inward sight",
+   "love of the present life"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -481,377 +613,84 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.46
    }
   }
  },
  "7": {
   "voices": [
-   "John Chrysostom",
-   "A.T. Robertson",
    "Charles Ellicott",
-   "Matthew Poole",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Gill",
-   "Marvin Vincent",
    "John Calvin",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Marvin Vincent",
+   "Jamieson, Fausset and Brown",
    "John Wesley",
-   "Matthew Henry"
+   "Adam Clarke",
+   "Matthew Poole",
+   "John Gill",
+   "Matthew Henry",
+   "Albert Barnes",
+   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Gregory the Great",
+   "Irenaeus",
+   "Hilary of Poitiers"
   ],
   "schools": [
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom calls the truth a hard one for their good, and sees the Spirit's dignity in the master departing that the servant might come."
-   },
-   {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Ellicott and Barnes read the departure as atonement, ascent and the sending of the Spirit to all believers; Vincent separates the two Greek verbs."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke says by God's order the Spirit cannot come unless Christ first die; Wesley says it is expedient for Comforter, Son and Father."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole says it was expedient for them and, though unstated, for Christ himself; Henry sets the promise of the Spirit beside the old promise of the Messiah."
+    "prevalence": "majority",
+    "summary": "Ellicott says humanity had to ascend before the Spirit could be sent; Barnes gives reasons from the atonement and the Spirit's presence everywhere; Vincent separates the two verbs; Robertson says the Spirit was not yet at work as Paraclete; Jamieson, Fausset and Brown answer Keble's question with yes."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says Christ almost swears it to wean us from drawing him down; Gill says without his death the Spirit would have nothing to apply."
+    "summary": "Calvin says Christ swears to it to wean carnal minds from drawing him down; Gill says without his death the Spirit would have no blood to sprinkle."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole makes the Spirit the fruit of Christ's death; Henry says the ambassador extraordinary is recalled before the resident envoy comes."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says by God's order the Spirit cannot come unless Christ first die; Wesley reads the verse as an outline of the chapter."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says they could not receive the Spirit while they knew Christ after the flesh; Gregory the Great says the body was withdrawn to lead them to the unseen; Hilary says faith would be illumined by the Spirit. Irenaeus says the Comforter joins us to God."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the curse had first to be removed, and sees the Spirit's honour in the master departing that the servant might come."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says Christ ascended as firstfruits and our renewal comes only by partaking of the Spirit."
    }
   ],
   "debates": [],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "John Wesley",
+    "note": "Reads expedient as an outline of the chapter: the Comforter, Christ and the Father."
+   }
+  ],
   "themes": [
    "expedient that I go",
    "the Comforter sent",
-   "departure as gain",
-   "weaning from the flesh"
+   "the order of redemption",
+   "withdrawing of sight"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.06
-   }
-  }
- },
- "8": {
-  "voices": [
-   "Augustine of Hippo",
-   "John Gill",
-   "John Lightfoot",
-   "Albert Barnes",
-   "Adam Clarke",
-   "Charles Ellicott",
-   "A.T. Robertson",
-   "John Calvin",
-   "John Wesley",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown",
-   "Marvin Vincent",
-   "John Chrysostom"
-  ],
-  "schools": [
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says Christ had already reproved on each count, and that the Spirit now does it through the apostles, whose fear is cast out by love."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says to convince is to cut off excuses and show unpardonable guilt."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the gift is praised by its effect, subduing the world; Gill takes the world chiefly of the Jews."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke says the demonstration comes first to Jews, then Gentiles; Wesley marks the Spirit's twofold office to world and to believers."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole separates convincing the mind from bowing the will, and prefers 'Advocate' to 'Comforter'."
-   },
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes, Robertson and Ellicott read the verb as convict or convince by proof; Vincent reads 'concerning' as conviction of ignorance; Lightfoot sees Pentecost as proof of the Messiah; Jamieson, Fausset and Brown refuse to restrict the verb."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does the Spirit's conviction achieve?",
-    "sides": [
-     {
-      "position": "It condemns, cutting off every excuse",
-      "holders": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "position": "It convinces the mind, and for some also bows the will",
-      "holders": [
-       "Matthew Poole"
-      ]
-     }
-    ]
-   },
-   {
-    "question": "Who is meant by the world?",
-    "sides": [
-     {
-      "position": "Chiefly the Jews who rejected Christ",
-      "holders": [
-       "John Gill"
-      ]
-     },
-     {
-      "position": "All people, not only the wicked",
-      "holders": [
-       "Matthew Poole"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the Spirit convicts the world",
-   "sin, righteousness, judgment",
-   "convince or convict",
-   "Pentecost"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.1
-   }
-  }
- },
- "9": {
-  "voices": [
-   "Albert Barnes",
-   "John Wesley",
-   "Charles Ellicott",
-   "Matthew Poole",
-   "Jamieson, Fausset and Brown",
-   "John Gill",
-   "Adam Clarke",
-   "A.T. Robertson",
-   "John Calvin"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes calls rejecting Christ the sin of chief magnitude; Ellicott says sin in general, with unbelief its cause; Robertson says it exposes pride of intellectual superiority."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke ties it to the Messiah's rejection despite prophesied miracles; Wesley calls unbelief the confluence of all sins."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole tentatively takes sin in general, unbelief being the great instance."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says conviction begins the spiritual life by showing our guilt; Gill applies it first to the Jews' rejection charged at Pentecost."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the sin convicted unbelief itself, or sin in general rooted in unbelief?",
-    "sides": [
-     {
-      "position": "Unbelief is the chief sin",
-      "holders": [
-       "Albert Barnes",
-       "John Wesley"
-      ]
-     },
-     {
-      "position": "Sin in general, with unbelief the cause or great instance",
-      "holders": [
-       "Charles Ellicott",
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "Unbelief is the root, and conviction of it intensifies the sense of all other sins",
-      "holders": [
-       "Jamieson, Fausset and Brown"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "conviction of sin",
-   "because they believe not",
-   "unbelief the root",
-   "beginning of spiritual life"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.26
-   }
-  }
- },
- "10": {
-  "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Wesley",
-   "Jamieson, Fausset and Brown",
-   "John Chrysostom",
-   "Charles Ellicott",
-   "Matthew Poole",
-   "John Gill",
-   "John Lightfoot",
-   "John Calvin",
-   "A.T. Robertson"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes, Ellicott and Jamieson, Fausset and Brown read Christ's own innocence proved by his exaltation; Lightfoot allows both personal and justifying righteousness; Robertson says without Christ men lose the sense of righteousness."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke and Wesley say his going to the Father proves his holiness and refutes the charge of imposture."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole reports that the best interpreters take it of righteousness communicated in justification."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says conviction of sin must precede hunger for righteousness; Gill holds both Christ's personal righteousness and the mediatorial righteousness imputed to believers."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says his going to stay with the Father removes the charge that he is a sinner."
-   }
-  ],
-  "debates": [
-   {
-    "question": "Is the righteousness Christ's own innocence or righteousness given to believers?",
-    "sides": [
-     {
-      "position": "His own innocence, vindicated by the Father's exalting him",
-      "holders": [
-       "Albert Barnes",
-       "Adam Clarke",
-       "John Wesley",
-       "Jamieson, Fausset and Brown"
-      ]
-     },
-     {
-      "position": "Righteousness communicated in justification, as the best interpreters hold",
-      "holders": [
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "Both the personal and the justifying",
-      "holders": [
-       "John Gill",
-       "John Lightfoot"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "conviction of righteousness",
-   "Christ vindicated",
-   "because I go to the Father",
-   "righteousness found in Christ"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -870,83 +709,104 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.07
    }
   }
  },
- "11": {
+ "8": {
   "voices": [
+   "Albert Barnes",
    "A.T. Robertson",
    "Charles Ellicott",
-   "Albert Barnes",
-   "John Lightfoot",
    "Jamieson, Fausset and Brown",
-   "John Chrysostom",
-   "John Gill",
+   "Marvin Vincent",
+   "Matthew Henry",
    "Matthew Poole",
    "John Calvin",
+   "John Wesley",
+   "John Gill",
    "Adam Clarke",
-   "John Wesley"
+   "John Lightfoot",
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Ambrose of Milan"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Ellicott, Barnes and Lightfoot read the cross as Satan's condemnation; Jamieson, Fausset and Brown deny the final judgment is meant."
+    "prevalence": "majority",
+    "summary": "Barnes, Robertson and Ellicott read the verb as convincing or convicting by proof; Robertson, with Bernard, calls the Spirit Christ's advocate with the world; Ellicott makes Pentecost the first comment; Jamieson, Fausset and Brown restrict the verb to neither believers nor unbelievers; Vincent reads 'concerning' as conviction of ignorance; Lightfoot sees the outpouring as proof that Jesus was the Messiah."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says the overthrow of the devil proves Christ sinless, backing the second conviction."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls it a law-term and says only the Spirit opens the heart; Poole prefers Advocate and separates convincing the mind from bowing the will."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill reads the judgment chiefly as Christ's own authority and the world's wrong judgments; Calvin sees the world set in order by Christ's victory."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole reports several senses without choosing among them."
+    "summary": "Calvin says the Spirit works through the outward preaching and sets up God's tribunal over the world, convincing converts and hypocrites alike; Gill allows saving and unsaving convictions."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke says Satan's power is restrained and to be destroyed; Wesley says those who reject deliverance stay his slaves."
+    "summary": "Wesley marks the Spirit's twofold office and says the convinced either accept Christ's righteousness or are judged with Satan; Clarke says the influence is confined to no one people, place or time."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says Christ had already reproved the world and that love would free the apostles from fear to reprove it; Ambrose says the Spirit rebukes as Father and Son rebuke."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the greater miracles in Christ's name would cut off every excuse."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says Christ, having allayed their grief, turns to the Spirit's work."
    }
   ],
   "debates": [
    {
-    "question": "What is the 'judgment' of which the world is convicted?",
+    "question": "What does the Spirit's conviction achieve?",
     "sides": [
      {
-      "position": "Satan's dominion judicially overthrown by Christ's death, not the final judgment",
+      "position": "It cuts off every excuse and shows the guilt unpardonable",
       "holders": [
-       "Jamieson, Fausset and Brown",
-       "Albert Barnes",
-       "John Lightfoot"
+       "John Chrysostom"
       ]
      },
      {
-      "position": "Chiefly Christ's own judicial authority as Mediator, with the world's wrong judgments",
+      "position": "It saves some and leaves others convinced but unyielding or without excuse",
       "holders": [
+       "Charles Ellicott",
+       "John Calvin",
+       "Matthew Poole",
        "John Gill"
       ]
      }
     ]
    }
   ],
-  "outliers": [],
+  "outliers": [
+   {
+    "voice": "Augustine of Hippo",
+    "note": "Reads the reproving as the apostles freed from fear by the love the Spirit sheds abroad."
+   }
+  ],
   "themes": [
-   "conviction of judgment",
-   "prince of this world judged",
-   "Satan condemned at the cross",
-   "a defeated tyrant"
+   "the Spirit convicts the world",
+   "convince or convict",
+   "the Spirit's advocacy",
+   "Pentecost"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -965,74 +825,90 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.12
    }
   }
  },
- "12": {
+ "9": {
   "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Calvin",
-   "John Lightfoot",
-   "John Gill",
-   "Matthew Poole",
-   "C.I. Scofield",
-   "Augustine of Hippo",
-   "Theophylact",
    "John Wesley",
+   "Albert Barnes",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "John Calvin",
+   "Matthew Henry",
+   "John Gill",
+   "A.T. Robertson",
+   "John Lightfoot",
+   "Augustine of Hippo",
    "John Chrysostom",
-   "Hilary"
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott call progressive revelation a necessity of the hearers' capacity; Lightfoot names the church-order and Gentile matters."
+    "prevalence": "majority",
+    "summary": "Barnes calls rejecting Christ the sin of chief magnitude; Ellicott takes sin generally, with unbelief its cause; Jamieson, Fausset and Brown make unbelief the root that sharpens the sense of every other sin; Robertson names the pride that refuses to believe; Lightfoot says the outpouring reproved unbelief."
    },
    {
-    "school": "reformed",
+    "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Calvin ascribes the difficulty to ignorance and the weakness of the flesh; Gill names the rejection of the Jews and the calling of the Gentiles."
+    "summary": "Wesley calls unbelief the confluence of all sins; Clarke restricts the words to rejecting the Messiah accredited by prophesied miracles."
    },
    {
     "school": "puritan-evangelical",
     "prevalence": "several",
-    "summary": "Poole denies new articles of doctrine and points to apostolic office and church government; Scofield reads the verse as authenticating the New Testament."
+    "summary": "Poole weighs sin in general against unbelief as its great instance; Henry calls unbelief the reigning and ruining sin, a sin against the remedy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says apart from Christ sin reigns and not a drop of integrity is in us; Gill sees the conviction at Pentecost and in the ordinary preaching of the word."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "several",
-    "summary": "Augustine refuses to say what was withheld, treats the limit as capacity, and says the Spirit supplies what is lacking without overturning what they had; Hilary fixes the Spirit's procession."
+    "prevalence": "single",
+    "summary": "Augustine says unbelief retains all other sins and faith remits them, and distinguishes believing that Jesus is the Christ from believing on him."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Theophylact and Chrysostom guard the verse from heretical use and from subordinating Christ to the Spirit."
+    "prevalence": "single",
+    "summary": "Chrysostom says the sin became unpardonable when the Spirit was given at the calling of Christ's name."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Wesley says the things are given in the Acts, Epistles and Revelation."
+    "summary": "Cyril of Alexandria extends the reproof to every stubborn man of Adam's race."
    }
   ],
   "debates": [
    {
-    "question": "Does the verse point to particular teachings Christ withheld?",
+    "question": "Is the sin convicted unbelief itself, or sin in general rooted in unbelief?",
     "sides": [
      {
-      "position": "Yes: the Gentiles, church order, the end of the Mosaic economy, or the New Testament as a whole",
+      "position": "Unbelief, the rejection of Christ, is the sin meant",
       "holders": [
-       "John Lightfoot",
-       "John Gill",
-       "Matthew Poole",
-       "C.I. Scofield"
+       "John Wesley",
+       "Albert Barnes",
+       "Adam Clarke",
+       "Augustine of Hippo"
       ]
      },
      {
-      "position": "No: it is rash to say, and the limit was capacity, not secret content",
+      "position": "Sin in general, with unbelief its cause or great instance",
       "holders": [
-       "Augustine of Hippo"
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Unbelief is the root, and conviction of it intensifies the sense of all other sins",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "John Calvin",
+       "John Gill"
       ]
      }
     ]
@@ -1040,15 +916,398 @@
   ],
   "outliers": [],
   "themes": [
-   "progressive revelation",
-   "cannot bear them now",
-   "what was withheld",
-   "no warrant for new fables"
+   "conviction of sin",
+   "because they believe not",
+   "unbelief the root",
+   "believing on Christ"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.38
+   }
+  }
+ },
+ "10": {
+  "voices": [
+   "Albert Barnes",
+   "Adam Clarke",
+   "John Wesley",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "Matthew Poole",
+   "John Gill",
+   "John Lightfoot",
+   "John Calvin",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Marvin Vincent",
+   "A.T. Robertson"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes, Jamieson, Fausset and Brown and Ellicott read Christ's own innocence vindicated by his going to the Father; Lightfoot allows personal and justifying righteousness, the justifying chiefly; Vincent and Robertson read the withdrawal from bodily sight."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke reads his innocence and holiness cleared through the apostles; Wesley says he could not go to the Father if he were not righteous."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole follows those who take it of righteousness communicated in justification and apprehended by faith; Henry holds both the personal and the communicated righteousness."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin takes the righteousness imparted through Christ's grace from his ascended glory; Gill holds both Christ's innocence and the mediatorial righteousness imputed to believers."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine reads the righteousness of believers who trust an unseen Christ, and Christ's going to the Father as righteousness after the mercy of his coming."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says his abiding with the Father proves his blameless life."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says those who believe without seeing are justified, while the world misses the righteousness of faith."
+   }
+  ],
+  "debates": [
+   {
+    "question": "Is the righteousness Christ's own innocence, righteousness given to believers, or both?",
+    "sides": [
+     {
+      "position": "Christ's own innocence, vindicated by his going to the Father",
+      "holders": [
+       "Albert Barnes",
+       "Adam Clarke",
+       "John Wesley",
+       "John Chrysostom",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Righteousness given to men in justification",
+      "holders": [
+       "Matthew Poole",
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Both Christ's personal and his justifying righteousness",
+      "holders": [
+       "John Gill",
+       "John Lightfoot",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The righteousness of believers who trust him unseen",
+      "holders": [
+       "Augustine of Hippo",
+       "Cyril of Alexandria"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "conviction of righteousness",
+   "Christ vindicated",
+   "righteousness of faith",
+   "ye see me no more"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.17
+   }
+  }
+ },
+ "11": {
+  "voices": [
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Albert Barnes",
+   "John Gill",
+   "John Lightfoot",
+   "Adam Clarke",
+   "John Wesley",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson, Vincent and Ellicott read the perfect tense as a completed condemnation; Jamieson, Fausset and Brown deny the final judgment is meant and read Satan's power judicially overthrown at the cross; Barnes reads proof that God is just; Lightfoot dates the judgment to Christ's obedient death."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin prefers right order restored by Christ's victory over Satan; Gill reads Christ's judicial authority as Mediator and the Spirit's conviction of men's wrong judgments."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole lists the senses without choosing; Henry gathers Satan cast out of the Gentile world, a better dispensation, Christ's dominion and the last day."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke says Satan's usurped power is restrained and to be destroyed; Wesley says those who reject deliverance remain his slaves."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says only a sinless Christ could overthrow the devil, and the resurrection proves it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the world is judged with the prince it imitates, and the martyrs' victories leave the unbeliever no excuse."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria calls Satan a pretender to the title of ruler, holding it by fraud."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What is the judgment of which the world is convicted?",
+    "sides": [
+     {
+      "position": "Satan's power judicially overthrown by Christ's death, not the final judgment",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "A.T. Robertson",
+       "Charles Ellicott",
+       "John Lightfoot"
+      ]
+     },
+     {
+      "position": "Right order restored in the world by Christ's victory",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Christ's judicial authority as Mediator, with the world's wrong judgments corrected",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Several senses together, including the last judgment",
+      "holders": [
+       "Matthew Henry",
+       "Matthew Poole",
+       "Adam Clarke"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "conviction of judgment",
+   "prince of this world judged",
+   "Satan overthrown at the cross",
+   "the world judged with its prince"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "A",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.19
+   }
+  }
+ },
+ "12": {
+  "voices": [
+   "Augustine of Hippo",
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Calvin",
+   "John Wesley",
+   "Cyril of Alexandria",
+   "Didymus the Blind",
+   "John Lightfoot",
+   "Adam Clarke",
+   "John Gill",
+   "Albert Barnes",
+   "Matthew Henry",
+   "Matthew Poole",
+   "C.I. Scofield",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Tertullian",
+   "Gregory the Great",
+   "Origen"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Ellicott, Robertson and Vincent read revelation measured to the hearers' capacity; Lightfoot, Barnes and Clarke name the change of the Mosaic order and the calling of the nations; Scofield reads Christ's pre-authentication of the New Testament; Jamieson, Fausset and Brown look to the Epistles and the Apocalypse."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Calvin says the Spirit would remove their remaining ignorance and quotes Augustine against claiming the verse for teaching beyond Scripture; Gill names the end of the Mosaic economy and the gospel church state."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole denies new articles of faith and suggests the apostles' office and church government; Henry names the calling of the Gentiles."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Wesley says these things are had not in uncertain traditions but in the Acts, the Epistles and the Revelation."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine refuses to guess what was withheld, denies any secret doctrine, and says what was lacking was supplied, not overturned; Tertullian and Gregory the Great add that nothing was left unknown and that Christ tempered speech with silence."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom denies that the Spirit is greater, since he speaks Christ's words."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria and Didymus say the disciples were still held by the types of the Law until the Spirit came; Origen says they awaited light on the Trinity."
+   }
+  ],
+  "debates": [
+   {
+    "question": "What were the many things the disciples could not yet bear?",
+    "sides": [
+     {
+      "position": "The end of the Mosaic order and the calling of the nations into the church",
+      "holders": [
+       "John Lightfoot",
+       "Adam Clarke",
+       "John Gill",
+       "Albert Barnes",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Matters of the apostles' office and church government, not new articles of faith",
+      "holders": [
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "What the apostolic writings later gave",
+      "holders": [
+       "John Wesley",
+       "C.I. Scofield",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "Not to be guessed; the same truths more deeply grasped",
+      "holders": [
+       "Augustine of Hippo",
+       "John Calvin"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "revelation measured to capacity",
+   "the Spirit completes the teaching",
+   "no secret doctrine",
+   "milk and meat"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1073,70 +1332,105 @@
  },
  "13": {
   "voices": [
-   "Albert Barnes",
    "Charles Ellicott",
    "Marvin Vincent",
+   "A.T. Robertson",
    "Matthew Poole",
    "Adam Clarke",
+   "Matthew Henry",
+   "Basil the Great",
+   "Albert Barnes",
    "John Calvin",
-   "John Chrysostom",
    "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "John Chrysostom",
    "John Gill",
-   "Cyril of Jerusalem",
-   "A.T. Robertson"
+   "John Lightfoot",
+   "Jamieson, Fausset and Brown",
+   "Bede",
+   "John Wesley"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes and Ellicott read the promise as guidance into the fulness of truth for founding the church; Vincent says the Spirit leads into truth as it is in Christ and gives the things to come their article; Robertson marks the Spirit's personality."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says guide includes bowing the will, and all truth means what is necessary to plant and govern the church."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke says the Spirit leads them as a father leads a child."
+    "prevalence": "majority",
+    "summary": "Ellicott, Vincent and Robertson read a guide into the fulness of the truth as it is in Christ, learned gradually; Barnes reads a full promise of inspiration for founding the church; Lightfoot hears the idiom of a lower court consulting a higher; Robertson denies a chart of future history."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin names the Spirit the perfect Master; Gill says what he hears is the counsel of the three persons, and takes the things to come as the gospel church and the events of Revelation."
+    "summary": "Calvin says the Spirit led the apostles into all truth in their writings, to which nothing may be added, and takes things to come as the future state of Christ's kingdom; Gill reads perfect agreement among the divine persons and the prophecies of Revelation."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads a guide who bows the will, into truth needed to plant and govern the church; Henry likens the Spirit to a pilot and says to be led into a truth is more than to know it."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Clarke pictures a father leading a child; Wesley notes that the Father, Son and Spirit dwell in all believers."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says the Spirit speaks not of himself because he is not of himself, and proceeds also from the Son."
+    "prevalence": "several",
+    "summary": "Augustine says the Spirit speaks not of himself because he is not of himself, hearing being his knowing and being, and holds that all truth is reached only in the life to come; Bede reads things to come as the joys of the heavenly country or the apostles' sufferings and rewards."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom and Cyril read the words as agreement with Christ and the Father's giving to the Son and the Spirit, and Chrysostom ties the promise of things to come to their anxious asking."
+    "prevalence": "single",
+    "summary": "Chrysostom reads nothing contrary to Christ's words, guarding against thinking the Spirit greater, and calls foretelling a property of God."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the Spirit is Christ's own Spirit and as it were his Mind, making no partial revelation."
    }
   ],
   "debates": [
    {
-    "question": "What does 'not of himself' mean?",
+    "question": "What are the things to come?",
     "sides": [
      {
-      "position": "The Spirit is not of himself but proceeds from the Father, and from the Son",
+      "position": "The future state of Christ's spiritual kingdom, not a chart of future history",
+      "holders": [
+       "John Calvin",
+       "A.T. Robertson"
+      ]
+     },
+     {
+      "position": "Apostolic prophecy, above all in the Apocalypse",
+      "holders": [
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "Matthew Poole",
+       "John Gill",
+       "Albert Barnes",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "The joys of the heavenly country, or the apostles' sufferings and rewards",
+      "holders": [
+       "Bede"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "When is the promise of all truth fulfilled?",
+    "sides": [
+     {
+      "position": "In the apostles' teaching, received as the mind of Christ",
+      "holders": [
+       "John Calvin",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "Fully only in the life to come, begun now",
       "holders": [
        "Augustine of Hippo"
-      ]
-     },
-     {
-      "position": "Nothing contrary to Christ's words; a safeguard against thinking him greater than Christ",
-      "holders": [
-       "John Chrysostom"
-      ]
-     },
-     {
-      "position": "He declares what he hears in the counsel of the three persons",
-      "holders": [
-       "John Gill"
       ]
      }
     ]
@@ -1144,16 +1438,16 @@
   ],
   "outliers": [],
   "themes": [
-   "the Spirit of truth",
-   "guide into all truth",
-   "not of himself",
+   "the Spirit as guide",
+   "into all the truth",
+   "he shall not speak of himself",
    "things to come"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "B",
+   "generated": "2026-12-27",
+   "grade": "A",
    "checks": [
     "length",
     "refs-linked",
@@ -1178,49 +1472,104 @@
  "14": {
   "voices": [
    "A.T. Robertson",
+   "Marvin Vincent",
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
    "John Calvin",
+   "Matthew Henry",
    "John Gill",
-   "Cyril of Jerusalem",
-   "Origen",
-   "Albert Barnes"
+   "Matthew Poole",
+   "Albert Barnes",
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Didymus the Blind",
+   "Ambrose of Milan",
+   "Basil the Great",
+   "Origen"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott say the Spirit interprets a full revelation of Christ; Jamieson, Fausset and Brown say he glorifies Christ in men's understanding only; Barnes tests feelings by their tendency to Christ."
+    "prevalence": "majority",
+    "summary": "Robertson reads a promise of the Spirit's guidance in interpreting Christ; Ellicott calls Christ's revelation full but imperfectly received; Jamieson, Fausset and Brown say the Spirit glorifies Christ in men's view and warn against looking for further revelations; Barnes tests impressions by whether they lead to Christ."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin warns that a Spirit separated from Christ's word opens the door to delusion; Gill takes what is received as the doctrines of the Gospel or blessings of grace."
+    "summary": "Calvin says the Spirit erects no new kingdom but gives Christ's own benefits, and separating the Spirit from Christ's word opens the door to delusion; Gill reads the doctrines or blessings of the gospel passed from the Father through Christ and the Spirit to the churches."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says the Spirit came not to erect a new kingdom, and all he gives is Christ's; Poole says the Spirit makes Christ famous by his gifts."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the Spirit glorified Christ by love that showed the Son equal to the Father and gave boldness to preach him, and denies that receiving makes the Spirit inferior; Ambrose reads unity of Godhead, not need of a gift."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Cyril says the Father gives to the Son and the Son shares with the Spirit, and forbids inquiry beyond what is written."
+    "summary": "Chrysostom says the Spirit receives of the grace in Christ's flesh or of the knowledge they share, the will of Father, Son and Spirit being one."
    },
    {
     "school": "eastern-alexandrian",
-    "prevalence": "single",
-    "summary": "Origen grants that the Spirit receives instruction from Christ and leaves open how much."
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says the Spirit showed Christ truly God and receives as consubstantial with the Son; Didymus says the Spirit receives nothing he lacked; Origen leaves open whether the Spirit takes in all the Son knows."
    }
   ],
-  "debates": [],
-  "outliers": [],
+  "debates": [
+   {
+    "question": "What does the Spirit receive of Christ's?",
+    "sides": [
+     {
+      "position": "Christ's benefits and blessings applied to believers",
+      "holders": [
+       "John Calvin",
+       "Matthew Henry",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "The doctrines of the gospel, the truth relating to Christ",
+      "holders": [
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "What belongs to the one divine nature, received without lack or inferiority",
+      "holders": [
+       "Augustine of Hippo",
+       "John Chrysostom",
+       "Cyril of Alexandria",
+       "Didymus the Blind",
+       "Ambrose of Milan"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [
+   {
+    "voice": "Origen",
+    "note": "Asks, without settling it, whether the Spirit takes in everything the Son knows from the Father."
+   }
+  ],
   "themes": [
-   "he shall glorify me",
+   "the Spirit glorifies Christ",
    "no new kingdom",
    "a full revelation imperfectly received",
-   "what the Spirit receives"
+   "the Spirit not inferior"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1244,58 +1593,94 @@
  },
  "15": {
   "voices": [
-   "Albert Barnes",
-   "Adam Clarke",
    "John Wesley",
+   "Adam Clarke",
+   "Albert Barnes",
    "Matthew Poole",
-   "John Chrysostom",
-   "John Gill",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
+   "Charles Ellicott",
+   "John Gill",
+   "Matthew Henry",
    "Marvin Vincent",
    "A.T. Robertson",
-   "Cyril of Jerusalem"
+   "Augustine of Hippo",
+   "John Chrysostom",
+   "Cyril of Alexandria",
+   "Hilary of Poitiers",
+   "Didymus the Blind",
+   "Gregory Nazianzen",
+   "Gregory of Nyssa",
+   "Basil the Great",
+   "Leo the Great"
   ],
   "schools": [
    {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Barnes says the claim proves equality with the Father; Vincent says the best text gives a constant present relation; Robertson says it explains the Spirit's revealing."
-   },
-   {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley say no creature could say this, and Clarke calls the Spirit the Son's ambassador."
+    "summary": "Wesley and Clarke ask whether any creature could say this without blasphemy; Clarke calls the Spirit the ambassador of the Son."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole takes 'all things' of the whole divine essence, wisdom and power."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "several",
-    "summary": "Chrysostom says the Spirit draws on one and the same knowledge, not learned from another, and Cyril sees the giving passing from Father to Son to church."
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Barnes reads equality with the Father; Jamieson, Fausset and Brown see absolute community with the Father, though the all things refer to the kingdom of grace; Ellicott reads the fulness of truth given to the Son in his human nature, yet implying his divinity and the Trinity; Vincent reads the present 'taketh'; Robertson explains how the Spirit can reveal what they still need."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says Christ speaks as Mediator, the Father remaining the fountain; Gill takes the things as the blessings and doctrines of grace."
+    "summary": "Calvin takes the words in the person of the Mediator, of the riches he gives us; Gill grants the full sense but takes it of the blessings and doctrines of grace."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the whole divine essence, wisdom and power; Henry holds both the Son's deity and his mediatorial fulness."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says the Spirit receives of the Father of whom the Son receives, and Father and Son have all things with one consent; Hilary says receiving from the Son is receiving from the Father; Leo says the whole Trinity is one God."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the Spirit speaks from the Father's things and so from the Son's, and baptism in the threefold name shows their community in dignity."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria reads 'are Mine' as consubstantiality, not likeness by grace; Didymus says by naming the Father Christ declares himself the Son."
    }
   ],
   "debates": [
    {
-    "question": "What do 'all things that the Father hath' include?",
+    "question": "Do the all things mean the divine nature or the riches of the Mediator?",
     "sides": [
      {
-      "position": "The whole divine essence, wisdom and power",
+      "position": "The whole divine essence, proving the Son's equality",
       "holders": [
-       "Matthew Poole"
+       "John Wesley",
+       "Adam Clarke",
+       "Albert Barnes",
+       "Matthew Poole",
+       "Augustine of Hippo",
+       "Cyril of Alexandria",
+       "Hilary of Poitiers",
+       "Gregory Nazianzen"
       ]
      },
      {
-      "position": "Chiefly the blessings and doctrines of grace the Spirit shows to his people",
+      "position": "What the Son holds as Mediator or in his human nature, for us",
       "holders": [
+       "John Calvin",
+       "Charles Ellicott",
        "John Gill"
+      ]
+     },
+     {
+      "position": "Both",
+      "holders": [
+       "Matthew Henry",
+       "Jamieson, Fausset and Brown"
       ]
      }
     ]
@@ -1303,15 +1688,15 @@
   ],
   "outliers": [],
   "themes": [
-   "all the Father hath are mine",
-   "deity of Christ",
-   "ground of the Spirit's work",
-   "Mediator and fountain"
+   "all things that the Father hath",
+   "the Son's equality with the Father",
+   "the Mediator's riches",
+   "the Spirit takes of the Son's"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -1330,55 +1715,59 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.15
+    "expansion": 0.16
    }
   }
  },
  "16": {
   "voices": [
+   "John Calvin",
+   "John Chrysostom",
    "A.T. Robertson",
    "Albert Barnes",
    "Adam Clarke",
+   "Bede",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
    "Jamieson, Fausset and Brown",
-   "Matthew Poole",
-   "John Gill",
-   "Marvin Vincent",
-   "John Lightfoot",
-   "Chrysostom",
-   "John Calvin",
    "Matthew Henry",
-   "Augustine of Hippo"
+   "John Gill",
+   "Alcuin",
+   "Charles Ellicott",
+   "John Lightfoot",
+   "Matthew Poole",
+   "Marvin Vincent"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson, Barnes and Clarke place both whiles between his death and rising; Vincent separates the two verbs for seeing; Lightfoot asks whether the seeing is personal or virtual; Jamieson, Fausset and Brown read the second while as the Resurrection, tentatively."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Poole tentatively stretches the first while to the ascension and the second to the final judgment; Henry says Christ tells them of his designed comfort."
+    "prevalence": "majority",
+    "summary": "Robertson, Barnes, Clarke and Jamieson, Fausset and Brown read the two whiles as death and resurrection; Ellicott reads the second while as the time to Pentecost and the seeing as Christ's presence in the Paraclete; Vincent and Ellicott distinguish the two verbs and note that the better texts omit 'because I go to the Father'; Clarke adds the ascension with the Spirit and the coming to judge the world as further readings."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says Christ forewarned that they might bear it bravely and desire the Spirit; Gill allows the second while to be the third day or the forty days."
+    "summary": "Calvin says Christ returns by the Spirit, the grace of the Spirit being a mirror in which he is seen, and joins 'because I go to the Father' to the second clause; Gill allows the third day or the forty days, and says Christ goes to give account and to intercede."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry lists the resurrection, the Spirit and the second coming but prefers death and rising; Poole suggests the time to the ascension and then to the coming to judgment; Lightfoot prefers the ascension and a seeing in the gift of the Spirit."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads death and resurrection, then prefers the whole present dispensation as the little while, with the seeing promised to the Church universal; Bede traces the first while through arrest, cross and burial; Alcuin reads three days in the grave and the forty days."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says Christ presses the departure again to accustom them to it."
+    "summary": "Chrysostom says Christ accustoms them to sad words, and 'I go to the Father' shows his end is a kind of translation."
    },
    {
-    "school": "latin-fathers",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Augustine notes the saying's obscurity to the disciples."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke reads both whiles as the interval between his being hidden in the grave and his rising."
+    "summary": "Cyril of Alexandria says Christ softens his discourse and promises the joy of his resurrection, leaving unsaid how long he would remain with the Father."
    }
   ],
   "debates": [
@@ -1386,23 +1775,54 @@
     "question": "What are the two little whiles?",
     "sides": [
      {
-      "position": "Death, then resurrection (Friday to Sunday)",
+      "position": "His death, then his resurrection",
       "holders": [
        "A.T. Robertson",
        "Albert Barnes",
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "The six weeks to the ascension, then the time until the final judgment",
-      "holders": [
-       "Matthew Poole"
-      ]
-     },
-     {
-      "position": "The third day or the forty days after it",
-      "holders": [
+       "Adam Clarke",
+       "Bede",
+       "Cyril of Alexandria",
+       "Jamieson, Fausset and Brown",
+       "Matthew Henry",
        "John Gill"
+      ]
+     },
+     {
+      "position": "Three days in the grave, then the forty days of his appearing",
+      "holders": [
+       "Alcuin"
+      ]
+     },
+     {
+      "position": "His departure by death or ascension, then his presence by the Spirit",
+      "holders": [
+       "John Calvin",
+       "Charles Ellicott",
+       "John Lightfoot"
+      ]
+     },
+     {
+      "position": "To the ascension, then the present age until he is seen at his coming",
+      "holders": [
+       "Matthew Poole",
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "To which clause does 'because I go to the Father' belong?",
+    "sides": [
+     {
+      "position": "The first: his going is why they will not see him",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "The second: his death is a passage into glory from which he comes to them",
+      "holders": [
+       "John Calvin"
       ]
      }
     ]
@@ -1412,14 +1832,15 @@
   "themes": [
    "a little while",
    "death and resurrection",
-   "two kinds of seeing",
-   "sorrow into joy"
+   "presence by the Spirit",
+   "the present age as a little while",
+   "two kinds of seeing"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1437,7 +1858,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.07
+    "expansion": 0.08
    }
   }
  },
@@ -1445,38 +1866,51 @@
   "voices": [
    "A.T. Robertson",
    "Marvin Vincent",
+   "Matthew Henry",
+   "John Gill",
+   "Matthew Poole",
    "John Chrysostom",
-   "John Gill"
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson says they confer among themselves, not with Jesus, puzzled by the seeming contradiction; Vincent reads 'Then' as 'therefore'."
+    "summary": "Robertson says they took both verbs alike, so that Jesus seemed to contradict himself, and talked to one another, not to him; Vincent reads 'Then' as the logical 'therefore'."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says the words seemed to set two contraries together, yet 'I go to the Father' is itself consolation."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole lists the places where Christ had taught his death, resurrection, ascension and coming, and draws the need of the Spirit's light; Henry blames sorrow and the notion of a secular kingdom, and commends their conferring together."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill says grief, ignorance before the Spirit and the hope of a temporal kingdom kept them from grasping it."
+    "summary": "Gill says ignorance before the Spirit was given, sorrow and the hope of a temporal kingdom kept them from grasping what he had told them plainly."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom wonders that they doubt after hearing it so often, and puts it down to grief or the obscurity of the words."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says the words were obscure before they were fulfilled and are manifest to us now."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "disciples' bewilderment",
    "conferring among themselves",
-   "pre-Pentecost dullness",
-   "I go to the Father as consolation"
+   "a saying often repeated",
+   "grief and the hope of an earthly kingdom",
+   "the need of the Spirit's light"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1495,52 +1929,74 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.48
+    "expansion": 0.66
    }
   }
  },
  "18": {
   "voices": [
    "A.T. Robertson",
-   "Marvin Vincent",
    "John Gill",
+   "Cyril of Alexandria",
+   "Marvin Vincent",
+   "Augustine of Hippo",
+   "Matthew Henry",
+   "John Chrysostom",
    "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson says the disciples confess their ignorance to one another; Vincent says the article in 'this little while' marks the point of difficulty."
+    "summary": "Robertson says the disciples confess their ignorance to one another; Vincent says the article in 'this little while' marks the point of their difficulty."
    },
    {
     "school": "reformed",
     "prevalence": "single",
-    "summary": "Gill says they understood not-seeing and seeing as going and returning but had no notion of 'a little while', and that the Spirit was not yet given."
+    "summary": "Gill says the inquiry became universal, and that 'a little while' was the phrase they had no notion of; they knew his words but not his meaning."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry thinks the little while puzzled them and applies it to our own sense of how near death is; Poole lays the fault not on the words but on their inability to conceive spiritual things and their hope of a temporal kingdom."
+   },
+   {
+    "school": "latin-fathers",
     "prevalence": "single",
-    "summary": "Poole blames not the obscurity of the words but their inability to conceive spiritual things and their national prejudice about a temporal kingdom."
+    "summary": "Augustine says the added 'little while' darkened what had seemed plain in verse 10."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the words seemed to set two contraries together, and allows grief or obscurity as the cause."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the disciples converse among themselves, in doubt what the little whiles mean."
    }
   ],
   "debates": [
    {
-    "question": "What baffled the disciples?",
+    "question": "What kept the disciples from understanding?",
     "sides": [
      {
-      "position": "The obscurity or apparent contradiction of the words, or their grief",
+      "position": "Grief, or the seeming contradiction in the words",
       "holders": [
-       "Chrysostom"
+       "John Chrysostom"
       ]
      },
      {
-      "position": "The phrase 'a little while' only, not the going and seeing",
+      "position": "The phrase 'a little while' itself",
       "holders": [
-       "John Gill"
+       "John Gill",
+       "Augustine of Hippo",
+       "Matthew Henry",
+       "Marvin Vincent"
       ]
      },
      {
-      "position": "Not the words at all but their inability to conceive spiritual things and their prejudice about a temporal kingdom",
+      "position": "Not the words but their inability to conceive spiritual things and their hope of a temporal kingdom",
       "holders": [
        "Matthew Poole"
       ]
@@ -1551,15 +2007,15 @@
   "outliers": [],
   "themes": [
    "we cannot tell what he saith",
-   "universal perplexity",
-   "the little while",
-   "helpless before the saying"
+   "this little while",
+   "two contraries that were not contrary",
+   "the limits of reason in spiritual things"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1577,30 +2033,30 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 1.2
+    "expansion": 1.46
    }
   }
  },
  "19": {
   "voices": [
    "A.T. Robertson",
+   "Marvin Vincent",
+   "John Wesley",
    "Charles Ellicott",
    "John Gill",
+   "Cyril of Alexandria",
    "John Calvin",
-   "John Wesley",
+   "Alcuin",
+   "John Chrysostom",
    "Augustine of Hippo",
+   "Matthew Henry",
    "Matthew Poole"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott say Jesus perceived their desire and answered it, the enigma having roused their attention."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Gill takes it as proof of omniscience; Calvin says he cures their ignorance, and bids us learn humbly."
+    "summary": "Robertson says Jesus takes the initiative after four inquiries; Vincent renders 'perceived'; Ellicott says the enigma has roused their inquiry, which Christ reads in their hearts and answers."
    },
    {
     "school": "wesleyan-arminian",
@@ -1608,207 +2064,45 @@
     "summary": "Wesley says Jesus spoke preventing their question."
    },
    {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine reads the little while as the whole present age and the going to the Father as the ascension, against Alcuin's three days and forty days."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says that Christ's knowledge does not excuse us from voicing our desires."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What are the two little whiles?",
-    "sides": [
-     {
-      "position": "Three days in the grave, then the forty days of appearing",
-      "holders": [
-       "Alcuin"
-      ]
-     },
-     {
-      "position": "The whole present age, with the going to the Father as the ascension",
-      "holders": [
-       "Augustine of Hippo"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "Jesus knew their hearts",
-   "omniscience",
-   "anticipating the question",
-   "the two little whiles"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "20": {
-  "voices": [
-   "A.T. Robertson",
-   "Marvin Vincent",
-   "Albert Barnes",
-   "Adam Clarke",
-   "John Chrysostom",
-   "John Calvin",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
+    "school": "reformed",
     "prevalence": "several",
-    "summary": "Robertson, Barnes and Vincent read a violent contrast between the world's rejoicing and the disciples' audible grief, which the resurrection turns to joy."
+    "summary": "Gill takes it as proof of Christ's deity and omniscience; Calvin says he at length cures their ignorance, and bids us learn humbly."
    },
    {
-    "school": "wesleyan-arminian",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Clarke says 'the world' here means the unbelieving Jews who would triumph."
+    "summary": "Cyril of Alexandria says Christ shows he knows hearts as God, and explains his Passion beforehand so that they may be forearmed."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says they had expected that he would not die, and Christ shows that grief breeds joy and is short."
+    "summary": "Chrysostom hears a rebuke for not understanding, and a purpose to fix the doctrine of his death in them."
    },
    {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Calvin says Christ foretells his parting and promises return so that they see the Spirit's aid is needed."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Alcuin calls him their merciful Master who explains his words; Augustine takes the reply as sorrow at the death and joy straightway at the resurrection."
    },
    {
     "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says the reply is a substantial answer though no literal exposition of 'a little while'."
+    "prevalence": "several",
+    "summary": "Henry says Christ answers pious desires before they are spoken and teaches the humble and diligent; Poole says his knowledge of our desires does not excuse us from voicing them."
    }
   ],
   "debates": [],
   "outliers": [],
   "themes": [
-   "weeping turned to joy",
-   "the world rejoices",
-   "grief breeds joy",
-   "brief sorrow, abiding joy"
+   "Jesus knew their hearts",
+   "omniscience as a sign of deity",
+   "answering an unspoken question",
+   "forearmed by foreknowledge",
+   "humble and desirous to learn"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
-   "checks": [
-    "length",
-    "refs-linked",
-    "tags-match",
-    "schools-valid",
-    "voices-sourced",
-    "no-meta",
-    "no-noise",
-    "no-slot",
-    "no-carriers",
-    "quotes-capped",
-    "fidelity-self-graded"
-   ],
-   "lint": "audit-synthesis-quality/1",
-   "fidelity": {
-    "grade": "A",
-    "checked_by": "self",
-    "expansion": 0.22
-   }
-  }
- },
- "21": {
-  "voices": [
-   "A.T. Robertson",
-   "Charles Ellicott",
-   "John Gill",
-   "Adam Clarke",
-   "John Chrysostom",
-   "John Calvin",
-   "Matthew Poole"
-  ],
-  "schools": [
-   {
-    "school": "grammatical-historical",
-    "prevalence": "several",
-    "summary": "Robertson and Ellicott read the travail image as a common prophetic figure of pain forgotten in joy."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "several",
-    "summary": "Calvin says the sorrow contains the ground of the joy; Gill notes the Jewish notion of the joy over a male child."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke says 'a man is born' means a human creature."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom takes 'man' of Christ's own resurrection into the Kingdom."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole ties the figure to Genesis 3:16 and the church's persecutions to the world's end."
-   }
-  ],
-  "debates": [
-   {
-    "question": "What does 'a man is born into the world' mean?",
-    "sides": [
-     {
-      "position": "Simply a human creature",
-      "holders": [
-       "Adam Clarke"
-      ]
-     },
-     {
-      "position": "Christ's own resurrection, born into the Kingdom",
-      "holders": [
-       "John Chrysostom"
-      ]
-     }
-    ]
-   }
-  ],
-  "outliers": [],
-  "themes": [
-   "the woman in travail",
-   "sorrow the birth-pang of joy",
-   "anguish forgotten",
-   "who is born"
-  ],
-  "qa": {
-   "v": 1,
-   "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -1830,55 +2124,164 @@
    }
   }
  },
- "22": {
+ "20": {
   "voices": [
-   "Marvin Vincent",
    "John Gill",
    "A.T. Robertson",
+   "Marvin Vincent",
+   "Charles Ellicott",
+   "Augustine of Hippo",
    "Albert Barnes",
    "Adam Clarke",
-   "Matthew Poole",
+   "Cyril of Alexandria",
    "John Calvin",
-   "John Wesley"
+   "Alcuin",
+   "Matthew Poole",
+   "Matthew Henry",
+   "John Chrysostom",
+   "Jamieson, Fausset and Brown",
+   "Cyprian of Carthage",
+   "Gregory the Great",
+   "Eusebius of Caesarea",
+   "Tertullian"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "majority",
+    "summary": "Robertson and Vincent explain the words for loud and inward grief; Ellicott says the tears and scoffs at the cross fulfilled the saying and the sorrow itself becomes joy; Barnes reads the world as those who sought his death and says the death brings peace and pardon; Clarke names the chief priests, scribes and Pharisees; Jamieson, Fausset and Brown take the world's joy as showing that his death is meant."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill finds the cause of their sorrow made the foundation of their joy; Calvin reads a hard temptation and a joy given with the Spirit that grows to perfect joy in heaven."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole calls the reply no literal answer but a substantial one; Henry says Christ leaves the little while aside and that their sorrow is turned into joy."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "majority",
+    "summary": "Augustine reads the world as the enemies that slew Christ and the friends of this world; Alcuin applies it to all believers; Cyprian, Gregory the Great and Tertullian draw lessons for Christian life."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says grief breeds joy, is short, and the joy endless."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria reads the world as those enchained by worldly lusts and says the joy of the saints does not cease; Eusebius says Christ foretold their lot truly."
+   }
+  ],
+  "debates": [],
+  "outliers": [],
+  "themes": [
+   "weeping and lament",
+   "the world rejoices at his death",
+   "sorrow turned into joy",
+   "grief breeds joy",
+   "not rejoicing with the world"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.28
+   }
+  }
+ },
+ "21": {
+  "voices": [
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "A.T. Robertson",
+   "John Gill",
+   "Matthew Poole",
+   "Matthew Henry",
+   "Adam Clarke",
+   "Augustine of Hippo",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
+   "Alcuin",
+   "Bede"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Barnes and Robertson read the promise of the resurrection, and Barnes says no persecution could take the joy; Vincent says 'have sorrow' means a personal realisation."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "several",
-    "summary": "Clarke says the resurrection made their joy great and permanent; Wesley says believers lose the joy only through sin, ignorance, temptation or bodily disorder."
+    "summary": "Ellicott and Vincent trace the travail figure through the prophets; Robertson calls her hour like a living death; Ellicott takes 'a man' as the wider word for a human being; Jamieson, Fausset and Brown find the widowed Church's sorrow in the passage."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the joy's value is its perpetuity; Gill says the believer's joy may be damped, but its ground and principle remain, and that the seeing is mutual."
+    "summary": "Calvin says the sorrow contains the ground of joy, as the cross contains the victory, and applies it to all believers until the last day; Gill traces the pain to Genesis 3:16 and cites Jewish sayings on the joy over a male child."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole applies the figure to the church in its first persecutions and to all believers; Henry sets the fruit of the curse beside the fruit of the blessing and calls the disciples' sorrows travailing pains, sure and sharp but short."
+   },
+   {
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Poole tentatively refers the seeing to the Spirit's visit, providence, or Christ's final coming, not the resurrection."
+    "summary": "Clarke says 'a man' means a human creature, male or female."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says 'a man' alludes to Christ's resurrection, a birth into the Kingdom, and that sorrow is for a season but joy lasting."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria argues from mothers who endure travail that the disciples must not be dismayed by sorrows that end in rejoicing."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine notes the greater joy at a boy's birth and bids the Church rejoice in hope; Alcuin makes the woman the holy Church; Bede says the saints' death days are called their birthdays."
    }
   ],
   "debates": [
    {
-    "question": "What does 'I will see you again' refer to?",
+    "question": "What does 'a man is born into the world' mean?",
     "sides": [
      {
-      "position": "The resurrection appearances",
+      "position": "A human being, son or daughter",
       "holders": [
-       "Albert Barnes",
-       "A.T. Robertson",
-       "Adam Clarke"
+       "Adam Clarke",
+       "Charles Ellicott",
+       "Matthew Henry"
       ]
      },
      {
-      "position": "The Spirit's visit, providence, or rather Christ's final coming",
+      "position": "Christ's own resurrection, a birth into the Kingdom",
       "holders": [
-       "Matthew Poole"
+       "John Chrysostom"
       ]
      }
     ]
@@ -1886,15 +2289,134 @@
   ],
   "outliers": [],
   "themes": [
-   "I will see you again",
-   "joy no man takes",
-   "sorrow of absence from Christ",
-   "perpetual gladness"
+   "the woman in travail",
+   "sorrow that holds the ground of joy",
+   "who is born",
+   "the Church in travail"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
+   "grade": "B",
+   "checks": [
+    "length",
+    "refs-linked",
+    "tags-match",
+    "schools-valid",
+    "voices-sourced",
+    "no-meta",
+    "no-noise",
+    "no-slot",
+    "no-carriers",
+    "quotes-capped",
+    "fidelity-self-graded"
+   ],
+   "lint": "audit-synthesis-quality/1",
+   "fidelity": {
+    "grade": "A",
+    "checked_by": "self",
+    "expansion": 0.31
+   }
+  }
+ },
+ "22": {
+  "voices": [
+   "Charles Ellicott",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "John Gill",
+   "John Wesley",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
+   "Matthew Henry",
+   "John Calvin",
+   "Alcuin",
+   "Matthew Poole",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Adam Clarke",
+   "Cyprian of Carthage",
+   "Gregory the Great"
+  ],
+  "schools": [
+   {
+    "school": "grammatical-historical",
+    "prevalence": "several",
+    "summary": "Ellicott makes the point of comparison the passage from suffering to joy and declines the mystical reading of a birth-pang of perfect humanity; Robertson and Vincent weigh the sorrow; Barnes and Jamieson, Fausset and Brown take the seeing again of the resurrection; Robertson and Ellicott say Christ's seeing them shows his regard and sympathy."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "several",
+    "summary": "Gill calls Christ's absence as death but the sorrow only for now, reads a mutual spiritual seeing, and keeps the matter of joy in Christ; Calvin reads a visit by the Spirit and says the joy's value lies in its perpetuity."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says Christ will see his disciples in their meanness and understands the lasting joy of the sanctified; Poole refers the seeing to Christ's coming to the last judgment."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley denies that the verse requires all believers to pass into darkness; Clarke cites the apostles' powerful witness to the resurrection."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says the lasting joy shows Christ will die no more, sees the promise fulfilled at the disciples' gladness, and says the joy of good works no man takes away."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria sees Christ as the new child born incorruptible, on whom joy has a sure foundation."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says their joy was Jesus himself and refers the seeing to the vision of God, the Church travailing in prayer; Alcuin reads 'I will take you to Myself'; Cyprian says to see Christ is to rejoice; Gregory the Great says the elect are promised tribulation in this life with this hope."
+   }
+  ],
+  "debates": [
+   {
+    "question": "When will Christ 'see you again'?",
+    "sides": [
+     {
+      "position": "At his resurrection",
+      "holders": [
+       "Albert Barnes",
+       "Jamieson, Fausset and Brown",
+       "John Chrysostom"
+      ]
+     },
+     {
+      "position": "In a spiritual visit by the Spirit",
+      "holders": [
+       "John Calvin",
+       "John Gill"
+      ]
+     },
+     {
+      "position": "At his final coming or in the vision of God",
+      "holders": [
+       "Matthew Poole",
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   }
+  ],
+  "outliers": [],
+  "themes": [
+   "present sorrow",
+   "I will see you again",
+   "joy no man takes",
+   "the risen Christ dies no more"
+  ],
+  "qa": {
+   "v": 1,
+   "standard": "cow-prose-rules-2026-08-09",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -1913,88 +2435,107 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.27
    }
   }
  },
  "23": {
   "voices": [
-   "A.T. Robertson",
+   "Augustine of Hippo",
+   "Alcuin",
    "Marvin Vincent",
-   "Charles Ellicott",
-   "Albert Barnes",
-   "John Chrysostom",
-   "Matthew Henry",
-   "John Gill",
-   "John Calvin",
-   "John Wesley",
    "Matthew Poole",
-   "Augustine of Hippo"
+   "A.T. Robertson",
+   "Albert Barnes",
+   "Matthew Henry",
+   "John Chrysostom",
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "John Wesley",
+   "Adam Clarke",
+   "Cyprian of Carthage"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson, Vincent and Barnes distinguish the two kinds of asking; Ellicott says the Spirit's illumination removes their need to ask the meaning."
-   },
-   {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom places the saying on the day of the resurrection and says his name will protect them more than his presence."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "several",
-    "summary": "Henry separates asking as inquiry from asking as request; Poole warns that the promise is not of a state without any doubt."
+    "summary": "Vincent distinguishes the verb of questioning from the verb of an inferior's request; Robertson allows either sense; Barnes sees both and stresses that requests now go to the Father; Jamieson, Fausset and Brown and Ellicott place the day in the Spirit's dispensation; Vincent and Ellicott read 'he will give it you in my name'."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the Spirit gives so great a light of understanding; Gill dates the day to the reunion and Pentecost and says the asking meant is questions, not prayer."
+    "summary": "Gill fixes the day at the reunion and Pentecost and makes Christ's name the medium of access to the Father; Calvin calls it a comparison between two conditions of knowledge."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole separates questioning from prayer and warns against reading the promise too rigidly; Henry distinguishes the asking of the ignorant from that of the indigent and calls the promise a bill upon the treasury of heaven."
    },
    {
     "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley calls the promise a charte blanche; Clarke says the Spirit would teach them to pray to the Father in Christ's name as Mediator."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Wesley calls the promise a charte blanche and says they will know all things clearly."
+    "summary": "Chrysostom places the day after the resurrection, when his name will suffice, and shows the power of the name in Acts 4."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the indwelling Spirit will give knowledge correct and incapable of error."
    },
    {
     "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says 'in my name' means a right idea of Christ, and 'whatsoever' means only what bears on the blessed life."
+    "prevalence": "several",
+    "summary": "Augustine refers 'ask me nothing' to the life to come and limits 'whatsoever' and 'in my name'; Alcuin bids us ask the Father on the road meanwhile; Cyprian urges asking in Christ's own prayer."
    }
   ],
   "debates": [
    {
-    "question": "Does 'whatsoever' mean anything at all?",
+    "question": "What is 'that day' when they will ask him nothing?",
     "sides": [
      {
-      "position": "Whatsoever ye shall ask, he will give it, a charte blanche",
+      "position": "The time after the resurrection",
       "holders": [
-       "John Wesley"
+       "John Chrysostom"
       ]
      },
      {
-      "position": "Only what bears on the life of blessedness, and asked with a right idea of Christ",
+      "position": "Pentecost and the Spirit's teaching",
       "holders": [
-       "Augustine of Hippo"
+       "John Gill",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "Matthew Poole"
+      ]
+     },
+     {
+      "position": "The life to come",
+      "holders": [
+       "Augustine of Hippo",
+       "Alcuin"
       ]
      }
     ]
    },
    {
-    "question": "How far does 'ask me nothing' reach?",
+    "question": "Does 'whatsoever' mean anything at all?",
     "sides": [
      {
-      "position": "Their questions will be answered by clear knowledge",
+      "position": "A charte blanche",
       "holders": [
-       "John Wesley",
-       "John Calvin"
+       "John Wesley"
       ]
      },
      {
-      "position": "It is no promise of a state without further doubts in this life",
+      "position": "Only what bears on the life of blessedness, asked with a right idea of Christ",
       "holders": [
-       "Matthew Poole"
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -2002,15 +2543,15 @@
   ],
   "outliers": [],
   "themes": [
-   "ask me nothing",
-   "ask the Father in my name",
    "question and request",
-   "how far the promise reaches"
+   "that day",
+   "ask the Father in my name",
+   "the answer given in Christ's name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2035,53 +2576,96 @@
  },
  "24": {
   "voices": [
-   "A.T. Robertson",
    "John Gill",
    "John Lightfoot",
+   "John Wesley",
    "Albert Barnes",
+   "Adam Clarke",
+   "Jamieson, Fausset and Brown",
+   "Charles Ellicott",
    "John Calvin",
    "Matthew Poole",
-   "Jamieson, Fausset and Brown",
+   "Matthew Henry",
+   "Cyril of Alexandria",
+   "A.T. Robertson",
+   "John Chrysostom",
    "Marvin Vincent",
-   "Adam Clarke",
-   "Charles Ellicott"
+   "Theophylact",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson says they had not yet prayed in Christ's name; Barnes says the truth was reserved for the last; Lightfoot refers it to extraordinary gifts; Vincent reads a continuous imperative; Ellicott ties the joy to the resurrection; Jamieson, Fausset and Brown say prayer in his name presupposes his glorification."
+    "summary": "Barnes says praying in the Mediator's name was reserved for the last; Jamieson, Fausset and Brown, with Olshausen, say it presupposes Christ's glorification; Ellicott ties it to the Spirit not yet given; Robertson sees a plea for parity with the Father; Vincent reads 'be asking'."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the fathers prayed through a Mediator typified in the high priest and sacrifices; Gill says they had prayed but not to the Father in his name, and reads the joy as ministers' joy in their work."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke says to ask in his name is to receive all the salvation requested, that joy may be full."
+    "summary": "Gill says they had asked Christ present, not the Father in his name, or nothing extraordinary; Calvin says the fathers prayed through a Mediator in figures while the veil stood, and that one Advocate suffices."
    },
    {
     "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Lightfoot refers the clause to the extraordinary gifts of the Spirit; Poole says Old Testament prayer was accepted through the typified Mediator without naming him; Henry reads 'nothing' comparatively or as prayer not yet possible in his priestly name."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "several",
+    "summary": "Wesley says they had asked Christ directly; Clarke says they had not yet seen him as the great Mediator."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "several",
+    "summary": "Chrysostom says his departure is good since his name gives greater boldness; Theophylact says gladness is greatest when prayers are fully answered."
+   },
+   {
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Poole says Old Testament prayer went through the typified Mediator but without naming him; the Lord's Prayer gave no direction to pray in his name."
+    "summary": "Cyril of Alexandria says the men of old never practised this prayer, and Christ as Mediator, High Priest and Advocate conveys our prayers."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine says they had not yet known the name, or asked what was nothing beside the full, spiritual joy of seeing the Father."
    }
   ],
   "debates": [
    {
-    "question": "What joy is to be made full?",
+    "question": "Why had they asked nothing in his name until now?",
     "sides": [
      {
-      "position": "The joy of the resurrection promised in verse 22",
+      "position": "They had asked Christ himself while he was present",
       "holders": [
-       "Charles Ellicott"
+       "John Wesley",
+       "John Gill"
       ]
      },
      {
-      "position": "The joy of ministers in a spreading Gospel and converted souls",
+      "position": "The Mediator was not yet revealed or glorified, nor the sacrifice offered",
       "holders": [
+       "Albert Barnes",
+       "Adam Clarke",
+       "Jamieson, Fausset and Brown",
+       "Charles Ellicott",
+       "John Calvin",
+       "Matthew Poole",
+       "Matthew Henry",
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "They had not asked for the extraordinary gifts of the Spirit",
+      "holders": [
+       "John Lightfoot",
        "John Gill"
+      ]
+     },
+     {
+      "position": "What they had asked was nothing beside what they should ask",
+      "holders": [
+       "Augustine of Hippo",
+       "Matthew Henry"
       ]
      }
     ]
@@ -2089,16 +2673,16 @@
   ],
   "outliers": [],
   "themes": [
-   "ask in my name",
+   "hitherto nothing in my name",
    "prayer through the Mediator",
-   "that your joy be full",
-   "why not before"
+   "one Advocate",
+   "that your joy may be full"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2116,65 +2700,125 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.24
+    "expansion": 0.26
    }
   }
  },
  "25": {
   "voices": [
-   "A.T. Robertson",
    "Charles Ellicott",
-   "Jamieson, Fausset and Brown",
+   "Marvin Vincent",
    "John Gill",
    "Adam Clarke",
+   "Matthew Henry",
+   "Jamieson, Fausset and Brown",
+   "A.T. Robertson",
+   "Cyril of Alexandria",
+   "John Calvin",
    "Albert Barnes",
    "John Chrysostom",
    "Matthew Poole",
-   "John Calvin"
+   "Augustine of Hippo",
+   "Gregory the Great"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Ellicott fix the words; Barnes blames Jewish prejudice for the dullness; Jamieson, Fausset and Brown put the plainness at the Spirit's teaching."
+    "summary": "Ellicott prefers 'parables' and says all teaching in words is parable until thought out; Vincent names the vine and the woman in travail; Robertson and Vincent prefer the verb 'to bring tidings from'; Barnes puts the plain showing at the Spirit's coming, not the forty days; Jamieson, Fausset and Brown at the Spirit's teaching."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Gill lists the dark sayings; Calvin says the promise is to give courage that they may not think the teaching useless."
+    "summary": "Calvin says the obscurity lay in their understandings, not the doctrine, and the Spirit made them hear Christ in a new manner; Gill lists the dark sayings and allows the resurrection or Pentecost."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls proverbs figurative sayings, says the Son speaks by the Spirit and sees the full accomplishment in heaven; Poole thinks the time after Pentecost most probable and their knowledge of the Trinity confused."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke says proverbs carry heavenly things through earthly, and dates the plainness to the forty days."
+    "summary": "Clarke says proverbs represent heavenly things through earthly and dates the plainness to the forty days."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says fear stopped their hearing, and they will learn plainly after seeing him risen."
+    "summary": "Chrysostom says fear stopped their hearing and places the plain speech in the forty days after the resurrection."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "eastern-alexandrian",
     "prevalence": "single",
-    "summary": "Poole says their knowledge of the Trinity was still confused, and the plain showing most probably came after Pentecost."
+    "summary": "Cyril of Alexandria leaves the time open between the Spirit's coming and the time after the world's end, when no type or parable will be needed."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine reads a promise to make the disciples spiritual, so that the Son shows the Father as of the same substance; Gregory the Great refers it to the manifesting of Christ's majesty, not unequal to the Father."
    }
   ],
   "debates": [
    {
-    "question": "When does Christ speak plainly of the Father?",
+    "question": "When does Christ show them plainly of the Father?",
     "sides": [
      {
-      "position": "In the forty days between resurrection and ascension",
+      "position": "In the forty days after the resurrection",
       "holders": [
-       "Adam Clarke",
+       "John Chrysostom",
+       "Adam Clarke"
+      ]
+     },
+     {
+      "position": "When the Spirit is given",
+      "holders": [
+       "Albert Barnes",
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
+       "Matthew Poole",
+       "John Calvin",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "Either the Spirit's coming or the life after the world's end",
+      "holders": [
+       "Cyril of Alexandria"
+      ]
+     },
+     {
+      "position": "When the disciples are made spiritual instead of carnal",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Why were his sayings dark to them?",
+    "sides": [
+     {
+      "position": "Their understandings, not the doctrine",
+      "holders": [
+       "John Calvin"
+      ]
+     },
+     {
+      "position": "Their fear",
+      "holders": [
        "John Chrysostom"
       ]
      },
      {
-      "position": "After the Spirit was poured out (or at the second coming)",
+      "position": "Unwillingness to believe he would die",
       "holders": [
-       "Matthew Poole",
-       "Jamieson, Fausset and Brown"
+       "Albert Barnes"
+      ]
+     },
+     {
+      "position": "A confused knowledge of the Trinity",
+      "holders": [
+       "Matthew Poole"
       ]
      }
     ]
@@ -2185,12 +2829,12 @@
    "in proverbs",
    "plain showing of the Father",
    "why the sayings were dark",
-   "when the clarity comes"
+   "when the plainness comes"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2209,63 +2853,102 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.18
+    "expansion": 0.25
    }
   }
  },
  "26": {
   "voices": [
-   "A.T. Robertson",
-   "Albert Barnes",
-   "John Calvin",
-   "Adam Clarke",
-   "John Wesley",
    "John Gill",
+   "John Wesley",
+   "Charles Ellicott",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Matthew Poole",
+   "A.T. Robertson",
+   "John Calvin",
+   "Augustine of Hippo",
+   "Cyril of Alexandria",
+   "Jamieson, Fausset and Brown",
+   "Adam Clarke",
+   "Matthew Henry",
    "John Chrysostom",
-   "Matthew Poole"
+   "Hilary of Poitiers",
+   "Theophylact"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Barnes say the verse does not deny Christ's intercession but stresses the Father's love and readiness."
+    "summary": "Barnes says there was no need to mention the intercession again; Ellicott says Christ does not speak of praying for them because they will pray in his name, though he would if needed; Robertson stresses God's special love for the disciples; Vincent notes the two verbs; Jamieson, Fausset and Brown say he prays, but not to incline an unwilling ear."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the Father refuses nothing asked of his Son; Gill says the intercession continues by presentation of blood and righteousness, not by prayer as on earth."
+    "summary": "Calvin says the Father anticipates the Intercessor and Christ's blood and obedience are a continual intercession; Gill says the intercession goes on, perhaps not by prayer as on earth."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says he does not deny that he would ask the Father; Henry says Christ has erected a throne of grace and does more than he promises."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Clarke and Wesley say the Father needs no entreaty and loves them for their faith."
+    "summary": "Wesley says true knowledge begets prayer and the saying in no way denies intercession; Clarke says the Father needs no entreaty."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says Christ as man addresses the Father for us and as God hears with the Father; Hilary says complete faith has access to the Father without intervention."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the Father gives of his own will, yet the saints still need the Son's mediation."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom reads 'I will not ask' as meaning their love is their advocate."
-   },
-   {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says they had prayed in his name imperfectly until the Spirit came."
+    "prevalence": "several",
+    "summary": "Chrysostom says their love for Christ is their advocate; Theophylact says they will be so in favour with the Father as not to need his intervention."
    }
   ],
   "debates": [
    {
-    "question": "How does Christ's intercession continue?",
+    "question": "How does Christ's intercession stand after this saying?",
     "sides": [
      {
-      "position": "As the intercession of Hebrews, simply not needing to be mentioned again",
+      "position": "It continues; there was simply no need to mention it again",
       "holders": [
        "Albert Barnes",
-       "A.T. Robertson"
+       "John Gill",
+       "Matthew Poole",
+       "John Wesley"
       ]
      },
      {
-      "position": "Continued, but by his appearance and blood rather than prayer as on earth",
+      "position": "He does not speak of it because they will pray in his name themselves, though he would pray if needed",
       "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "It is his sacrifice and obedience pleading, not supplication on his knees",
+      "holders": [
+       "John Calvin",
        "John Gill"
+      ]
+     },
+     {
+      "position": "As man he addresses the Father; as God he hears with the Father",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "The Father gives of his own will, yet the saints still need the Son's mediation",
+      "holders": [
+       "Cyril of Alexandria"
       ]
      }
     ]
@@ -2273,15 +2956,15 @@
   ],
   "outliers": [],
   "themes": [
-   "I say not I will pray",
+   "I say not that I will pray",
    "Christ's intercession not denied",
-   "the Father's own love",
-   "praying in his name fully understood"
+   "the Father's own readiness",
+   "asking in his name"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -2300,49 +2983,93 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.29
+    "expansion": 0.34
    }
   }
  },
  "27": {
   "voices": [
    "A.T. Robertson",
+   "Marvin Vincent",
+   "Matthew Henry",
+   "John Chrysostom",
    "Albert Barnes",
    "Charles Ellicott",
+   "Cyril of Alexandria",
+   "Augustine of Hippo",
    "John Calvin",
-   "John Chrysostom",
-   "John Gill"
+   "John Gill",
+   "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Theophylact",
+   "Ambrose of Milan"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson, Barnes and Ellicott read the verb as warm love, tied to communion with the Father (14:21, 23); Ellicott notes the order of the clauses."
+    "summary": "Robertson and Vincent read the verb as warm, natural affection; Barnes and Ellicott refer to 14:21 and 14:23; Ellicott says receiving the Father's love comes of loving the Son and notes faith placed after love; Jamieson, Fausset and Brown say their love is called forth by God's eternal love."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin and Gill say their love is the evidence, not the cause, of the Father's love, which is from everlasting."
+    "summary": "Calvin says God loves his own secretly before they are created, and they are said to be loved when they hold the pledge of his fatherly love in Christ; Gill says their love is the effect, not the cause, of the Father's."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls the Father their friend and warns against hard thoughts of God; Poole says the love has no cause in the creature though its manifestations are drawn forth by their love."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says God loved while still unloved and loves what he has wrought in us; Ambrose says he who came forth from God has only what is proper to God."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says the Father anticipates the Mediator's request, and reads 'came out from God' as birth from the Father's substance or as becoming man."
    },
    {
     "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says learning they were the Father's friends made them breathe again."
+    "prevalence": "several",
+    "summary": "Chrysostom says learning they were the Father's friends made them breathe again; Theophylact warns that to fall from Christ's love is to fall from the Father's."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Is the disciples' love the cause of the Father's love?",
+    "sides": [
+     {
+      "position": "No: the Father's love comes first and causes theirs",
+      "holders": [
+       "Augustine of Hippo",
+       "John Calvin",
+       "John Gill",
+       "Jamieson, Fausset and Brown"
+      ]
+     },
+     {
+      "position": "The love has no cause in them, but its manifestations are drawn forth by their love to Christ",
+      "holders": [
+       "Matthew Poole"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "the Father himself loveth you",
-   "warm love",
-   "love is evidence, not cause",
-   "union with God through Christ"
+   "warm and friendly love",
+   "which love comes first",
+   "faith working by love"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
@@ -2360,58 +3087,86 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.36
+    "expansion": 0.41
    }
   }
  },
  "28": {
   "voices": [
    "Adam Clarke",
-   "A.T. Robertson",
-   "Albert Barnes",
-   "Charles Ellicott",
    "Matthew Henry",
+   "A.T. Robertson",
+   "Marvin Vincent",
+   "Albert Barnes",
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Jamieson, Fausset and Brown",
+   "John Chrysostom",
    "John Gill",
+   "Augustine of Hippo",
+   "Hilary of Poitiers",
+   "John of Damascus",
+   "Athanasius",
+   "Hippolytus of Rome",
+   "Tertullian",
    "John Calvin",
-   "Jamieson, Fausset and Brown"
+   "Cyril of Alexandria",
+   "Ambrose of Milan",
+   "Cyprian of Carthage"
   ],
   "schools": [
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke's fourfold outline: from the Father, into the world, out of it by death, to the Father by ascension."
+    "summary": "Clarke reads four steps, from eternity, incarnation, death and ascension, as an abridgment of the faith."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls whence he came and whither he went the Alpha and Omega of the mystery of godliness and says he is still spiritually present with his church; Poole says his origin is not from the world and he is equal with the Father."
    },
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson reads the aorist and perfect as the Incarnation, now permanent; Barnes and Ellicott say heaven is his home; Jamieson, Fausset and Brown hear Christ thinking aloud."
+    "summary": "Robertson says the Incarnation is a permanent fact; Vincent prefers 'out of'; Barnes glosses 'sent by the Father'; Ellicott says heaven is his home; Jamieson, Fausset and Brown hear Christ thinking aloud."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the verse points to the divine power in Christ on which faith rests; Gill says the coming forth means the incarnation, without change of place or separation from the Father."
+    "summary": "Gill takes the coming forth as the incarnation, not the eternal filiation, with no change of place; Calvin says it points to the divine power in Christ, shed from heaven after his going."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says he is of the Father, was sent in the flesh where he already was, and never forsook the world; Hilary parts birth from coming into the world; Ambrose says God passes not from place to place; Hippolytus says the Word, not the Father, came down; Tertullian calls the Son the Father's Commissioner; Cyprian draws joy from going to the Father."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says he left neither the Father nor mankind and his return proves him no false prophet; Athanasius likens the Father's deity passing to the Son to a well and its river; John of Damascus reads a being by generation, not creation."
+   },
+   {
+    "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Henry says it comforts them that he returns to his Father."
+    "summary": "Chrysostom says the coming proved their faith not vain and the going that they would be protected."
    }
   ],
   "debates": [
    {
-    "question": "Is the verse a creed for the disciples or Christ thinking aloud?",
+    "question": "What does 'I came forth from the Father' mean?",
     "sides": [
      {
-      "position": "A creed in miniature that draws their confession",
+      "position": "His coming in the flesh in time, not his eternal filiation",
       "holders": [
-       "Adam Clarke",
-       "Albert Barnes"
+       "John Gill"
       ]
      },
      {
-      "position": "Tentatively, Christ thinking aloud, grateful to his own spirit",
+      "position": "His birth from the Father, as distinct from his coming into the world",
       "holders": [
-       "Jamieson, Fausset and Brown"
+       "Hilary of Poitiers",
+       "John of Damascus",
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -2420,14 +3175,14 @@
   "outliers": [],
   "themes": [
    "from the Father, to the Father",
-   "the whole gospel in brief",
-   "what the coming forth means",
-   "he does not leave the world"
+   "the faith in brief",
+   "birth and mission",
+   "no change of place"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "B",
    "checks": [
     "length",
@@ -2446,7 +3201,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.1
+    "expansion": 0.11
    }
   }
  },
@@ -2454,39 +3209,54 @@
   "voices": [
    "A.T. Robertson",
    "Charles Ellicott",
-   "Albert Barnes",
    "Marvin Vincent",
-   "John Gill",
+   "Albert Barnes",
    "Matthew Poole",
+   "Matthew Henry",
+   "John Gill",
+   "Adam Clarke",
+   "Cyril of Alexandria",
+   "Hilary of Poitiers",
+   "Jamieson, Fausset and Brown",
    "John Calvin",
    "Augustine of Hippo",
-   "Chrysostom"
+   "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson, Ellicott and Barnes say Christ's plain word resolved their perplexity; Vincent distinguishes the form and purport of speech."
+    "summary": "Robertson glosses no dark saying; Vincent parts form and purport; Barnes says verse 28 resolved their perplexity; Ellicott says it only seems to them that the promised light has come; Jamieson, Fausset and Brown see a glimpse and an infant faith."
    },
    {
-    "school": "eastern-antiochene",
-    "prevalence": "single",
-    "summary": "Chrysostom says they were refreshed at being in the Father's favour, and marks the self-regard in their claim."
-   },
-   {
-    "school": "latin-fathers",
-    "prevalence": "single",
-    "summary": "Augustine says they did not understand their own not understanding."
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole says the plain word ended their inquiries; Henry says one word did them more good than all the rest."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says a real gladness that did not yet understand; Gill says light flashed into their minds and they did understand."
+    "summary": "Gill says light darted into their minds; Calvin says the mere odour of the consolation refreshed them and they thought they understood more than they did."
    },
    {
-    "school": "puritan-evangelical",
+    "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Poole reports that Christ's plain word ended their inquiries about his going."
+    "summary": "Clarke says they received more light on Christ's person and office than ever before."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says they marvel at language with nothing of a parable in it."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says they did not even understand that they did not understand; Hilary says they began to see his eternal generation."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says they were refreshed at being in favour with the Father."
    }
   ],
   "debates": [
@@ -2494,18 +3264,21 @@
     "question": "Did the disciples really understand?",
     "sides": [
      {
-      "position": "Yes: light flashed in, and their questions ended",
+      "position": "Yes: real light was given them",
       "holders": [
        "John Gill",
-       "Matthew Poole"
+       "Adam Clarke",
+       "Cyril of Alexandria",
+       "Hilary of Poitiers"
       ]
      },
      {
-      "position": "Not fully: gladness greater than understanding, even self-regard",
+      "position": "Not fully: their joy ran ahead of their understanding",
       "holders": [
+       "Charles Ellicott",
+       "Jamieson, Fausset and Brown",
        "John Calvin",
-       "Augustine of Hippo",
-       "Chrysostom"
+       "Augustine of Hippo"
       ]
      }
     ]
@@ -2514,14 +3287,14 @@
   "outliers": [],
   "themes": [
    "now speakest thou plainly",
+   "no proverb",
    "light breaking",
-   "gladness greater than understanding",
-   "no proverb"
+   "joy ahead of understanding"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2540,54 +3313,83 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.12
+    "expansion": 0.14
    }
   }
  },
  "30": {
   "voices": [
-   "A.T. Robertson",
    "Albert Barnes",
-   "Charles Ellicott",
-   "John Gill",
+   "A.T. Robertson",
+   "Marvin Vincent",
    "John Wesley",
    "Adam Clarke",
+   "John Gill",
+   "Matthew Henry",
+   "Augustine of Hippo",
+   "Hilary of Poitiers",
+   "Cyril of Alexandria",
+   "Charles Ellicott",
+   "Matthew Poole",
    "John Chrysostom"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson, Barnes and Ellicott say Christ's reading of their unspoken thoughts opened their minds and proved his omniscience and origin."
-   },
-   {
-    "school": "reformed",
-    "prevalence": "single",
-    "summary": "Gill says the proof confirmed a faith they already had, as Nathanael's, and fits a Jewish sign of the Messiah."
+    "summary": "Barnes and Robertson say his answer to unspoken doubts showed he knew their hearts; Vincent prefers 'we know'; Ellicott sees the promise of verse 23 seeming fulfilled and a new faith on a new proof."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "several",
-    "summary": "Wesley hears an echo of verse 27; Clarke says they own the God who searches the heart."
+    "summary": "Wesley hears an echo of verse 27; Clarke says they confess the God who searches the heart."
+   },
+   {
+    "school": "reformed",
+    "prevalence": "single",
+    "summary": "Gill says Christ knows the first motion of desire, and the proof strengthened a faith they already had, as with Nathanael."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says his knowledge of thoughts proves a divine person, and his concise commentary that they knew not their own weakness; Poole says it confirmed a weak faith."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says foreseeing thoughts was great enough for babes, the greater truth being that the Father is with him; Hilary says reading hearts belongs to the Son, not a mere messenger."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says knowing secrets belongs to God alone and 'now are we sure' marks faith first firmly settled."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says Christ does not accept their claim, since they do not yet believe."
+    "summary": "Chrysostom says Christ does not accept their words, since they do not yet believe."
    }
   ],
   "debates": [
    {
-    "question": "Is their confession true faith?",
+    "question": "What kind of faith do they confess?",
     "sides": [
      {
-      "position": "It confirms a faith they already had",
+      "position": "A faith they already had, now confirmed",
       "holders": [
-       "John Gill"
+       "John Gill",
+       "Matthew Poole",
+       "Cyril of Alexandria"
       ]
      },
      {
-      "position": "Christ does not accept it: when they say they believe they do not yet believe",
+      "position": "A new faith on a new proof of his divinity",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "Not yet true faith: Christ does not accept their words",
       "holders": [
        "John Chrysostom"
       ]
@@ -2598,14 +3400,14 @@
   "outliers": [],
   "themes": [
    "thou knowest all things",
-   "confession from his omniscience",
-   "came forth from God",
-   "faith riper in word than in strength"
+   "answering unspoken thoughts",
+   "camest forth from God",
+   "faith confirmed or not yet"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2624,7 +3426,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.33
+    "expansion": 0.41
    }
   }
  },
@@ -2632,32 +3434,67 @@
   "voices": [
    "Charles Ellicott",
    "Jamieson, Fausset and Brown",
+   "Matthew Poole",
+   "Bede",
+   "Albert Barnes",
    "John Gill",
-   "John Calvin",
    "A.T. Robertson",
-   "Albert Barnes"
+   "Marvin Vincent",
+   "John Calvin",
+   "Matthew Henry",
+   "Adam Clarke",
+   "John Chrysostom",
+   "Augustine of Hippo",
+   "Cyril of Alexandria"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Ellicott and Jamieson, Fausset and Brown read a statement that their faith is real but soon to be tested; Robertson says it is genuine but self-confident; Barnes says it sets them to examine their hearts."
+    "summary": "Ellicott and Jamieson, Fausset and Brown read a statement: their faith is real but soon to be tested; Barnes says the question puts them on examining their hearts; Robertson says their belief was genuine but too self-confident; Vincent says the now looks to the coming trial."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin hears a gentle correction of their self-satisfaction; Gill says the reproof falls on their security and boasting, and allows a statement or imperative reading."
+    "summary": "Calvin calls the question ironical, since persecution is a touchstone of faith, yet holds their faith was weakened, not extinguished; Gill says it reproves their security and boasting, and notes the Syriac and Arabic imperative."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry calls it the gentle rebuke: if now, why not sooner, and why not ever; Poole notes those who read it as a statement that it is well they believe at last."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke asks whether they will keep their conviction in the hour of trial."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Bede allows reproach or affirmation; Augustine says they were still small in the inner man and would leave behind even what they now believed."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says that now, when they believe, they do not yet believe, and he does not accept their words."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says they would be confirmed only when the Spirit came, and the forewarning would ground their faith that he is God."
    }
   ],
   "debates": [
    {
-    "question": "Is the reply a rebuke of their confidence, or a statement about what is coming?",
+    "question": "Is Christ questioning their faith or affirming it?",
     "sides": [
      {
-      "position": "A gentle rebuke of their self-satisfaction",
+      "position": "A question that rebukes their confidence",
       "holders": [
        "John Calvin",
-       "John Gill"
+       "John Gill",
+       "Matthew Henry",
+       "Albert Barnes"
       ]
      },
      {
@@ -2668,19 +3505,37 @@
       ]
      }
     ]
+   },
+   {
+    "question": "Did their faith fail entirely at the arrest?",
+    "sides": [
+     {
+      "position": "They left behind even what they then believed",
+      "holders": [
+       "Augustine of Hippo"
+      ]
+     },
+     {
+      "position": "Weakened, but something was left to grow again",
+      "holders": [
+       "John Calvin"
+      ]
+     }
+    ]
    }
   ],
   "outliers": [],
   "themes": [
    "do ye now believe",
-   "genuine but untested faith",
-   "overconfidence",
-   "faith unaware of its weakness"
+   "question or statement",
+   "faith tested by trial",
+   "self-confidence",
+   "the Spirit yet to confirm them"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2699,7 +3554,7 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.39
+    "expansion": 0.49
    }
   }
  },
@@ -2708,39 +3563,109 @@
    "A.T. Robertson",
    "John Gill",
    "Marvin Vincent",
-   "Albert Barnes",
+   "John Chrysostom",
    "Adam Clarke",
-   "John Calvin"
+   "Matthew Poole",
+   "Charles Ellicott",
+   "Matthew Henry",
+   "Albert Barnes",
+   "Jamieson, Fausset and Brown",
+   "John Calvin",
+   "Cyril of Alexandria",
+   "Augustine of Hippo"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson says the hour has virtually begun; Vincent reads the scattering as purposed in the divine counsel; Barnes traces where they scattered and what being alone meant."
-   },
-   {
-    "school": "wesleyan-arminian",
-    "prevalence": "single",
-    "summary": "Clarke says their faith will be so shaken that each runs to save himself."
+    "summary": "Robertson says the hour has virtually begun and the scattering is of sheep before the wolf; Vincent reads it as purposed in the divine counsel; Ellicott says they fled to lodgings in Jerusalem and that Christ was always alone and never alone; Barnes says they went home, leaving him to die without sympathy; Jamieson, Fausset and Brown hear wrong felt, but lovingly."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says Christ loses nothing of his dignity when forsaken; Gill distinguishes the comforting presence withdrawn on the cross from the supporting presence that remained."
+    "summary": "Calvin says Christ forsaken by men loses nothing of his dignity, and God alone should satisfy us; Gill sees Zechariah 13:7 fulfilled and distinguishes the comforting presence withdrawn on the cross from the supporting presence that remained."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Henry says they fled to friends in Jerusalem and reads the Father's presence as Christ's own and every believer's; Poole warns those who think their faith strongest."
+   },
+   {
+    "school": "wesleyan-arminian",
+    "prevalence": "single",
+    "summary": "Clarke says their faith would be so shaken that each would run to save himself."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "single",
+    "summary": "Cyril of Alexandria says he was not alone as God, but spoke as Man to teach that God stands by us when brethren flee."
+   },
+   {
+    "school": "latin-fathers",
+    "prevalence": "single",
+    "summary": "Augustine asks who goes to him who is with him: the Son came forth without withdrawing from the Father's presence."
+   },
+   {
+    "school": "eastern-antiochene",
+    "prevalence": "single",
+    "summary": "Chrysostom says fear would keep them from even fleeing together, and the Father's presence was said on their account."
    }
   ],
-  "debates": [],
+  "debates": [
+   {
+    "question": "Where did they scatter to?",
+    "sides": [
+     {
+      "position": "To lodgings and friends in Jerusalem",
+      "holders": [
+       "Charles Ellicott",
+       "Matthew Henry"
+      ]
+     },
+     {
+      "position": "To their homes, and afterwards to Galilee",
+      "holders": [
+       "Albert Barnes",
+       "John Gill"
+      ]
+     }
+    ]
+   },
+   {
+    "question": "Was the Father's presence withdrawn on the cross?",
+    "sides": [
+     {
+      "position": "The comforting presence was withdrawn while he bore sin, not the supporting presence",
+      "holders": [
+       "John Gill"
+      ]
+     },
+     {
+      "position": "Eclipsed for a moment and at once restored",
+      "holders": [
+       "Charles Ellicott"
+      ]
+     },
+     {
+      "position": "He still addressed him as his God and committed his spirit to him",
+      "holders": [
+       "Albert Barnes"
+      ]
+     }
+    ]
+   }
+  ],
   "outliers": [],
   "themes": [
    "ye shall be scattered",
    "leave me alone",
    "yet not alone, the Father with me",
-   "kinds of presence"
+   "the presence on the cross"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
+   "generated": "2026-12-27",
    "grade": "A",
    "checks": [
     "length",
@@ -2759,46 +3684,64 @@
    "fidelity": {
     "grade": "A",
     "checked_by": "self",
-    "expansion": 0.28
+    "expansion": 0.34
    }
   }
  },
  "33": {
   "voices": [
-   "A.T. Robertson",
+   "Jamieson, Fausset and Brown",
+   "Augustine of Hippo",
    "John Gill",
    "Matthew Poole",
    "Adam Clarke",
    "Albert Barnes",
+   "A.T. Robertson",
+   "Cyril of Alexandria",
+   "John Chrysostom",
+   "Charles Ellicott",
+   "Marvin Vincent",
    "John Calvin",
-   "Jamieson, Fausset and Brown",
-   "John Chrysostom"
+   "Gregory the Great",
+   "Eusebius of Caesarea",
+   "Leo the Great",
+   "Matthew Henry"
   ],
   "schools": [
    {
     "school": "grammatical-historical",
     "prevalence": "several",
-    "summary": "Robertson and Barnes read peace in Christ and a settled victory over the world, won by vanquishing its prince; Jamieson, Fausset and Brown say the peace is not unruffled and the victory is for them."
+    "summary": "Jamieson, Fausset and Brown say the words wind up the whole discourse and the peace is far from unruffled; Ellicott, Clarke and Vincent note the reading ye have tribulation; Robertson calls the perfect a majestic proclamation of victory; Barnes says he overcame the prince of this world by his death."
    },
    {
     "school": "reformed",
     "prevalence": "several",
-    "summary": "Calvin says the consolations were needed, since afflictions await believers; Gill says peace is found only in Christ and the tribulation is a father's correction."
+    "summary": "Calvin says the world is a troubled sea and the victory was won for our sake, so we must not seek exemption from the cross; Gill finds peace only in Christ's person and sacrifice, and the tribulation a fatherly correction."
+   },
+   {
+    "school": "puritan-evangelical",
+    "prevalence": "several",
+    "summary": "Poole reads the peace as a calm temper, the effect of peace with God, and the world overcome by soldiers under Christ; Henry says believers have only to pursue his victory."
    },
    {
     "school": "wesleyan-arminian",
     "prevalence": "single",
-    "summary": "Clarke says the peace of God includes all blessedness."
+    "summary": "Clarke says the peace includes all possible blessedness."
    },
    {
-    "school": "puritan-evangelical",
-    "prevalence": "single",
-    "summary": "Poole says peace is a calm temper, the effect of peace with God, and the world's temptations are overcome under Christ the Captain."
+    "school": "latin-fathers",
+    "prevalence": "several",
+    "summary": "Augustine says peace in him is the object of the whole discourse, Christians must look for tribulation, and he would not have overcome had the world overcome his members; Gregory says have me within, since the world is without; Leo says we do not overcome in our own strength."
    },
    {
     "school": "eastern-antiochene",
     "prevalence": "single",
-    "summary": "Chrysostom says the conquest will be known hereafter and warns against making the words a doctrine."
+    "summary": "Chrysostom warns against dragging the words into a doctrine and says the disciples must not despond when the master has won."
+   },
+   {
+    "school": "eastern-alexandrian",
+    "prevalence": "several",
+    "summary": "Cyril of Alexandria says sin is not the bond of peace, and Christ conquered as man so that we are conquerors; Eusebius says he foretold their sufferings openly, without deceit."
    }
   ],
   "debates": [
@@ -2812,13 +3755,13 @@
       ]
      },
      {
-      "position": "Peace found only in Christ's blood, righteousness and sacrifice, not in duties or graces",
+      "position": "Peace found only in Christ's person, blood, righteousness and sacrifice",
       "holders": [
        "John Gill"
       ]
      },
      {
-      "position": "All possible blessedness: light, strength, comfort, the sense of divine favour",
+      "position": "All possible blessedness",
       "holders": [
        "Adam Clarke"
       ]
@@ -2831,13 +3774,13 @@
    "in me ye have peace",
    "in the world tribulation",
    "I have overcome the world",
-   "courage from his victory"
+   "victory won for us"
   ],
   "qa": {
    "v": 1,
    "standard": "cow-prose-rules-2026-08-09",
-   "generated": "2026-12-25",
-   "grade": "A",
+   "generated": "2026-12-27",
+   "grade": "B",
    "checks": [
     "length",
     "refs-linked",
