@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-27 (Refs and concepts, B3 (B - Reader): reference linker run over the Bible dictionaries: Smith 16,609 new links (it had almost none), ISBE 886, Easton 40; shipped in parts because of the path count)
 > 2026-12-27 (Refs and concepts, A2 (B - Reader): 53 more Biblepedia aliases, two chained redirects fixed; new-article list docs/plans/refs-and-concepts-tiers.md (doctrine group sorted; dictionary, encyclopedia and mined groups next))
 > 2026-12-27 (Refs and concepts, B1-B3 (B - Reader): build-time reference linker scripts/link-refs.py; first pass links 194 references in the Kingdom commentary chapter files and repairs 333 broken '&#1' link prefixes; lexicons left as they are (versification differs))
 > 2026-12-27 (Refs and concepts, A1 (B - Reader): 150 Biblepedia aliases live, so existing articles highlight under the names prose uses: Feast of Tabernacles, Mercy seat, Pillar of Cloud, Infant Baptism, Covenant of Works and others; each alias occurs in the reader text, clashes with no term, has one target)
