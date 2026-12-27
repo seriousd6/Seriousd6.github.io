@@ -14,7 +14,7 @@ Sorted so far:
 
 All four groups are sorted: about 53 articles in Tier 1, 129 in Tier 2 and 47 in Tier 3, some 230 in all.
 
-Written so far (docs/plans/biblepedia-articles/rc-*.txt): rc-01..rc-03 Tier 1 and the first of Tier 2; rc-04 Little Horn through Fullness of the Gentiles; rc-05 Day of Pentecost through Davidic Covenant, with Cleansing of the Temple and Author and Finisher (100 articles). Bottomless Pit and Son of Perdition went in as aliases of Abyss and Man of Sin, Captain of Salvation as an alias of Author and Finisher. Next: Suffering Servant onward.
+Written so far (docs/plans/biblepedia-articles/rc-*.txt): rc-01..rc-03 Tier 1 and the first of Tier 2; rc-04 Little Horn through Fullness of the Gentiles; rc-05 Day of Pentecost through Davidic Covenant, with Cleansing of the Temple and Author and Finisher (100 articles); rc-06 Suffering Servant through Farewell Discourse (120 articles). Bottomless Pit and Son of Perdition went in as aliases of Abyss and Man of Sin, Captain of Salvation as an alias of Author and Finisher; New Heaven and New Earth, Road to Emmaus and Branch of the Lord as aliases of New Heavens, Emmaus and Branch. Next: I Am Sayings onward.
 
 ## Tier 1 (50 hits or more, and the Revelation set)
 
