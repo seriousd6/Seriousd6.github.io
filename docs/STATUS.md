@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-28 (B3 MKT commentaries linked: 98,610 links in 198 files)
 > 2026-12-28 (B3 catena links, part 3: Matthew–Revelation, 260 files)
 > 2026-12-28 (B3 catena links, part 2: Psalms–Malachi, 451 files; Job waits for N - Study)
 > 2026-12-28 (B3 catena links, part 1: Genesis–Esther, 436 files; importer links refs)

@@ -187,7 +187,7 @@ For each dataset, in this order:
 |---|---|---|
 | 1 | Reader's sources pane, commentary/cow (499k) | **Wait until B - Reader's synthesis refresh is complete**, since the catena is their input. Agree with them that stored links in the input don't disturb their pipeline. Make the importer (scripts/import-commentary-sources.py) call the linker, so a re-import keeps the links. |
 | 2 | Lexicons (250k) | Many Roman-chapter and number-attached forms. |
-| 3 | mkt-christ, mkt-context, mkt-original (81k) | Nearly all normal shape. |
+| 3 | mkt-christ, mkt-context, mkt-original (81k) | Nearly all normal shape. **2026-12-28:** done, 98,610 links in 198 book files; text and keys unchanged. |
 | 4 | Smith, ISBE, Easton (30k) | Easton has 3,733 "Gen."-style forms. |
 | 5 | Church Fathers (7k) | Latin numbering on; read 100 samples, not 50. |
 | 6 | Study guides, Biblepedia, library, devotionals, and the rest | Link the source files in data/devotionals; tools/build-assets.mjs splits them into the day files. **2026-12-27:** Biblepedia articles done (367 new links in 179 articles; the page only wires stored links). Study guides left as they are: their own `{Ref|label}` markup would break, and their built pages run the runtime linker. Devotionals are plain text escaped on display, so stored links would show as code; they need a runtime call in daily.js instead. The library already runs the runtime linker when it renders. |
