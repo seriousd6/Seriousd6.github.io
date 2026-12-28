@@ -126,6 +126,8 @@ terms.js already puts redirect entries into its phrase list and sends a click to
 
 Rerun the concept survey after each content wave: new books' treatments, new syntheses, new devotionals. Add new gaps to the A2 list.
 
+**2026-12-28:** rerun after A3; results and the next wave's list in [refs-and-concepts-tiers.md](refs-and-concepts-tiers.md#a4-re-survey-2026-12-28). Doctrine gaps 211 to 1; three aliases added.
+
 ---
 
 ## Part B: References
@@ -221,7 +223,7 @@ Add a check to `scripts/validate-data.py`. It counts the plain references in eac
 3. **A2, the cleaned list.** One session, then David picks the tiers.
 4. **B3, dataset by dataset.** The lexicons and dictionaries can go first, because they don't wait on B - Reader. The catena goes once B - Reader's refresh is complete. One commit per dataset.
 5. **A3, new articles.** In batches, when the usage limits allow. Done 2026-12-27: 221 articles in rc-01..rc-12, all three tiers, each read by N - theology.
-6. **B5 and A4.** Once B3 and A3 are done.
+6. **B5 and A4.** Once B3 and A3 are done. Done 2026-12-28.
 
 ## Decisions for David
 

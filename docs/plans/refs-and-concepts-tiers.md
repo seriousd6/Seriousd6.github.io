@@ -179,3 +179,21 @@ Encyclopedia headwords that serve the site: creeds and confessions, councils, hi
 - Fathers named in the commentary who have no article: Justin Martyr (26); Clement of Rome (16); Clement of Alexandria (16); Dionysius of Alexandria (44); Ignatius of Antioch (3); Theodore of Mopsuestia (3); Ephraem the Syrian (4)
 - Texts and manuscripts: Masoretic Text (4); Codex Bezae (34); Codex Alexandrinus (9); Harmony of the Gospels (4)
 - From the dictionary group: Church Government (10); Book of Enoch (10); Apostolic Fathers (1); Roman Law (71); Arch of Titus (13)
+
+## A4 re-survey (2026-12-28)
+
+The concept survey rerun after A3 (scripts in kbs-ft-work/surveys/conceptsurvey.py):
+
+| | 2026-12-25 | 2026-12-28 |
+|---|---|---|
+| Biblepedia entries the reader can highlight | 10,692 | 11,988 |
+| Candidates in the text with no entry | 2,196 | 2,022 |
+| Doctrine and Bible-phrase gaps | 211 | 1 |
+| Bible-dictionary gaps | 403 | 296 |
+
+Three aliases added with this survey: Name of God (165 hits) to Names of God, God's Word (630) to Word of God, God's Presence (614) to Presence of God.
+
+Left for the next wave:
+- **People of God** (God's people, 527 hits, mostly treatments): no article yet; write one.
+- **Messianic Secret** (2 hits): too rare for now.
+- The rest of the mined list is commentator pairs ("Fausset and Brown"), common phrases ("Because He", "Lord God") or phrases whose ordinary sense would be over-highlighted ("Right hand", "Most Holy", "the house of the Lord"); none is added.

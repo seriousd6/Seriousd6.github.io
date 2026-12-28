@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-28 (Refs and concepts A4: concept survey rerun (doctrine gaps 211 to 1); aliases Name of God, God's Word, God's Presence)
 > 2026-12-28 (Refs and concepts B5: validate-data fails if plain references reappear in linked data (scripts/check-plain-refs.py))
 > 2026-12-28 (Reference links: book number no longer read as a verse; ~1,340 wrong links repaired in 543 files)
 > 2026-12-28 (B3 MKT commentaries linked: 98,610 links in 198 files)
