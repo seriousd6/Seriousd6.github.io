@@ -210,6 +210,8 @@ For each dataset, in this order:
 
 Add a check to `scripts/validate-data.py`. It counts the plain references in each dataset already linked, and fails if new ones appear. New content must then arrive linked, or go through the linker.
 
+**Done 2026-12-28:** scripts/check-plain-refs.py, run by validate-data.py (about 20 seconds on 12 cores). Per dataset it counts the strings link-refs.py would still change, with that dataset's own settings, against scripts/plain-refs-baseline.json. Everything linked counts 0 except Job in the catena (1,038, waiting for N - Study). After linking more, run it with --update.
+
 ---
 
 ## Order and effort

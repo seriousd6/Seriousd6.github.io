@@ -330,6 +330,15 @@ got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'impo
 print('      ' + got.stdout.strip().replace('\n', '\n      '))
 check(got.returncode == 0, 'import-lexicons.py check')
 
+# Reference links (refs and concepts, B5): data already linked stays linked; new text must come
+# through scripts/link-refs.py. Counts against scripts/plain-refs-baseline.json.
+print('\n[plain-refs] Bible references in linked data are links')
+got = subprocess.run([sys.executable, '-X', 'utf8', str(ROOT / 'scripts' / 'check-plain-refs.py')],
+                     capture_output=True, text=True, encoding='utf-8')
+for line in (got.stdout + got.stderr).splitlines():
+    print('      ' + line)
+check(got.returncode == 0, 'check-plain-refs.py: no new plain references in linked data')
+
 print()
 if fails:
     print(f'{len(fails)} FAILURE(S)')
