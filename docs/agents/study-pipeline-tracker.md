@@ -43,7 +43,7 @@
 | 12 | 2 Kings | OT | 25 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 25 chapters |
 | 13 | 1 Chronicles | OT | 29 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 29 chapters |
 | 14 | 2 Chronicles | OT | 36 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 36 chapters |
-| 15 | Ezra | OT | 10 | ⬜ |
+| 15 | Ezra | OT | 10 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 10 chapters |
 | 16 | Nehemiah | OT | 13 | ⬜ |
 | 17 | Esther | OT | 10 | ⬜ |
 | 18 | Job | OT | 42 | ⬜ |
