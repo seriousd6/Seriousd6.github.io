@@ -40,7 +40,7 @@
 | 9 | 1 Samuel | OT | 31 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 31 chapters |
 | 10 | 2 Samuel | OT | 24 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 24 chapters |
 | 11 | 1 Kings | OT | 22 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 22 chapters |
-| 12 | 2 Kings | OT | 25 | ⬜ |
+| 12 | 2 Kings | OT | 25 | ✅ 2026-12-27 N - Bible Study, Sonnet helpers; N - theology read all 25 chapters |
 | 13 | 1 Chronicles | OT | 29 | ⬜ |
 | 14 | 2 Chronicles | OT | 36 | ⬜ |
 | 15 | Ezra | OT | 10 | ⬜ |
