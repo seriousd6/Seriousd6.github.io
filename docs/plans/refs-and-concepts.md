@@ -190,7 +190,7 @@ For each dataset, in this order:
 | 3 | mkt-christ, mkt-context, mkt-original (81k) | Nearly all normal shape. |
 | 4 | Smith, ISBE, Easton (30k) | Easton has 3,733 "Gen."-style forms. |
 | 5 | Church Fathers (7k) | Latin numbering on; read 100 samples, not 50. |
-| 6 | Study guides, Biblepedia, library, devotionals, and the rest | Link the source files in data/devotionals; tools/build-assets.mjs splits them into the day files. |
+| 6 | Study guides, Biblepedia, library, devotionals, and the rest | Link the source files in data/devotionals; tools/build-assets.mjs splits them into the day files. **2026-12-27:** Biblepedia articles done (367 new links in 179 articles; the page only wires stored links). Study guides left as they are: their own `{Ref|label}` markup would break, and their built pages run the runtime linker. Devotionals are plain text escaped on display, so stored links would show as code; they need a runtime call in daily.js instead. The library already runs the runtime linker when it renders. |
 
 **Size cost:** each link adds about 40 bytes, so the whole pass adds about 35 MB uncompressed, much less compressed. Check the offline download and the box's disk before step 1. If it is too large, David can choose a shorter link form.
 
