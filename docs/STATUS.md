@@ -1,6 +1,7 @@
 # STATUS — live view
 
 > Update this file in the same commit as the work it describes.
+> 2026-12-28 (B3 catena links, part 2: Psalms–Malachi, 451 files; Job waits for N - Study)
 > 2026-12-28 (B3 catena links, part 1: Genesis–Esther, 436 files; importer links refs)
 > 2026-12-27 (Refs and concepts, B4 (B - Reader; N - Study reviewed): runtime reference linker fixed - 'See John 3:16', 'Isa. 43:1', '1Co 13:4' now link; devotional references tagged; 18 older book forms in books.json; search unchanged. Next: the catena (B3), then B5 and A4.)
 > 2026-12-27 (Refs and concepts, B3 (B - Reader): 367 build-time reference links in 179 Biblepedia articles (the page only wires stored links); study guides, devotionals and library judged in the plan. Next: devotionals runtime link, then the catena.)
