@@ -19,7 +19,7 @@ What it writes:
   data/commentary/cow/<book>/<ch>.json             the voice's paragraph in each existing verse key
 The catena's verse keys are never added or removed (published commentary mirrors them): text for a verse
 the catena has no key for joins the nearest earlier key. Footnotes are left out; text is plain, HTML-escaped
-in the catena.
+in the catena, and its Bible references are then linked with scripts/link-refs.py.
 """
 import argparse, glob, html, json, os, re, struct, sys, zlib
 
@@ -677,12 +677,26 @@ def main():
                 only = {_letters(e['html'])[:60] for es in (old.get(ch) or {}).values() for e in es}
             new, n = merge_chapter(cow_ch, voice, vs, only)
             if n:
+                # Keep the catena's stored reference links (plan docs/plans/refs-and-concepts.md, B3): link the
+                # re-imported text the same way scripts/link-refs.py linked the rest.
+                new = {k: _link_refs().link_html(v) if isinstance(v, str) else v for k, v in new.items()}
                 changed_keys += n; files += 1
                 if a.write:
                     with open(cp, 'w', encoding='utf-8', newline='\n') as fh:
                         json.dump(new, fh, ensure_ascii=False)
     print(f'\n{voice}: sources {total_old/1e6:.1f}M -> {total_new/1e6:.1f}M chars; catena: {changed_keys} verse keys '
           f'in {files} chapter files {"rewritten" if a.write else "would change"}')
+
+_LR = None
+def _link_refs():
+    """scripts/link-refs.py, loaded once (its file name has a hyphen, so it is loaded by path)."""
+    global _LR
+    if _LR is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('link_refs', os.path.join(ROOT, 'scripts/link-refs.py'))
+        _LR = importlib.util.module_from_spec(spec); spec.loader.exec_module(_LR)
+    return _LR
+
 
 if __name__ == '__main__':
     main()

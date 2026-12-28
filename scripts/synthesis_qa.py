@@ -159,9 +159,15 @@ def split_voices(blob):
     return [(n, s) for n, s in parts if s]
 
 
+_REF_A = re.compile(r'</?a\b[^>]*>')
+
+
 def usable_source_words(blob, excluded_voices=None):
     """Visible words of a catena minus the voice blocks declared as residue."""
-    ex = {str(v).strip().lower() for v in (excluded_voices or []) if str(v).strip()}
+    # Reference links are inline: drop their tags without a space, or the
+    # punctuation after "</a>" would count as a word of its own.
+    blob = _REF_A.sub('', str(blob or ''))
+    ex ={str(v).strip().lower() for v in (excluded_voices or []) if str(v).strip()}
     if not ex:
         return len(visible(blob).split())
     return sum(len(seg.split()) for name, seg in split_voices(blob)
