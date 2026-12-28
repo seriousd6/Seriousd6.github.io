@@ -1569,6 +1569,12 @@ CHECKS.push({ name: 'Opening page: what the site is, four top tasks, disciplines
     if (!/\\d+ \\/ 7/.test(document.getElementById('daily-tracker-count').textContent)) bad.push('the folded line does not count the disciplines');
     if (!/ · \\w+day \\d+ \\w+/.test(document.querySelector('#daily-votd-card .daily-card__title').textContent)) bad.push('the verse card does not carry the date');
     return bad; })()` });
+// Refs and concepts B3: devotional text is plain and escaped, so daily.js tags its references at runtime (autoTagRefs).
+CHECKS.push({ name: 'Devotional: Bible references in the text are links', url: '/?classic=1', ready: `!!document.querySelector('#daily-devot-content .daily-spurgeon-body p') && performance.now() > 2500`,
+  test: `(() => { const b = document.querySelector('#daily-devot-content .daily-spurgeon-body');
+    const plain = [...b.querySelectorAll('p')].map(p => { const c = p.cloneNode(true); c.querySelectorAll('a').forEach(a => a.remove()); return c.textContent; }).join(' ');
+    const m = plain.match(/\\b(?:[1-3] )?(?:Genesis|Exodus|Psalm|Psalms|Isaiah|Jeremiah|Matthew|Mark|Luke|John|Acts|Romans|Hebrews|Revelation|Gen|Ex|Ps|Isa|Jer|Matt|Rom|Heb|Rev)\\.? \\d+:\\d+/);
+    return m ? ['a reference left as plain text: ' + m[0]] : []; })()` });
 // (Mockup C): on a phone a Library work starts with its text; the reading options open from "Aa".
 CHECKS.push({ name: 'Library reader on a phone starts with the text, options under Aa', url: '/library/read/augustine-confessions/', phone: true, ready: `!!document.querySelector('.lr-pager-select') && !!document.querySelector('.nb-bar') && performance.now() > 2000`,
   test: `(() => { const bad = [], seen = (e) => e && e.getClientRects().length > 0;

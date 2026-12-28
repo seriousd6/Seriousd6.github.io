@@ -7,7 +7,7 @@ import {
   _resolve, loadBooks
 } from './core.js';
 import { speechSupported, warmVoices, createPlayer, voiceSelect } from './speech.js';
-import { wireRefLinks } from './wire.js';
+import { wireRefLinks, autoTagRefs } from './wire.js';
 import { initHistoryWidget, _shareVerseAsImage } from './modal.js';
 import { markDone, isAuto, isDone } from './tracker.js';
 import { autoMarkPlan } from './plan-auto.js';
@@ -865,6 +865,9 @@ function _dailyRenderDevotEntry(res, period) {
     '<div class="daily-spurgeon-body">' + bodyHtml + '</div>' +
     '<p class="daily-devot-attribution">— ' + escHtml(meta.author) +
       ', <em>' + escHtml(meta.work) + '</em></p>';
+  // The devotional text is plain and escaped above, so its references ("Eph 4:20-21") are tagged here,
+  // at runtime, not stored as links in the data (plan docs/plans/refs-and-concepts.md, B3 row 6).
+  autoTagRefs();
   wireRefLinks(bodyEl);
 }
 

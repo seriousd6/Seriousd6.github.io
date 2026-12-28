@@ -123,11 +123,17 @@ function _refTextNodes(minLen) {
 //   - Chapter refs: "John 3" → whole-chapter link.
 //   - Bare chapter mentions: "Chap. 3" or "ch. 3" on a book-specific page
 //     (requires data-bible-book attribute on <body>).
+// Short English words that are never a book when written in lower case (autoTagRefs).
+var _REF_STOP = {};
+('is am at on in so no he me we us as by to of or an and the but for not was has had his her its are')
+  .split(' ').forEach(function (w) { _REF_STOP[w] = 1; });
 export function autoTagRefs() {
   if (!bookLookup) return;
 
-  // Matches "Book Ch:V" with optional verse range.
-  var REF_RE = /\b((?:[1-4]\s+)?[A-Za-z]+(?:\s+[A-Za-z]+){0,3})\s+(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?/g;
+  // Matches "Book Ch:V" with optional verse range. The book may end in a full stop ("Isa. 43:1") and its
+  // number may touch it ("1Co 13:4"). Up to three words before the book are caught too; the loop below drops
+  // them one by one until a book is found, so "See John 3:16" and "as in Romans 8:28" link.
+  var REF_RE = /\b((?:[1-4]\s*)?[A-Za-z]+(?:\s+[A-Za-z]+){0,3})(\.?)\s+(\d+):(\d+)(?:[-–](?:(\d+):)?(\d+))?/g;
   // Links, buttons, code and form controls are skipped (_refTextNodes), so links never nest.
   var nodes = _refTextNodes(4);
 
@@ -143,14 +149,31 @@ export function autoTagRefs() {
     var m;
 
     while ((m = REF_RE.exec(text)) !== null) {
-      var raw    = m[0].trim();
-      var parsed = parseRef(raw);
+      // Find the book: try the words caught before it, then drop them from the front one at a time.
+      // A common short English word in lower case ("is", "am", "he") is never taken for a book ("time is 5:30");
+      // short abbreviations such as "jn 3:6" or "ps 23:1" still are.
+      var nums   = m[3] + ':' + m[4] + (m[6] ? '-' + (m[5] ? m[5] + ':' : '') + m[6] : '');
+      var book   = m[1], off = 0, parsed = null, refStr = '';
+      for (;;) {
+        if (!_REF_STOP[book]) {
+          refStr = book.replace(/^([1-4])\s*(?=[A-Za-z])/, '$1 ') + ' ' + nums;
+          parsed = parseRef(refStr);
+          if (parsed) break;
+        }
+        var sp = book.search(/\s/);
+        if (sp < 0) break;
+        var rest = book.slice(sp).replace(/^\s+/, '');
+        off += book.length - rest.length;
+        book = rest;
+      }
       if (!parsed) continue;
+      var start = m.index + off;
+      var raw   = text.slice(start, m.index + m[0].length).trim();
 
-      if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+      if (start > last) frag.appendChild(document.createTextNode(text.slice(last, start)));
       var a = document.createElement('a');
       a.className = 'ref';
-      a.setAttribute('data-ref', raw);
+      a.setAttribute('data-ref', refStr);
       a.textContent = raw;
       wireRefEl(a, parsed);
       frag.appendChild(a);

@@ -202,6 +202,8 @@ For each dataset, in this order:
 
 **Checks:** the wire.js VERIFY steps, check-pages, and a search for "Jn. 3:6" and "1Co 13:4" that resolves.
 
+**Done 2026-12-27 (B - Reader, reviewed by N - Study):** autoTagRefs drops words caught before the book until one parses ("See John 3:16" never linked before), takes a full stop after the book and a touching number, and skips a stoplist of short English words in lower case; 18 older forms added to books.json abbrevs (Joh, Matth, Song of Songs, Eccles and others; Philip, Mar, Jam, Apocalypse left out as names or words). daily.js tags devotional text at runtime, and check-pages has a devotional check. Search sections unchanged (60/60, 37/40, 29/32, 32/32).
+
 ### B5. A guard against slipping back
 
 Add a check to `scripts/validate-data.py`. It counts the plain references in each dataset already linked, and fails if new ones appear. New content must then arrive linked, or go through the linker.
