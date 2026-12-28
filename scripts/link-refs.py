@@ -239,8 +239,14 @@ def link_text(text, latin=False, stats=None):
                     break                                 # "; 30" without a chapter is ambiguous
                 cch = cur
             after = text[last + c.end():]
-            if re.match(SP + r'*(?:' + BOOKS_RE + r')\b', after) and not c.group('ch'):
-                pass
+            if not c.group('ch'):
+                # ", 1Jo 4:14" / "; 2 Kings 3:4": the number starts the next reference, it is not a verse
+                r = REF.match(text, last + len(c.group('lead')))
+                if r and (re.sub(SP + '+', ' ', r.group('book')) in ALIAS
+                          or (latin and re.sub(SP + '+', ' ', r.group('book')) in LATIN)):
+                    break
+                if c.group('v') in ('1', '2', '3', '4') and not c.group('dash') and NUMBERED.match(after):
+                    break                                 # ", 1 Sam 6" / ", 1 Macc. 6:15"
             cv = int(c.group('v'))
             cch2 = int(c.group('ch2')) if c.group('ch2') else None
             cv2 = int(c.group('v2')) if c.group('v2') else None
@@ -263,12 +269,30 @@ def link_text(text, latin=False, stats=None):
 TAGSPLIT = re.compile(r'(<[^>]*>)')
 BROKEN_ENT = re.compile(r'\b([1-4]?[A-Za-z]+)&#1(?=<a class="ref" data-ref="[^"]*">\1\b)')
 
+LONE = re.compile(r'<a class="ref" data-ref="[^"]*">([1-4])</a>(?:<a class="ref" data-ref="[^"]*">([^<]*)</a>)?')
+
+# "1 Sam 6", "2Ma. 7:27", "1 Esdras 8:23": a numbered book (or an Apocrypha book) and a chapter
+_NUMWORDS = sorted({re.sub(r'^[1-4]' + SP + '*', '', a) for a in ALIAS if re.match(r'^[1-4]', a)}
+                   | {'Macc', 'Ma', 'Esdras', 'Esd', 'Mac'}, key=len, reverse=True)
+NUMBERED = re.compile(SP + r'?(?:' + '|'.join(re.escape(w) for w in _NUMWORDS if w) + r')\.?' + SP + r'*\d')
+
+def _unlone(m):
+    """Unwrap a lone 1-4 link (and a link glued to it) when the number begins a reference to a numbered book."""
+    rest = m.group(2) if m.group(2) is not None else m.string[m.end():m.end() + 60].split('<')[0]
+    r = REF.match(m.group(1) + rest)
+    if (r and re.sub(SP + '+', ' ', r.group('book')) in ALIAS) or NUMBERED.match(rest):
+        return m.group(1) + (m.group(2) or '')        # plain again; the linker then links the whole reference
+    return m.group(0)
+
 def link_html(s, latin=False, stats=None):
     """Link references in an HTML string, never inside a tag or an existing <a>...</a>."""
     if not s or not re.search(r'\d', s):
         return s
     # repair an older linker's damage: "Heb&#1<a ...>Heb 7:25</a>" (a cut "&#160;" left before the link)
     s = BROKEN_ENT.sub('', s)
+    # repair this linker's earlier damage: ", <a ...>1</a>Jo 4:14" (a book's number taken as a verse)
+    if '>1</a>' in s or '>2</a>' in s or '>3</a>' in s or '>4</a>' in s:
+        s = LONE.sub(_unlone, s)
     parts = TAGSPLIT.split(s)
     depth = 0
     for i, p in enumerate(parts):
@@ -285,6 +309,21 @@ def link_html(s, latin=False, stats=None):
 # ---- self-test ---------------------------------------------------------------------------------
 CASES = [
     ('See John 3:16.', 'See <a class="ref" data-ref="John 3:16">John 3:16</a>.'),
+    ('1Jo 4:9, 1Jo 4:14', '<a class="ref" data-ref="1 John 4:9">1Jo 4:9</a>, <a class="ref" data-ref="1 John 4:14">1Jo 4:14</a>'),
+    ('Gen 3:15; 2 Kings 4:1', '<a class="ref" data-ref="Genesis 3:15">Gen 3:15</a>; <a class="ref" data-ref="2 Kings 4:1">2 Kings 4:1</a>'),
+    ('<a class="ref" data-ref="1 John 4:9">1Jo 4:9</a>, <a class="ref" data-ref="1 John 4:1">1</a>Jo 4:14',
+     '<a class="ref" data-ref="1 John 4:9">1Jo 4:9</a>, <a class="ref" data-ref="1 John 4:14">1Jo 4:14</a>'),
+    ('<a class="ref" data-ref="1 John 4:9">1Jo 4:9</a>, <a class="ref" data-ref="1 John 4:1">1</a><a class="ref" data-ref="John 4:14">Jo 4:14</a>',
+     '<a class="ref" data-ref="1 John 4:9">1Jo 4:9</a>, <a class="ref" data-ref="1 John 4:14">1Jo 4:14</a>'),
+    ('<a class="ref" data-ref="Genesis 41:42">Gen 41:42</a>, <a class="ref" data-ref="Genesis 41:1">1</a> Macc. 6:15',
+     '<a class="ref" data-ref="Genesis 41:42">Gen 41:42</a>, 1 Macc. 6:15'),
+    ('<a class="ref" data-ref="1 Samuel 5:1-12">1Sa 5:1-12</a>, <a class="ref" data-ref="1 Samuel 5:1">1</a> Sam 6',
+     '<a class="ref" data-ref="1 Samuel 5:1-12">1Sa 5:1-12</a>, 1 Sam 6'),
+    ('<a class="ref" data-ref="Revelation 11:1">Rev 11:1</a>, <a class="ref" data-ref="Revelation 11:2">2</a> John is told',
+     '<a class="ref" data-ref="Revelation 11:1">Rev 11:1</a>, <a class="ref" data-ref="Revelation 11:2">2</a> John is told'),
+    ('Gen 41:42, 1 Macc. 6:15', '<a class="ref" data-ref="Genesis 41:42">Gen 41:42</a>, 1 Macc. 6:15'),
+    ('1Sa 5:1-12, 1 Sam 6', '<a class="ref" data-ref="1 Samuel 5:1-12">1Sa 5:1-12</a>, 1 Sam 6'),
+    ('Rom 8:28, 1 Paul says', '<a class="ref" data-ref="Romans 8:28">Rom 8:28</a>, <a class="ref" data-ref="Romans 8:1">1</a> Paul says'),
     ('Jn. 3:6', '<a class="ref" data-ref="John 3:6">Jn. 3:6</a>'),
     ('Ps. cv. 8', '<a class="ref" data-ref="Psalms 105:8">Ps. cv. 8</a>'),
     ('1Co 13:4', '<a class="ref" data-ref="1 Corinthians 13:4">1Co 13:4</a>'),
